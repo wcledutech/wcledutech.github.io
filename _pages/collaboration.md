@@ -301,6 +301,100 @@ author_profile: true
   border-top: 1px solid var(--line);
 }
 
+.ongoing-list {
+  display: grid;
+  gap: 1.15rem;
+}
+
+.ongoing-card {
+  position: relative;
+  padding: 1.2rem 1.35rem 1.25rem 1.45rem;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background:
+    linear-gradient(var(--paper), var(--paper)) padding-box,
+    linear-gradient(135deg, var(--indigo), rgba(255,255,255,0) 58%, rgba(15,118,110,.45)) border-box;
+  box-shadow: 0 10px 26px rgba(23,32,51,.05);
+}
+
+.ongoing-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 1.05rem;
+  bottom: 1.05rem;
+  width: 4px;
+  border-radius: 4px;
+  background: var(--indigo);
+}
+
+.ongoing-head {
+  display: flex;
+  align-items: baseline;
+  gap: .65rem;
+  margin-bottom: .5rem;
+}
+
+.ongoing-num {
+  flex: 0 0 auto;
+  display: inline-block;
+  padding: .1rem .48rem;
+  border-radius: 999px;
+  background: rgba(52, 74, 122, .1);
+  color: var(--indigo);
+  font-size: .82rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+}
+
+.ongoing-head h3 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 1.14rem;
+  line-height: 1.35;
+}
+
+.ongoing-desc {
+  margin: 0;
+  color: var(--muted);
+  font-size: .98rem;
+  line-height: 1.65;
+}
+
+.ongoing-refs {
+  margin: .9rem 0 0;
+  padding: .85rem 1rem .85rem 2.1rem;
+  border-top: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--soft);
+  list-style: decimal;
+}
+
+.ongoing-refs li {
+  position: static;
+  margin: 0 0 .55rem;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--muted);
+  font-size: .9rem;
+  line-height: 1.55;
+}
+
+.ongoing-refs li:last-child {
+  margin-bottom: 0;
+}
+
+.ongoing-refs li::before {
+  display: none;
+}
+
+.ongoing-refs a {
+  word-break: break-all;
+}
+
 @media (max-width: 900px) {
   .collaboration-tags {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -416,6 +510,51 @@ Additionally, <a href="https://scholar.google.com/citations?user=Ra8fbcYAAAAJ&hl
       <figcaption>27-Journal Evidence Ranking Table</figcaption>
     </figure>
   </div>
+</article>
+</div>
+
+## Ongoing Research Projects
+
+<div class="ongoing-list">
+<article class="ongoing-card">
+  <div class="ongoing-head">
+    <span class="ongoing-num">01</span>
+    <h3>Learning Motivation and Higher-Order Thinking Cultivation in the GenAI Era</h3>
+  </div>
+  <p class="ongoing-desc">My doctoral research project, integrating educational psychology, positive psychology, and educational technology to investigate how generative AI shapes learners' academic motivation, engagement, and higher-order thinking development.</p>
+</article>
+
+<article class="ongoing-card">
+  <div class="ongoing-head">
+    <span class="ongoing-num">02</span>
+    <h3>Educational Measurement and International Large-Scale Assessment Data</h3>
+  </div>
+  <p class="ongoing-desc">Secondary data analysis of international large-scale educational assessments from the OECD (Organisation for Economic Co-operation and Development) and the IEA (International Association for the Evaluation of Educational Achievement), covering <strong>PISA</strong>, <strong>TIMSS</strong>, <strong>TALIS</strong>, <strong>ICILS</strong>, <strong>ICCS</strong>, <strong>SSES</strong>, <strong>LaNA</strong>, and <strong>PIAAC</strong>. In parallel, this line of work conducts cross-sectional survey studies as well as combined "intervention + survey" investigations.</p>
+</article>
+
+<article class="ongoing-card">
+  <div class="ongoing-head">
+    <span class="ongoing-num">03</span>
+    <h3>Text Analysis and Modeling</h3>
+  </div>
+  <p class="ongoing-desc">Applying computational text-mining and topic-modeling techniques—such as <strong>BERTopic</strong> and <strong>LDA</strong>—to uncover latent thematic structures, discourse patterns, and research trends from educational and academic text corpora.</p>
+</article>
+
+<article class="ongoing-card">
+  <div class="ongoing-head">
+    <span class="ongoing-num">04</span>
+    <h3>GenAI-Centered Educational Intervention Experiments</h3>
+  </div>
+  <p class="ongoing-desc">Designing pedagogical scaffolds, building custom learning platforms, and developing multi-agent systems to conduct empirical educational intervention experiments across domains including embedded programming, language learning, and Python programming. Representative publications include:</p>
+  <ol class="ongoing-refs">
+    <li>Wang, C. L., Chen, X. J., Li, Y. F., Wang, P. J., Wang, H. M., &amp; Li, Y. Y. (2025). MetaClassroom: A New Paradigm and Experience for Programming Education. <em>Journal of Educational Computing Research</em>, 63(4), 864–901. <a href="https://doi.org/10.1177/07356331251322470" target="_blank" rel="noopener noreferrer">https://doi.org/10.1177/07356331251322470</a></li>
+    <li>Wang, H. M., Wang, C. L., Chen, Z., Liu, F., Bao, C. J., &amp; Xu, X. L. (2025). Impact of AI-Agent-supported Collaborative Learning on the Learning Outcomes of University Programming Courses. <em>Education and Information Technologies</em>, 30, 17717–17749. <a href="https://doi.org/10.1007/s10639-025-13487-8" target="_blank" rel="noopener noreferrer">https://doi.org/10.1007/s10639-025-13487-8</a></li>
+    <li>Xu, J., Wang, C. L., Luo, Y. Y., Yang, H., Wu, H. N., &amp; Wu, Y. H. (2027). Frictionless tools, regulated minds: Designing GenAI diagnostic scaffolding for self-regulated learning in higher education. <em>The Internet and Higher Education</em>, 72, Article 101125. <a href="https://doi.org/10.1016/j.iheduc.2026.101125" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/j.iheduc.2026.101125</a></li>
+    <li>Jing, Y. H., Wang, H. M., Chen, X. J., &amp; Wang, C. L. (2024). What factors will affect the effectiveness of using ChatGPT to solve programming problems? A quasi-experimental study. <em>Humanities &amp; Social Sciences Communications</em>, 11, 319. <a href="https://doi.org/10.1057/s41599-024-02751-w" target="_blank" rel="noopener noreferrer">https://doi.org/10.1057/s41599-024-02751-w</a></li>
+    <li>Xiao, Z. H., Wang, H. M., Jin, S., Lai, Y. T., Cao, Y., Zhang, Y. X., &amp; Wang, C. L. (2026). Human-AI Collaborative Learning Ecosystem: Effects of Multi-Agent-Based Programming Learning on Learning Outcomes, Computational Thinking, and Behavioral Patterns in Higher Education. <em>International Journal of Human-Computer Interaction</em>, 1–22. <a href="https://doi.org/10.1080/10447318.2026.2692021" target="_blank" rel="noopener noreferrer">https://doi.org/10.1080/10447318.2026.2692021</a></li>
+    <li>Wang, J. Q., Wang, C. L., Xiao, T., &amp; Zhang, X. Y. (2025). Enhancing English Language Learning Through Moral Dilemmas: A Comparative Study of GPT and Human-Written Stories. <em>Language Teaching Research</em>, 1–32. <a href="https://doi.org/10.1177/13621688251391412" target="_blank" rel="noopener noreferrer">https://doi.org/10.1177/13621688251391412</a></li>
+    <li>Du, R., Chen, Z., Shi, Y., Wang, C. L., Zhao, H., &amp; Wang, Z. (2026). From prompting to scaffolding: Divergent human-AI interaction pathways of pre-service teachers in multi-agent micro-teaching simulation (MAMS). <em>Journal of Educational Computing Research</em>. Advance online publication. <a href="https://doi.org/10.1177/07356331261494349" target="_blank" rel="noopener noreferrer">https://doi.org/10.1177/07356331261494349</a></li>
+  </ol>
 </article>
 </div>
 
