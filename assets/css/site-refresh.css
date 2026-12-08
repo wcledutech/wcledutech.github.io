@@ -329,6 +329,18 @@ body .about-page .tag-row span {
   font-size: 14px;
 }
 
+body .about-page #profile,
+body .about-page #profile > .section-lead,
+body .about-page #profile .profile-destination strong,
+body .about-page #profile .profile-destination small,
+body .about-page #profile .profile-guides,
+body .about-page #profile .about-card h3,
+body .about-page #profile .about-card p,
+body .about-page #profile .about-card li,
+body .about-page #profile .tag-row span {
+  font-family: "Times New Roman", Times, "Noto Serif SC", "Songti SC", serif;
+}
+
 /* Scholar metrics */
 body .about-page #gs-updated { margin: -10px 0 22px; color: var(--rf-muted); font-size: 14px; }
 body .about-page .scholar-grid { gap: 14px; }
