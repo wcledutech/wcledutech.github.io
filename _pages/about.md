@@ -861,6 +861,7 @@ redirect_from:
       <article class="about-card" style="--accent: var(--coral);">
         <h3>Editorial Roles</h3>
         <ul>
+          <li><strong>Consulting Editor</strong>, <a href="https://link.springer.com/journal/11423" target="_blank" rel="noopener"><em>Educational Technology Research and Development</em></a> (SSCI Q1), December 2026-present.</li>
           <li><strong>Handling Editor</strong>, <em>SAGE Open</em> (SSCI Q1), May 2024-present.</li>
           <li><strong>Editorial Advisory Board Member</strong>, <em>PLOS One</em> (SCI Q1), April 2024-present.</li>
         </ul>
