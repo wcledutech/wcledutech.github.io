@@ -1,7 +1,7 @@
 ---
 layout: default
 permalink: /collaboration/
-title: "Collaboration"
+title: "Collaboration & Projects"
 excerpt: "Research collaboration and academic resources from Chengliang Wang in AI in education, learning environments and education research methods."
 author_profile: true
 ---
@@ -220,7 +220,7 @@ author_profile: true
 
 <section class="collaboration-hero">
   <p class="collaboration-kicker">Collaboration</p>
-  <h1>Collaboration & Routine</h1>
+  <h1>Collaboration & Projects</h1>
   <p>Collaborative research connects intelligent learning environments, AI agents, programming learning, public academic service, and method support.</p>
   <div class="collaboration-tags" aria-label="Collaboration focus">
     <div class="collaboration-tag"><strong>Research Network</strong><span>Cross-institutional collaborators and mentors</span></div>
@@ -242,17 +242,5 @@ Additionally, <a href="https://scholar.google.com/citations?user=Ra8fbcYAAAAJ&hl
 - Our team is also committed to academic public service. We have compiled a set of key metrics for SSCI journals in Education, which can <a href="https://mp.weixin.qq.com/s/lMOSSRYn50dYkK_doqWrpw" target="_blank">be accessed for free</a>. Additionally, I offer a series of free courses on my <a href="https://space.bilibili.com/481706784?spm_id_from=333.788.upinfo.head.click" target="_blank">Bilibili homepage</a>, covering topics such as Structural Equation Modeling (SEM), Quasi-experimental Design, Systematic Literature Review writing, and Bibliometrics. In the future, I plan to launch a series of methodology courses covering Qualitative Comparative Analysis (QCA) and Artificial Neural Networks (ANN).
 
 - I maintain an open attitude toward collaboration; however, to ensure high-quality outcomes given my current capacity, I apply certain baseline criteria for new partnerships. Nevertheless, I welcome potential collaborators to reach out via email <a class="email-highlight" href="mailto:wcledutech@gmail.com">wcledutech@gmail.com</a>. I aim to make time for a brief discussion with all inquiries to efficiently explore the possibility of working together.
-
-
-## Routine
-
-- <del>Feb 19                   Arrive in Sydney</del>
-- <del>May 29 - Jun 04          Hong Kong (GCCCE @ CUHK)</del>
-- <del>Jun 30 - Jul 02          Shanghai Visit</del>
-- <del>Jul 02 - Jul 18          Shaoxing for holiday</del>
-- <del>Jul 18 - Jul 23          Shanghai for WAIC (World Artificial Intelligence Conference)</del>
-- Nov 30 - Dec 05, 2026    New Zealand for ICCE 2026
-- Dec 06 - Dec 30, 2026    Travel in New Zealand and Australia (please contact me if interested in joining)
-- Dec 31, 2026 - Feb 15, 2027    Return to China
 
 </div>
