@@ -243,9 +243,18 @@
     "Unit 3: AI Fact-Check Center": "单元三：AI 判断中心",
     "Overview & Key Metrics": "顶部概览与核心指标",
     "Four-Quadrant Ecosystem & Profile": "生态四象限散点图与期刊档案",
-    "27-Journal Evidence Ranking Table": "27 本期刊完整证据排序总表"
+    "27-Journal Evidence Ranking Table": "27 本期刊完整证据排序总表",
+    "Ongoing Research Projects": "正在从事的研究项目",
+    "Learning Motivation and Higher-Order Thinking Cultivation in the GenAI Era": "GenAI 时代的学习动机与高阶思维培养",
+    "Educational Measurement and International Large-Scale Assessment Data": "教育测量与国际大规模测评数据",
+    "Text Analysis and Modeling": "文本分析与建模",
+    "GenAI-Centered Educational Intervention Experiments": "以 GenAI 为核心的教育干预实验",
+    "My doctoral research project, integrating educational psychology, positive psychology, and educational technology to investigate how generative AI shapes learners' academic motivation, engagement, and higher-order thinking development.": "我的博士研究课题，融合教育心理学、积极心理学与教育技术学，系统探讨生成式人工智能（GenAI）时代学习者的学习动机、学习投入与高阶思维培养机制。",
+    "Designing pedagogical scaffolds, building custom learning platforms, and developing multi-agent systems to conduct empirical educational intervention experiments across domains including embedded programming, language learning, and Python programming. Representative publications include:": "通过建构教学脚手架、搭建专属学习平台与创设多智能体系统，面向嵌入式编程、语言学习、Python 编程等多个领域开展实证教育干预实验。代表性文献包括："
   },
   "html": {
+    "Secondary data analysis of international large-scale educational assessments from the OECD (Organisation for Economic Co-operation and Development) and the IEA (International Association for the Evaluation of Educational Achievement), covering PISA, TIMSS, TALIS, ICILS, ICCS, SSES, LaNA, and PIAAC. In parallel, this line of work conducts cross-sectional survey studies as well as combined \"intervention + survey\" investigations.": "主要针对 OECD（经济合作与发展组织）和 IEA（国际教育成就评价协会）的国际大规模教育测评数据开展分析，涵盖 <strong>PISA</strong>、<strong>TIMSS</strong>、<strong>TALIS</strong>、<strong>ICILS</strong>、<strong>ICCS</strong>、<strong>SSES</strong>、<strong>LaNA</strong> 与 <strong>PIAAC</strong>；同时开展独立问卷收集以及“教育干预 + 问卷收集”的横断面实证分析。",
+    "Applying computational text-mining and topic-modeling techniques—such as BERTopic and LDA—to uncover latent thematic structures, discourse patterns, and research trends from educational and academic text corpora.": "综合运用 <strong>BERTopic</strong> 和 <strong>LDA</strong> 等主题建模与文本挖掘技术，对教育文本与学术语料进行深度分析，揭示潜在主题结构、话语模式与研究趋势。",
     "Chengliang Wang is pursuing a PhD under the supervision of Prof. Herb Marsh and Prof. Jiesi Guo. He earned a Master's degree in Educational Technology from East China Normal University and graduated early under the supervision of Prof. Gu Xiaoqing.": "王成梁现为博士研究生，师从 <a href=\"https://scholar.google.com/citations?user=w911YWwAAAAJ&amp;hl=en\" target=\"_blank\" rel=\"noopener\">Herbert Marsh 教授</a> 与 <a href=\"https://scholar.google.com/citations?user=rixoumgAAAAJ&amp;hl=en\" target=\"_blank\" rel=\"noopener\">Jiesi Guo 教授</a>；硕士毕业于华东师范大学教育技术学专业，师从 <a href=\"https://scholar.google.com/citations?user=231rZmwAAAAJ&amp;hl=en&amp;oi=ao\" target=\"_blank\" rel=\"noopener\">顾小清教授</a> 并提前毕业。",
     "He was included in the 2026 Stanford/Elsevier World's Top 2% Scientists list for single-year citation impact in 2025.": "入选 <a href=\"#top-2-scientists-2026\" data-ss-opts='{\"offset\": -80}'>2026 年斯坦福大学/爱思唯尔全球前 2% 顶尖科学家榜单</a>（2025 年度引用影响力）。",
     "2025 | ETR&D (SSCI Q1) Editors Reviewer Excellence Award": "2025 | <em>ETR&amp;D</em>（SSCI Q1）编辑部优秀审稿人奖",
