@@ -70,7 +70,7 @@ author_profile: true
             </figcaption>
           </figure>
           {% endif %}
-          <p class="highlights-paper-summary">{{ paper.summary | escape }}</p>
+          <p class="highlights-paper-summary"{% if paper.summary_zh %} data-zh="{{ paper.summary_zh | escape }}"{% endif %}>{{ paper.summary | escape }}</p>
           <p class="highlights-paper-method"><strong>Study design.</strong> {{ paper.method | escape }}</p>
           <p class="highlights-paper-link"><a href="{{ paper.url | relative_url }}">Read summary, abstract and citation <i class="fas fa-arrow-right" aria-hidden="true"></i></a></p>
         </article>
