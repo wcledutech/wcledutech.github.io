@@ -660,7 +660,6 @@ redirect_from:
       Australian Catholic University. His research focuses on AI in education, programming learning,
       intelligent learning environments, and learner behavior modeling.
     </p>
-    <p class="profile-language"><a href="{{ '/zh/' | relative_url }}" lang="zh-Hans" hreflang="zh-Hans">中文主页</a></p>
     <nav class="profile-links" aria-label="Research links">
       <div class="profile-destinations">
         <a class="profile-destination" href="{{ '/research-highlights/' | relative_url }}">
