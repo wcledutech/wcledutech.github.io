@@ -657,7 +657,9 @@ redirect_from:
     <h1>Chengliang Wang</h1>
     <p class="section-lead">
       Recognized among the <strong>World's Top 2% Scientists</strong>, Chengliang Wang is a recipient of the
-      East China Normal University President's Scholarship and a PhD researcher at the Institute for
+      <strong><a href="https://ed.ecnu.edu.cn/82/3f/c45917a688703/page.htm" target="_blank" rel="noopener noreferrer">East China Normal University President's Scholarship</a></strong>
+      (the Faculty of Education's only master's recipient to date and ECNU's only master's recipient in 2024)
+      and a PhD researcher at the Institute for
       Positive Psychology and Education, Australian Catholic University. His research starts with
       developing intelligent learning environments and designing generative AI (GenAI) tools,
       with three core focuses: learner experience, learner behavior modeling, and cognitive development.
