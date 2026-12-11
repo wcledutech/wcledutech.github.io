@@ -656,9 +656,13 @@ redirect_from:
   <section class="about-section" id="profile">
     <h1>Chengliang Wang</h1>
     <p class="section-lead">
-      Chengliang Wang is a PhD researcher at the Institute for Positive Psychology and Education,
-      Australian Catholic University. His research focuses on AI in education, programming learning,
-      intelligent learning environments, and learner behavior modeling.
+      Recognized among the <strong>World's Top 2% Scientists</strong>, Chengliang Wang is a recipient of the
+      East China Normal University President's Scholarship and a PhD researcher at the Institute for
+      Positive Psychology and Education, Australian Catholic University. His research starts with
+      developing intelligent learning environments and designing generative AI (GenAI) tools,
+      with three core focuses: learner experience, learner behavior modeling, and cognitive development.
+      He explores how emerging intelligent technologies can enhance teaching, learning,
+      educational management, and assessment.
     </p>
     <nav class="profile-links" aria-label="Research links">
       <div class="profile-destinations">
