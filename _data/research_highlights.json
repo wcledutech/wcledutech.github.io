@@ -630,5 +630,50 @@
     "related_slugs": [
       "aigc-adoption-ai-literacy-fsqca"
     ]
+  },
+  {
+    "doi": "10.1007/s10639-023-12178-6",
+    "title": "Bibliometric mapping techniques in educational technology research: A systematic literature review",
+    "journal": "Education and Information Technologies",
+    "year": 2024,
+    "published_online": "2023-09-07",
+    "published_print": "2024-06",
+    "volume": "29",
+    "issue": "8",
+    "page": "9283-9311",
+    "article_number": null,
+    "authors": [
+      "Yuhui Jing",
+      "Chengliang Wang",
+      "Yu Chen",
+      "Haoming Wang",
+      "Teng Yu",
+      "Rustam Shadiev"
+    ],
+    "corresponding_authors": [
+      "Rustam Shadiev"
+    ],
+    "abstract": "Bibliometric mapping is widely used in educational technology research to visualize research field development (e.g. the current status and trend). However, there has been limited research examining the present state, challenges, and potential applications of bibliometric mapping techniques in the field of educational technology. In an effort to bridge this knowledge gap, this study conducted a systematic review of 71 articles on bibliometric mapping sourced from 24 journals specializing in educational technology. This review serves as a comprehensive analysis (i.e. a meta-review) of existing reviews in the field. The review focused on productivity, research topics, and research norms. The following key findings were obtained in the study: (1) The field has seen rapid development, with notable author groups, core journals, and major publishing countries; (2) Bibliometric mapping is mainly used for quantitative analysis in five research topics, including specific journals, emerging technologies, learning environments, online and distance learning, and subject concepts; (3) Statistics and evaluations of tools including Bibliometrix package of R language and VOSviewer, databases such as WoS and Scopus, as well as the procedural aspects of the research undertaken, were all considered. Additionally, the study investigated suggested benchmarks for these methods – investigating the availability of recognized reporting guidelines like PRISMA or others, as well as the presence of specific criteria for determining what should be included or excluded when utilizing bibliometric mapping techniques. The study proposed standards for the application of bibliometric mapping techniques in research, accompanied by relevant examples. This study not only reveals the specific value and current applications of bibliometric mapping techniques in educational technology research but also provides clarity on the specific methodologies for their implementation and identifies potential areas for further exploration. Finally, this study puts forth a number of recommendations aimed at fostering the reasoned utilization of bibliometric mapping techniques in the field of educational technology.",
+    "source_url": "https://doi.org/10.1007/s10639-023-12178-6",
+    "slug": "bibliometric-mapping-educational-technology",
+    "topic": "Educational research methods",
+    "short_title": "Evaluating bibliometric mapping in educational technology",
+    "list_summary": "Across 71 bibliometric studies in 24 educational technology journals, 52 reported a search formula and 35 described manual screening. The review compares mapping tools and databases and proposes standards for reporting how studies select and analyse records.",
+    "list_summary_zh": "这项综述分析了 24 种教育技术期刊的 71 篇文献计量研究，其中 52 篇报告了检索式，35 篇说明了人工筛选过程。研究比较了常用工具与数据库，并提出文献筛选和分析的报告建议。",
+    "summary": "How consistently do educational technology reviews explain their bibliometric methods? Across 71 articles from 24 journals, 52 reported an explicit search formula, 48 specified inclusion and exclusion criteria, and 35 described manual screening. The review compares databases and mapping tools and proposes practical reporting standards for each stage of a bibliometric study.",
+    "summary_zh": "教育技术领域的文献计量研究如何选择数据库、筛选文献并绘制知识图谱？这项系统综述分析了 24 种期刊的 71 篇论文。其中，52 篇列出了明确的检索式，48 篇说明了纳入与排除标准，35 篇报告了人工筛选过程。研究比较了 VOSviewer、Bibliometrix 等工具的使用情况，并结合实例提出文献计量研究的操作与报告建议。",
+    "method": "Systematic review of 71 bibliometric mapping studies from 24 educational technology journals.",
+    "context": "The review examines how researchers choose databases, document searches and screening, and select tools such as VOSviewer and Bibliometrix. Its examples help readers assess whether a published map can be reproduced from the methods reported.",
+    "question": "Which decisions should researchers document when creating a bibliometric map?",
+    "keywords": [
+      "bibliometric mapping",
+      "educational technology",
+      "systematic literature review",
+      "research methods"
+    ],
+    "source": "https://link.springer.com/article/10.1007/s10639-023-12178-6",
+    "resources": [],
+    "citation_text": "Jing, Y., Wang, C., Chen, Y., Wang, H., Yu, T., & Shadiev, R. (2024). Bibliometric mapping techniques in educational technology research: A systematic literature review. Education and Information Technologies, 29(8), 9283-9311. https://doi.org/10.1007/s10639-023-12178-6",
+    "url": "/papers/bibliometric-mapping-educational-technology/"
   }
 ]
