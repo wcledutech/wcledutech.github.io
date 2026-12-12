@@ -42,12 +42,70 @@
   display: none;
 }
 
+.research-highlights-page .highlight-topics {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+}
+
+.research-highlights-page .highlight-topics a {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 13px 15px 15px;
+  color: #245b55;
+  border: 1px solid #cfddda;
+  border-radius: 6px;
+  background: white;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: left;
+  text-wrap: balance;
+}
+
+.research-highlights-page .highlight-topic-index {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--highlights-accent);
+  font-size: 15px;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+
+.research-highlights-page .highlight-topic-index i {
+  font-size: 11px;
+}
+
+.research-highlights-page .highlight-topics a:hover,
+.research-highlights-page .highlight-topics a:focus-visible {
+  border-color: var(--highlights-accent);
+  background: #f2f8f6;
+  text-decoration: none;
+}
+
+.research-highlights-page .highlights-topic-heading h2,
+.research-highlights-page #research-guides {
+  scroll-margin-top: 96px;
+}
+
+.research-highlights-page .highlight-guides h2 {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: var(--highlights-ink);
+  font-size: 24px;
+  text-align: left;
+}
+
 .research-highlights-page .highlight-guides {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 14px;
-  padding: 0 0 26px;
-  border-bottom: 1px solid var(--highlights-rule);
+  padding: 24px 0 0;
+  border-top: 1px solid var(--highlights-rule);
 }
 
 .research-highlights-page .highlight-guides a {
@@ -251,7 +309,34 @@
   outline-offset: 4px;
 }
 
+@media (max-width: 1200px) {
+  .research-highlights-page .highlight-topics {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 760px) {
+  .research-highlights-page .highlight-topics {
+    grid-template-columns: 1fr;
+    gap: 7px;
+  }
+
+  .research-highlights-page .highlight-topics a {
+    display: grid;
+    grid-template-columns: 24px minmax(0, 1fr) 14px;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 12px;
+    font-size: 16px;
+    text-wrap: wrap;
+    position: relative;
+  }
+
+  .research-highlights-page .highlight-topic-index i {
+    position: absolute;
+    right: 13px;
+  }
+
   .research-highlights-page .highlight-guides {
     grid-template-columns: 1fr;
     gap: 8px;

@@ -816,5 +816,30 @@
       ],
       "method": "Original embedded PDF figure; no content cropping or redrawing"
     }
+  },
+  "bibliometric-mapping-educational-technology": {
+    "src": "/images/research-figures/bibliometric-mapping-educational-technology-fig-5.webp",
+    "full": "/images/research-figures/bibliometric-mapping-educational-technology-fig-5.png",
+    "width": 1200,
+    "height": 748,
+    "original_width": 1382,
+    "original_height": 861,
+    "number": 5,
+    "caption": "Evolution of bibliometric research tools.",
+    "alt": "A line chart shows rising use of VOSviewer and Bibliometrix from 2014 to 2022. An inset doughnut chart compares the tools across studies.",
+    "source": {
+      "doi": "10.1007/s10639-023-12178-6",
+      "pdf_page": 16,
+      "pdf_sha256": "a5eb509dc69233f5f177020f7f987ee0a8b3aac8cc730b0f6963c1eb0e8ad35e",
+      "image_index": 0,
+      "image_xref": 201,
+      "bbox": [
+        53.845,
+        381.523,
+        385.525,
+        588.163
+      ],
+      "method": "Original embedded PDF figure; no content cropping or redrawing"
+    }
   }
 }

@@ -13,18 +13,17 @@ author_profile: true
     <h1>Research highlights</h1>
   </header>
 
-  <nav id="research-guides" class="highlight-guides" aria-label="Research guides">
-    {% for guide in site.data.research_guides %}
-    <a href="{{ guide.url | relative_url }}" title="{{ guide.description | escape }}">
-      <i class="fas {% cycle 'fa-layer-group', 'fa-code', 'fa-lightbulb' %}" aria-hidden="true"></i>
-      <span>{{ guide.short_title | escape }}</span>
-      <i class="fas fa-arrow-right" aria-hidden="true"></i>
+  {% assign groups = site.data.research_highlights | group_by: 'topic' %}
+  <nav class="highlight-topics" aria-label="Research topics">
+    {% for group in groups %}
+    <a href="#research-topic-{{ forloop.index }}" data-ss-opts='{"offset": -96}'>
+      <span class="highlight-topic-index" aria-hidden="true">0{{ forloop.index }} <i class="fas fa-arrow-down"></i></span>
+      <span>{{ group.name | escape }}</span>
     </a>
     {% endfor %}
   </nav>
 
   <div id="research-results">
-    {% assign groups = site.data.research_highlights | group_by: 'topic' %}
     {% for group in groups %}
     <section class="research-topic" aria-labelledby="research-topic-{{ forloop.index }}">
       <div class="highlights-topic-heading">
@@ -56,6 +55,17 @@ author_profile: true
     </section>
     {% endfor %}
   </div>
+
+  <nav id="research-guides" class="highlight-guides" aria-label="Research guides">
+    <h2>Research guides</h2>
+    {% for guide in site.data.research_guides %}
+    <a href="{{ guide.url | relative_url }}" title="{{ guide.description | escape }}">
+      <i class="fas {% cycle 'fa-layer-group', 'fa-code', 'fa-lightbulb' %}" aria-hidden="true"></i>
+      <span>{{ guide.short_title | escape }}</span>
+      <i class="fas fa-arrow-right" aria-hidden="true"></i>
+    </a>
+    {% endfor %}
+  </nav>
 
   <nav class="highlights-footer" aria-label="More research">
     <a href="{{ '/publications/' | relative_url }}"><i class="fas fa-book-open" aria-hidden="true"></i> Complete publication list <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
