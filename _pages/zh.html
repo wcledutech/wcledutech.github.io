@@ -17,7 +17,7 @@ topic_labels:
   "Educational agents and simulation": "教育智能体与模拟"
 ---
 <link rel="stylesheet" href="{{ '/assets/css/zh-research.css' | relative_url }}?v={{ site.time | date: '%s' }}">
-{% assign groups = site.data.research_highlights | group_by: 'topic' %}
+{% assign groups = site.data.research_highlights | where_exp: "paper", "paper.featured != false" | group_by: 'topic' %}
 <div class="zh-research" id="zh-research" lang="zh-Hans">
   <nav class="zh-utility" aria-label="研究页面">
     <a href="{{ '/' | relative_url }}" lang="en" hreflang="en"><i class="fas fa-arrow-left" aria-hidden="true"></i> English homepage</a>
