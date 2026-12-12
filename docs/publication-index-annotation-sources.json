@@ -1271,6 +1271,25 @@
         "https://www.sciencedirect.com/science/article/pii/S1096751626000527",
         "https://api.crossref.org/works/10.1016/j.iheduc.2026.101125"
       ]
+    },
+    {
+      "doi": "10.1002/rev3.70265",
+      "title": "Qualitative comparative analysis in educational research: A systematic mapping and methodological appraisal of QCA studies",
+      "scholar_url": null,
+      "scholar_byline": null,
+      "role_source": "Wiley version of record, page 1, author byline and correspondence block",
+      "co_first_authors": [],
+      "corresponding_authors": [
+        "Yupeng Lin"
+      ],
+      "highly_cited": false,
+      "hot_paper_years": [],
+      "award_source": null,
+      "checked_on": "2026-12-12",
+      "bibliographic_sources": [
+        "https://doi.org/10.1002/rev3.70265",
+        "https://bera-journals.onlinelibrary.wiley.com/doi/10.1002/rev3.70265"
+      ]
     }
   ],
   "last_scholar_sync_on": "2026-10-22",

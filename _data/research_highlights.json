@@ -549,5 +549,52 @@
     "resources": [],
     "citation_text": "Yu, T., Dai, J., Chen, X., & Wang, C. (2026). From information evaluation to technology use: Generative AI adoption in Chinese business schools. The International Journal of Management Education, 24(3), 101430. https://doi.org/10.1016/j.ijme.2026.101430",
     "url": "/papers/genai-business-schools-information-adoption/"
+  },
+  {
+    "doi": "10.1002/rev3.70265",
+    "title": "Qualitative comparative analysis in educational research: A systematic mapping and methodological appraisal of QCA studies",
+    "journal": "Review of Education",
+    "year": 2026,
+    "published_online": null,
+    "published_print": null,
+    "volume": "14",
+    "issue": "3",
+    "page": null,
+    "article_number": "e70265",
+    "authors": [
+      "Chengliang Wang",
+      "Xuejia Fang",
+      "Wenyan Mao",
+      "Haoming Wang",
+      "Xiaojiao Chen",
+      "Yupeng Lin"
+    ],
+    "corresponding_authors": [
+      "Yupeng Lin"
+    ],
+    "abstract": "As methodological rigour gains prominence in educational evaluation research, systematic assessment of emerging approaches is necessary. Qualitative comparative analysis (QCA), a configurational method for examining causal complexity, has been increasingly applied in education. However, its methodological quality remains underexplored. This study reviewed 102 educational QCA applications indexed in Web of Science, with a questionnaire-based fsQCA reporting subgroup of 64 articles to analyse publication trends, thematic distribution, and research rigour. Results showed rapid growth in recent years, with China contributing the largest share of publications. A reproducible topic modelling identified five clusters covering (1) skills and competencies, (2) educational equity and sustainability, (3) learning experience, (4) learning performance, and (5) behavioural intentions. Fifty-five records contained a theoretical-framework entry. Within the questionnaire-based subgroup, 55 articles reported calibration, and 20 reported robustness testing, indicating uneven analytical reporting. The findings underscored the need to strengthen theoretical integration, calibration procedures, and reporting standards. This review contributes to educational evaluation methodology by offering structured criteria and practical recommendations to enhance the quality and standardisation of QCA applications.",
+    "source_url": "https://doi.org/10.1002/rev3.70265",
+    "slug": "qca-educational-research",
+    "topic": "Educational research methods",
+    "short_title": "How education researchers use and report QCA",
+    "summary": "How clearly do education researchers explain their use of qualitative comparative analysis (QCA)? Across 102 studies, the review identified five themes, from skills and competencies to educational equity and sustainability. Among 64 questionnaire-based fsQCA studies, 55 reported calibration and 20 reported robustness tests. The authors propose a framework for documenting measurement, calibration and analytical decisions.",
+    "summary_zh": "教育研究者如何使用定性比较分析（QCA），又如何报告关键的分析决策？本研究系统梳理了 102 篇教育领域的 QCA 论文，借助 BERTopic 识别出技能与能力、教育公平与可持续发展、学习体验、学习表现和行为意向五个主题。在 64 篇基于问卷的模糊集定性比较分析（fsQCA）研究中，55 篇报告了校准过程，20 篇报告了稳健性检验。研究据此提出了涵盖问卷测量、集合校准与分析检验的报告框架。",
+    "method": "Systematic mapping of 102 studies, BERTopic analysis of titles and abstracts, and a reporting appraisal of 64 questionnaire-based fsQCA studies.",
+    "context": "The review separates decisions that apply to all QCA studies from measurement checks specific to questionnaires. It also explains how researchers can show whether alternative calibration anchors, thresholds or case selections change their conclusions.",
+    "keywords": [
+      "qualitative comparative analysis",
+      "educational research",
+      "systematic mapping",
+      "fsQCA",
+      "BERTopic"
+    ],
+    "question": "What should readers be able to verify when an education study reports a QCA solution?",
+    "source": "https://bera-journals.onlinelibrary.wiley.com/doi/10.1002/rev3.70265",
+    "resources": [],
+    "citation_text": "Wang, C., Fang, X., Mao, W., Wang, H., Chen, X., & Lin, Y. (2026). Qualitative comparative analysis in educational research: A systematic mapping and methodological appraisal of QCA studies. Review of Education, 14(3), e70265. https://doi.org/10.1002/rev3.70265",
+    "url": "/papers/qca-educational-research/",
+    "related_slugs": [
+      "aigc-adoption-ai-literacy-fsqca"
+    ]
   }
 ]

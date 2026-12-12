@@ -30,9 +30,9 @@ def group_citations(source):
 class PublicationMethodOrderingTest(unittest.TestCase):
     def test_current_groups_are_sorted_and_idempotent(self):
         self.assertEqual(reorder_methods(SOURCE, PAPERS, POLICY), SOURCE)
-        self.assertEqual(len(method_groups(SOURCE)), 11)
+        self.assertEqual(len(method_groups(SOURCE)), 12)
         self.assertEqual([len(lines) for lines in group_citations(SOURCE).values()],
-                         [9, 1, 12, 23, 7, 5, 3, 2, 5, 5, 8])
+                         [9, 1, 12, 23, 8, 1, 5, 3, 2, 5, 5, 8])
 
     def test_first_then_co_first_then_other_positions_then_last(self):
         for title, lines in group_citations(SOURCE).items():

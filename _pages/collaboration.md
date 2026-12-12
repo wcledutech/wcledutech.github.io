@@ -538,6 +538,9 @@ Additionally, <a href="https://scholar.google.com/citations?user=Ra8fbcYAAAAJ&hl
     <h3>Text Analysis and Modeling</h3>
   </div>
   <p class="ongoing-desc">Applying computational text-mining and topic-modeling techniques—such as <strong>BERTopic</strong> and <strong>LDA</strong>—to uncover latent thematic structures, discourse patterns, and research trends from educational and academic text corpora.</p>
+  <ol class="ongoing-refs">
+    <li>Wang, C. L., Fang, X. J., Mao, W. Y., Wang, H. M., Chen, X. J., &amp; Lin, Y. P. (2026). Qualitative comparative analysis in educational research: A systematic mapping and methodological appraisal of QCA studies. <em>Review of Education, 14</em>(3), e70265. <a href="https://doi.org/10.1002/rev3.70265" target="_blank" rel="noopener noreferrer">https://doi.org/10.1002/rev3.70265</a></li>
+  </ol>
 </article>
 
 <article class="ongoing-card">

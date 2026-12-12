@@ -20,6 +20,27 @@
     "citation_index": "ESCI"
   },
   {
+    "doi": "10.1002/rev3.70265",
+    "title": "Qualitative comparative analysis in educational research: A systematic mapping and methodological appraisal of QCA studies",
+    "authors": [
+      "Chengliang Wang",
+      "Xuejia Fang",
+      "Wenyan Mao",
+      "Haoming Wang",
+      "Xiaojiao Chen",
+      "Yupeng Lin"
+    ],
+    "year": 2026,
+    "journal": "Review of Education",
+    "category": "journal-article",
+    "citation_text": "Wang, C., Fang, X., Mao, W., Wang, H., Chen, X., & Lin, Y. (2026). Qualitative comparative analysis in educational research: A systematic mapping and methodological appraisal of QCA studies. Review of Education, 14(3), e70265. https://doi.org/10.1002/rev3.70265",
+    "url": "https://doi.org/10.1002/rev3.70265",
+    "corresponding_authors": [
+      "Yupeng Lin"
+    ],
+    "citation_index": "ESCI"
+  },
+  {
     "doi": "10.1007/s00371-025-04265-1",
     "title": "Enhancing real-time facial emotion recognition in classrooms via Attention-ResNet optimization",
     "authors": [
