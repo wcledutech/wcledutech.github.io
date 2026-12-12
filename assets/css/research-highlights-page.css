@@ -182,6 +182,16 @@
   color: #414d56;
 }
 
+.research-highlights-page .highlight-owner {
+  white-space: nowrap;
+}
+
+.research-highlights-page .highlight-owner sup {
+  font-size: 0.8em;
+  font-weight: 700;
+  line-height: 0;
+}
+
 .research-highlights-page .highlight-authors strong {
   color: #202b33;
   font-weight: 700;
