@@ -82,7 +82,7 @@ layout: default
       <section class="paper-section" id="related-research" aria-labelledby="related-research-title">
         <h2 id="related-research-title">Related research</h2>
         <ul class="paper-related">
-          {% for related in site.data.research_highlights %}{% if related.topic == paper.topic and related.slug != paper.slug %}
+          {% for related in site.data.research_highlights %}{% if paper.related_slugs contains related.slug or related.topic == paper.topic and related.slug != paper.slug %}
           <li><p>{{ related.journal | escape }} <span aria-hidden="true">·</span> {{ related.year }}</p><h3><a href="{{ related.url | relative_url }}">{{ related.title | escape }} <i class="fas fa-arrow-right" aria-hidden="true"></i></a></h3></li>
           {% endif %}{% endfor %}
         </ul>

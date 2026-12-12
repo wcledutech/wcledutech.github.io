@@ -791,5 +791,30 @@
       "method": "Original embedded PDF figure; no content cropping or redrawing"
     },
     "note": "*p < 0.05; **p < 0.01; ***p < 0.001."
+  },
+  "qca-educational-research": {
+    "src": "/images/research-figures/qca-educational-research-fig-8.webp",
+    "full": "/images/research-figures/qca-educational-research-fig-8.png",
+    "width": 1200,
+    "height": 553,
+    "original_width": 1583,
+    "original_height": 730,
+    "number": 8,
+    "caption": "A framework for QCA measurement and reporting.",
+    "alt": "Three columns outline core QCA reporting, questionnaire measurement and analytical checks guided by the research question.",
+    "source": {
+      "doi": "10.1002/rev3.70265",
+      "pdf_page": 16,
+      "pdf_sha256": "52dc6c9cadf76b07ae8212ea4ea92cc2f05884828bd284c54637092eb1fdbfa3",
+      "image_index": 1,
+      "image_xref": 401,
+      "bbox": [
+        52.4322,
+        465.5822,
+        432.2922,
+        640.7822
+      ],
+      "method": "Original embedded PDF figure; no content cropping or redrawing"
+    }
   }
 }

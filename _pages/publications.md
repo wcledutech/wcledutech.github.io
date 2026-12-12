@@ -488,6 +488,7 @@ author_profile: true
 ## Authored Journal Paper - First Author
 
 - **Wang, C. L.**, Xu, X. T., Lin, Y. P., & Chen, X. J.\* (2026). Designing and iteratively improving programming learning platforms from Meta classroom to I-learning ecosystem: symphony of design-based and action research. *Interactive Technology and Smart Education*, 1–24. [https://doi.org/10.1108/itse-06-2026-0243](https://doi.org/10.1108/itse-06-2026-0243) (ESCI)
+- **Wang, C. L.**, Fang, X. J., Mao, W. Y., Wang, H. M., Chen, X. J., & Lin, Y. P.\* (2026). Qualitative comparative analysis in educational research: A systematic mapping and methodological appraisal of QCA studies. *Review of Education, 14*(3), e70265. [https://doi.org/10.1002/rev3.70265](https://doi.org/10.1002/rev3.70265) (ESCI)
 - **Wang, C. L.**, Chen, Y. F., Hu, Z. B., Li, Y. Y., & Gu, X. Q.* (2025). The journey of challenges and victories: Exploring the transformation action framework in the GenAI era from multifaceted policies. *Educational Technology Research and Development*, 1-43. [https://doi.org/10.1007/s11423-025-10535-5](https://doi.org/10.1007/s11423-025-10535-5) (SSCI Q1)
 - **Wang, C. L.**, Chen, X. J.\*, Hu Z. B., Jin, S. & Gu, X. Q. (2025). Deconstructing University Learners’ Adoption Intention towards AIGC Technology: A Mixed-Methods Study Using ChatGPT as an Example. *Journal of Computer Assisted Learning*, 41, e13117. [https://doi.org/10.1111/jcal.13117](https://doi.org/10.1111/jcal.13117) (SSCI Q1; ESI 0.1 % hot paper🔥 in 2025; ESI 1% highly cited paper🏆)
 - **Wang, C. L.**, Chen, X. J., Li Y. F., Wang, P. J., Wang, H. M. & Li, Y. Y.* (2025). MetaClassroom: A New Paradigm and Experience for Programming Education. *Journal of Educational Computing Research*, 63(4), 864-901. [https://doi.org/10.1177/07356331251322470](https://doi.org/10.1177/07356331251322470) (SSCI Q1)
@@ -670,8 +671,9 @@ author_profile: true
 </details>
 
 <details class="method-group" markdown="1">
-<summary>Systematic Literature Review <span class="method-count">7 studies</span></summary>
+<summary>Systematic Literature Review <span class="method-count">8 studies</span></summary>
 
+- **Wang, C. L.**, Fang, X. J., Mao, W. Y., Wang, H. M., Chen, X. J., & Lin, Y. P.\* (2026). Qualitative comparative analysis in educational research: A systematic mapping and methodological appraisal of QCA studies. *Review of Education, 14*(3), e70265. [https://doi.org/10.1002/rev3.70265](https://doi.org/10.1002/rev3.70265)
 - Yu, T., **Wang, C. L.**, Bian, Q., & Teoh, A. P. (2024). Acceptance of or resistance to facial recognition payment: A systematic review. *Journal of Consumer Behaviour*, 23(6), 2933-2951. [https://doi.org/10.1002/cb.2385](https://doi.org/10.1002/cb.2385)
 
 - Jing, Y. H., **Wang, C. L.**, Chen, Y., Wang, H. M., Yu, T., & Shadiev, R.* (2024). Bibliometric mapping techniques in educational technology research: A systematic literature review. *Education and Information Technologies*, 29(8), 9283-9311. [https://doi.org/10.1007/s10639-023-12178-6](https://doi.org/10.1007/s10639-023-12178-6)
@@ -680,6 +682,12 @@ author_profile: true
 - Liu, X. C., Tang, Q. W., Wu, W. T., Chen, X. J., & **Wang, C. L.**\* (2026). GenAI-agents in education: A systematic review of macro-level trends, educational roles, theoretical foundations and future agendas. *Interactive Learning Environments*, 1-23. [https://doi.org/10.1080/10494820.2026.2672562](https://doi.org/10.1080/10494820.2026.2672562)
 - Chen, X. J., Hu, Z. B., Li, Y. Y. & **Wang, C. L.**\* (2025). The journey of challenges and triumphs: a systematic literature review of the dynamic evolution of human-centered artificial intelligence in education. *Interactive Learning Environments*, 33(8), 4906-4931. [https://doi.org/10.1080/10494820.2025.2472288](https://doi.org/10.1080/10494820.2025.2472288)
 - Liu, W. S., Chen, L. J., Zhong, X. T., Liu, W., Chen, X. J., & **Wang, C. L.**\* (2025). Thinking outside the box: A systematic review of gamification trends in children's dance. *Research in Dance Education*, 1-30. [https://doi.org/10.1080/14647893.2025.2570912](https://doi.org/10.1080/14647893.2025.2570912)
+</details>
+
+<details class="method-group" markdown="1">
+<summary>Topic Modeling (BERTopic) <span class="method-count">1 study</span></summary>
+
+- **Wang, C. L.**, Fang, X. J., Mao, W. Y., Wang, H. M., Chen, X. J., & Lin, Y. P.\* (2026). Qualitative comparative analysis in educational research: A systematic mapping and methodological appraisal of QCA studies. *Review of Education, 14*(3), e70265. [https://doi.org/10.1002/rev3.70265](https://doi.org/10.1002/rev3.70265)
 </details>
 
 <details class="method-group" markdown="1">
