@@ -68,7 +68,7 @@ author_profile: true
 
 .publication-metrics {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(7, minmax(0, 1fr));
   gap: 0;
   margin-top: 28px;
   padding-top: 24px;
@@ -77,7 +77,7 @@ author_profile: true
 
 .publication-metric {
   min-width: 0;
-  padding: 0 16px;
+  padding: 0 clamp(8px, 1vw, 14px);
   border-left: 1px solid #dce2e0;
 }
 
@@ -427,12 +427,16 @@ author_profile: true
     padding: 20px;
   }
 
-  .publication-metric:nth-child(odd) {
+  .publication-metric:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .publication-metric:nth-child(even) {
     padding-left: 0;
     border-left: 0;
   }
 
-  .publication-metric:nth-child(n + 3) {
+  .publication-metric:nth-child(n + 2) {
     border-top: 1px solid #dce2e0;
   }
 }
@@ -475,10 +479,7 @@ author_profile: true
   <p class="publication-hero-copy"><strong>Chengliang Wang</strong>’s recent research takes the development of intelligent learning environments and the vertical design of AI Agents as its starting point, anchored by three core foci: learner experience, behavioral modeling, and cognitive development. Through this framework, he explores the empowering potential of cutting-edge intelligent technologies across teaching, learning, administration, and educational assessment. Furthermore, he has actively advanced the cultivation of AI literacy among students and teachers, alongside the development of related curricula.</p>
   <p class="publication-hero-copy">As a first or corresponding author, <strong>Wang</strong> has published 31 SSCI-indexed papers, 18 of which are ranked in Q1 and Q2 according to the 2025 Chinese Academy of Sciences (CAS) journal ranking system. Proficient in over twenty research methods commonly utilized in the social sciences, his work has been accepted by prominent journals including the Journal of Educational Computing Research, Journal of Computer Assisted Learning, Educational Technology Research and Development, British Journal of Educational Technology, and Education and Information Technologies. Notably, 18 of his publications have been recognized as ESI Top 1% Highly Cited Papers, with 5 previously designated as ESI Top 0.1% Hot Papers.</p>
   <div class="publication-metrics" aria-label="Publication overview">
-    <div class="publication-metric"><strong>57</strong><span>SSCI/SCI papers</span></div>
-    <div class="publication-metric"><strong>31</strong><span>First-author and corresponding-author studies</span></div>
-    <div class="publication-metric"><strong>18</strong><span>ESI 1% highly cited papers</span></div>
-    <div class="publication-metric"><strong>5</strong><span>ESI 0.1% hot papers</span></div>
+    {% include publication-impact-metrics.html metric_class="publication-metric" %}
     <div class="publication-metric"><strong>{{ site.data.intellectual_property.software.size }}</strong><span>Software copyrights</span></div>
     <div class="publication-metric"><strong>{{ site.data.intellectual_property.patents.size }}</strong><span>Patents</span></div>
   </div>
@@ -486,6 +487,7 @@ author_profile: true
 
 ## Authored Journal Paper - First Author
 
+- **Wang, C. L.**, Xu, X. T., Lin, Y. P., & Chen, X. J.\* (2026). Designing and iteratively improving programming learning platforms from Meta classroom to I-learning ecosystem: symphony of design-based and action research. *Interactive Technology and Smart Education*, 1–24. [https://doi.org/10.1108/itse-06-2026-0243](https://doi.org/10.1108/itse-06-2026-0243) (ESCI)
 - **Wang, C. L.**, Chen, Y. F., Hu, Z. B., Li, Y. Y., & Gu, X. Q.* (2025). The journey of challenges and victories: Exploring the transformation action framework in the GenAI era from multifaceted policies. *Educational Technology Research and Development*, 1-43. [https://doi.org/10.1007/s11423-025-10535-5](https://doi.org/10.1007/s11423-025-10535-5) (SSCI Q1)
 - **Wang, C. L.**, Chen, X. J.\*, Hu Z. B., Jin, S. & Gu, X. Q. (2025). Deconstructing University Learners’ Adoption Intention towards AIGC Technology: A Mixed-Methods Study Using ChatGPT as an Example. *Journal of Computer Assisted Learning*, 41, e13117. [https://doi.org/10.1111/jcal.13117](https://doi.org/10.1111/jcal.13117) (SSCI Q1; ESI 0.1 % hot paper🔥 in 2025; ESI 1% highly cited paper🏆)
 - **Wang, C. L.**, Chen, X. J., Li Y. F., Wang, P. J., Wang, H. M. & Li, Y. Y.* (2025). MetaClassroom: A New Paradigm and Experience for Programming Education. *Journal of Educational Computing Research*, 63(4), 864-901. [https://doi.org/10.1177/07356331251322470](https://doi.org/10.1177/07356331251322470) (SSCI Q1)
@@ -540,6 +542,7 @@ author_profile: true
 <details class="publication-group" id="other-author-publications" markdown="1">
 <summary>Authored Journal Paper - Other Author <span class="method-count">Click to expand</span></summary>
 
+- Xu, J., **Wang, C. L.**, Luo, Y. Y., Yang, H. L., Wu, H. N., & Wu, Y. H.\* (2027). Frictionless tools, regulated minds: Designing GenAI diagnostic scaffolding for self-regulated learning in higher education. *The Internet and Higher Education, 72*, Article 101125. Published online in 2026. [https://doi.org/10.1016/j.iheduc.2026.101125](https://doi.org/10.1016/j.iheduc.2026.101125) (SSCI)
 - Yu, T., Zeng, Z. K., Liu, T., & **Wang, C. L.** (2026). Virtual streamers, real purchases: The roles of anthropomorphism, interactivity, and presence in e-commerce live streaming. *International Journal of Contemporary Hospitality Management, 38*(13), 239-263. [https://doi.org/10.1108/IJCHM-02-2026-0155](https://doi.org/10.1108/IJCHM-02-2026-0155)
 - Xu, J., Luo, Y. Y.\*, **Wang, C. L.**, & Wu, H. N. (2026). Trust the messenger, then the message: Unpacking the cross-route logic of danmaku engagement. *Aslib Journal of Information Management*, 1-26. [https://doi.org/10.1108/AJIM-01-2026-0111](https://doi.org/10.1108/AJIM-01-2026-0111)
 - Yu, T., Teoh, A. P., Tu, Q. Y., & **Wang, C. L.** (2026). Quality, norms and privacy in AI chatbot adoption: A multigroup analysis. *International Journal of Contemporary Hospitality Management, 38*(5), 1701-1724. [https://doi.org/10.1108/IJCHM-08-2025-1167](https://doi.org/10.1108/IJCHM-08-2025-1167)
@@ -596,11 +599,12 @@ author_profile: true
 <p class="method-lead">The following expandable index reorganizes selected publications by research method. Click a method category to view the related studies.</p>
 
 <details class="method-group" markdown="1">
-<summary>Quasi-Experimental and Experimental Studies <span class="method-count">8 studies</span></summary>
+<summary>Quasi-Experimental and Experimental Studies <span class="method-count">9 studies</span></summary>
 
 - **Wang, C. L.**, Chen, X. J., Li Y. F., Wang, P. J., Wang, H. M. & Li, Y. Y.* (2025). MetaClassroom: A New Paradigm and Experience for Programming Education. *Journal of Educational Computing Research*, 63(4), 864-901. [https://doi.org/10.1177/07356331251322470](https://doi.org/10.1177/07356331251322470)
-
 - Wang, H. M., **Wang, C. L.**, Chen, Z., Liu, F., Bao, C. J. & Xu, X. L.* (2025). Impact of AI-Agent-supported Collaborative Learning on the Learning Outcomes of University Programming Courses. *Education and Information Technologies*, 30, 17717-17749. [https://doi.org/10.1007/s10639-025-13487-8](https://doi.org/10.1007/s10639-025-13487-8)
+
+- Xu, J., **Wang, C. L.**, Luo, Y. Y., Yang, H. L., Wu, H. N., & Wu, Y. H.\* (2027). Frictionless tools, regulated minds: Designing GenAI diagnostic scaffolding for self-regulated learning in higher education. *The Internet and Higher Education, 72*, Article 101125. Published online in 2026. [https://doi.org/10.1016/j.iheduc.2026.101125](https://doi.org/10.1016/j.iheduc.2026.101125)
 
 - Wang, J. Q., **Wang, C. L.**, Xiao, T., Zhang, X. Y. (2025). Enhancing English Language Learning Through Moral Dilemmas: A Comparative Study of GPT and Human-Written Stories. *Language Teaching Research*, 1-32. [https://doi.org/10.1177/13621688251391412](https://doi.org/10.1177/13621688251391412)
 - Mo C. Y., **Wang C. L.**\*, Dai J. & Jin P. Q. (2022). Video Playback Speed Influence on Learning Effect From the Perspective of Personalized Adaptive Learning: A Study Based on Cognitive Load Theory. *Frontiers in Psychology*, 13, 839982. [https://doi.org/10.3389/fpsyg.2022.839982](https://doi.org/10.3389/fpsyg.2022.839982)
@@ -608,6 +612,12 @@ author_profile: true
 - Wang, J. Y., Chen, X. J., Hu, Z. B., Yang, J. W., & **Wang, C. L.**\* (2025). Fuel for the mind: Exploring coffee's impact on university learning performance and experience. *British Food Journal*, 127(12), 4767-4788. [https://doi.org/10.1108/BFJ-11-2024-1178](https://doi.org/10.1108/BFJ-11-2024-1178)
 - Xiao, Z. H., Wang, H. M.\*, Jin, S., Lai, Y. T., Cao, Y., Zhang, Y. X., & **Wang, C. L.**\* (2026). Human-AI collaborative learning ecosystem: Effects of multi-agent-based programming learning on learning outcomes, computational thinking, and behavioral patterns in higher education. *International Journal of Human-Computer Interaction*, 1-22. [https://doi.org/10.1080/10447318.2026.2692021](https://doi.org/10.1080/10447318.2026.2692021)
 - Pian, Y.\*, Yang, F., Di, Z. F., & **Wang, C. L.** (2026). "My culture is as good as yours": Designing an AI agent to support intercultural understanding in rural EFL classrooms. In E. G. Blanchard, G. Chen, M. Chi, & S. Isotani (Eds.), *Artificial Intelligence in Education. Late Breaking Results, WideAIED, Practitioners, Industry and Policies, Blue Sky, Doctoral Consortium, FoL Workshops and Tutorials, FoL Invited Papers* (Communications in Computer and Information Science, Vol. 3032, pp. 308-318). Springer Nature Switzerland. [https://doi.org/10.1007/978-3-032-29791-4_24](https://doi.org/10.1007/978-3-032-29791-4_24)
+</details>
+
+<details class="method-group" markdown="1">
+<summary>Design-Based Research and Action Research <span class="method-count">1 study</span></summary>
+
+- **Wang, C. L.**, Xu, X. T., Lin, Y. P., & Chen, X. J.\* (2026). Designing and iteratively improving programming learning platforms from Meta classroom to I-learning ecosystem: symphony of design-based and action research. *Interactive Technology and Smart Education*, 1–24. [https://doi.org/10.1108/itse-06-2026-0243](https://doi.org/10.1108/itse-06-2026-0243)
 </details>
 
 <details class="method-group" markdown="1">
@@ -683,9 +693,10 @@ author_profile: true
 </details>
 
 <details class="method-group" markdown="1">
-<summary>Meta-Ethnography and Other Ethnographic Approaches (e.g., ENA) <span class="method-count">2 studies</span></summary>
+<summary>Meta-Ethnography and Other Ethnographic Approaches (e.g., ENA) <span class="method-count">3 studies</span></summary>
 
 - **Wang, C. L.**, Chen, Y. F., Hu, Z. B., Li, Y. Y., & Gu, X. Q.* (2025). The journey of challenges and victories: Exploring the transformation action framework in the GenAI era from multifaceted policies. *Educational Technology Research and Development*, 73, 2951-2993. [https://doi.org/10.1007/s11423-025-10535-5](https://doi.org/10.1007/s11423-025-10535-5)
+- Xu, J., **Wang, C. L.**, Luo, Y. Y., Yang, H. L., Wu, H. N., & Wu, Y. H.\* (2027). Frictionless tools, regulated minds: Designing GenAI diagnostic scaffolding for self-regulated learning in higher education. *The Internet and Higher Education, 72*, Article 101125. Published online in 2026. [https://doi.org/10.1016/j.iheduc.2026.101125](https://doi.org/10.1016/j.iheduc.2026.101125)
 - Liu, Y. C., Xu, G. R., Yuan, S., Zhou, C., & **Wang, C. L.**\* (2024). Assessment as learning: Evidence based on meta-analysis and quantitative ethnography research. *Studies in Educational Evaluation*, 83, 101423. [https://doi.org/10.1016/j.stueduc.2024.101423](https://doi.org/10.1016/j.stueduc.2024.101423)
 </details>
 

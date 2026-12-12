@@ -57,7 +57,7 @@ research_sidebar_nav: true
 
 .research-metrics {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 0;
   margin-top: 28px;
   padding-top: 24px;
@@ -355,13 +355,7 @@ research_sidebar_nav: true
     border-top: 1px solid #dce2e0;
   }
 
-  .research-metric:first-child {
-    grid-column: 1 / -1;
-    padding: 20px 0;
-    border-top: 0;
-  }
-
-  .research-metric:nth-child(even) {
+  .research-metric:nth-child(odd) {
     padding-left: 0;
     border-left: 0;
   }
@@ -408,10 +402,7 @@ research_sidebar_nav: true
     </p>
     <div class="research-metrics" aria-label="Research overview">
       <div class="research-metric"><strong>7</strong><span>Research directions</span></div>
-      <div class="research-metric"><strong>56</strong><span>SSCI/SCI papers</span></div>
-      <div class="research-metric"><strong>30</strong><span>First-author and corresponding-author studies</span></div>
-      <div class="research-metric"><strong>18</strong><span>ESI 1% highly cited papers</span></div>
-      <div class="research-metric"><strong>5</strong><span>ESI 0.1% hot papers</span></div>
+      {% include publication-impact-metrics.html metric_class="research-metric" %}
     </div>
   </section>
 

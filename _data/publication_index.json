@@ -1,5 +1,25 @@
 [
   {
+    "doi": "10.1108/itse-06-2026-0243",
+    "title": "Designing and iteratively improving programming learning platforms from Meta classroom to I-learning ecosystem: symphony of design-based and action research",
+    "authors": [
+      "Chengliang Wang",
+      "Xinting Xu",
+      "Yupeng Lin",
+      "Xiaojiao Chen"
+    ],
+    "year": 2026,
+    "journal": "Interactive Technology and Smart Education",
+    "category": "journal-article",
+    "citation_text": "Wang, C. L., Xu, X. T., Lin, Y. P., & Chen, X. J. (2026). Designing and iteratively improving programming learning platforms from Meta classroom to I-learning ecosystem: symphony of design-based and action research. Interactive Technology and Smart Education, 1–24. https://doi.org/10.1108/itse-06-2026-0243",
+    "url": "https://doi.org/10.1108/itse-06-2026-0243",
+    "published_online": "2026-12-08",
+    "corresponding_authors": [
+      "Xiaojiao Chen"
+    ],
+    "citation_index": "ESCI"
+  },
+  {
     "doi": "10.1007/s00371-025-04265-1",
     "title": "Enhancing real-time facial emotion recognition in classrooms via Attention-ResNet optimization",
     "authors": [
@@ -82,6 +102,29 @@
     "corresponding_authors": [
       "Chengliang Wang"
     ]
+  },
+  {
+    "doi": "10.1016/j.iheduc.2026.101125",
+    "title": "Frictionless tools, regulated minds: Designing GenAI diagnostic scaffolding for self-regulated learning in higher education",
+    "authors": [
+      "Jun Xu",
+      "Chengliang Wang",
+      "Yuying Luo",
+      "Hailiang Yang",
+      "Huina Wu",
+      "Yonghe Wu"
+    ],
+    "year": 2026,
+    "journal": "The Internet and Higher Education",
+    "category": "journal-article",
+    "citation_text": "Xu, J., Wang, C. L., Luo, Y. Y., Yang, H. L., Wu, H. N., & Wu, Y. H. (2027). Frictionless tools, regulated minds: Designing GenAI diagnostic scaffolding for self-regulated learning in higher education. The Internet and Higher Education, 72, Article 101125. https://doi.org/10.1016/j.iheduc.2026.101125",
+    "url": "https://doi.org/10.1016/j.iheduc.2026.101125",
+    "published_online": "2026-11-25",
+    "corresponding_authors": [
+      "Yonghe Wu"
+    ],
+    "citation_index": "SSCI",
+    "issue_year": 2027
   },
   {
     "doi": "10.1016/j.ijme.2025.101323",
