@@ -13,7 +13,7 @@ author_profile: true
     <h1>Research highlights</h1>
   </header>
 
-  {% assign groups = site.data.research_highlights | group_by: 'topic' %}
+  {% assign groups = site.data.research_highlights | where_exp: "paper", "paper.featured != false" | group_by: 'topic' %}
   <nav class="highlight-topics" aria-label="Research topics">
     {% for group in groups %}
     <a href="#research-topic-{{ forloop.index }}" data-ss-opts='{"offset": -96}'>
