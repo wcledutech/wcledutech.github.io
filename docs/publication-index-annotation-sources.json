@@ -1231,6 +1231,46 @@
         "https://journals.sagepub.com/doi/10.1177/07356331261494349",
         "https://api.crossref.org/works/10.1177%2F07356331261494349"
       ]
+    },
+    {
+      "doi": "10.1108/itse-06-2026-0243",
+      "title": "Designing and iteratively improving programming learning platforms from Meta classroom to I-learning ecosystem: symphony of design-based and action research",
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=C_PHTMsAAAAJ&citation_for_view=C_PHTMsAAAAJ:NhqRSupF_l8C",
+      "scholar_byline": "CL Wang, XT Xu, YP Lin, XJ Chen*",
+      "role_source": "Google Scholar profile byline",
+      "co_first_authors": [],
+      "corresponding_authors": [
+        "Xiaojiao Chen"
+      ],
+      "highly_cited": false,
+      "hot_paper_years": [],
+      "award_source": null,
+      "checked_on": "2026-12-12",
+      "bibliographic_sources": [
+        "https://doi.org/10.1108/itse-06-2026-0243",
+        "https://www.scilit.com/publications/e4c10130d531b7c5667fe475cc3f5634",
+        "https://api.crossref.org/works/10.1108/itse-06-2026-0243"
+      ]
+    },
+    {
+      "doi": "10.1016/j.iheduc.2026.101125",
+      "title": "Frictionless tools, regulated minds: Designing GenAI diagnostic scaffolding for self-regulated learning in higher education",
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=C_PHTMsAAAAJ&citation_for_view=C_PHTMsAAAAJ:abG-DnoFyZgC",
+      "scholar_byline": "J Xu, CL Wang, YY Luo, HL Yang, HN Wu, YH Wu*",
+      "role_source": "Google Scholar profile byline",
+      "co_first_authors": [],
+      "corresponding_authors": [
+        "Yonghe Wu"
+      ],
+      "highly_cited": false,
+      "hot_paper_years": [],
+      "award_source": null,
+      "checked_on": "2026-12-12",
+      "bibliographic_sources": [
+        "https://doi.org/10.1016/j.iheduc.2026.101125",
+        "https://www.sciencedirect.com/science/article/pii/S1096751626000527",
+        "https://api.crossref.org/works/10.1016/j.iheduc.2026.101125"
+      ]
     }
   ],
   "last_scholar_sync_on": "2026-10-22",

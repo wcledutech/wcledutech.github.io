@@ -21,7 +21,7 @@ class PublicationIndexOrderingTest(unittest.TestCase):
         self.assertEqual(PAPERS, ordered)
         self.assertEqual(PAPERS, original)
         self.assertEqual(ordered, ordered_publications(list(reversed(PAPERS)), POLICY))
-        self.assertEqual(len({p["doi"].lower() for p in ordered}), 84)
+        self.assertEqual(len({p["doi"].lower() for p in ordered}), 86)
         self.assertEqual({p["doi"]: p for p in ordered}, {p["doi"]: p for p in original})
 
     def test_every_year_has_journals_before_conferences_and_other_records(self):
@@ -118,7 +118,7 @@ class PublicationIndexOrderingTest(unittest.TestCase):
 
     def test_first_author_journals_use_numeric_jif_descending(self):
         expected = {
-            2026: ["10.1007/s00371-025-04265-1"],
+            2026: ["10.1108/itse-06-2026-0243", "10.1007/s00371-025-04265-1"],
             2025: [
                 "10.1177/07356331251322470", "10.1080/10447318.2024.2383033",
                 "10.1111/jcal.13117", "10.1007/s11423-025-10535-5",
@@ -156,7 +156,8 @@ class PublicationIndexOrderingTest(unittest.TestCase):
             self.assertEqual(publication_group(indexed[doi], POLICY), 1)
         year_2026 = [p for p in PAPERS if int(p["year"]) == 2026]
         self.assertEqual(year_2026[-1]["doi"], "10.1007/978-3-032-29791-4_24")
-        self.assertEqual([p["doi"] for p in year_2026[:2]], [
+        self.assertEqual([p["doi"] for p in year_2026[:3]], [
+            "10.1108/itse-06-2026-0243",
             "10.1007/s00371-025-04265-1", "10.2139/ssrn.6968861",
         ])
         preprint = indexed["10.2139/ssrn.6968861"]
