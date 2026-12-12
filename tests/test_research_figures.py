@@ -148,11 +148,19 @@ class ResearchFiguresTest(unittest.TestCase):
         self.assertIn('width="{{ figure.width }}" height="{{ figure.height }}"', template)
         self.assertLess(template.index("<img src="), template.index("<figcaption>"))
         self.assertIn('href="{{ figure.full | relative_url }}" target="_blank" rel="noopener"', template)
-        self.assertIn('href="{{ figure.full | relative_url }}?view=original"', template)
+        self.assertEqual(template.count("<img "), 1)
+        self.assertIn('href="{{ paper.source_url | escape }}" target="_blank"', template)
+        for paper in self.papers:
+            figure = self.figures[paper["slug"]]
+            if "panels" in figure:
+                selected = [p for p in figure["panels"] if p["label"] == paper["preview_panel"]]
+                self.assertEqual(len(selected), 1, paper["slug"])
+            self.assertTrue(paper["list_summary"] and paper["list_summary_zh"])
+            self.assertIn("Chengliang Wang", paper["authors"])
+            self.assertEqual(paper["source_url"].lower(), "https://doi.org/" + paper["doi"].lower())
         self.assertNotIn("fa-expand-alt", template)
         css = (ROOT / "assets/css/research-highlights-page.css").read_text(encoding="utf-8")
         self.assertIn("object-fit: contain", css)
-        self.assertIn("aspect-ratio: 4 / 3", css)
 
 
 if __name__ == "__main__":
