@@ -6,7 +6,6 @@ excerpt: "Explore Chengliang Wang's research on programming education, generativ
 author_profile: true
 ---
 <link rel="stylesheet" href="{{ '/assets/css/research-highlights.css' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/css/research-guides.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 <link rel="stylesheet" href="{{ '/assets/css/research-highlights-page.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
 <div class="research-hub research-highlights-page">
@@ -14,23 +13,15 @@ author_profile: true
     <h1>Research highlights</h1>
   </header>
 
-  <section id="research-guides" class="guide-entry-section" aria-label="Research guides">
-    <ul class="guide-entry-list">
-      {% for guide in site.data.research_guides %}
-      <li class="highlight-guide">
-        <div class="highlight-guide-marker" aria-hidden="true">
-          <span>0{{ forloop.index }}</span>
-          <i class="fas {% cycle 'fa-layer-group', 'fa-code', 'fa-lightbulb' %}"></i>
-        </div>
-        <h2><a href="{{ guide.url | relative_url }}">{{ guide.short_title | escape }}</a></h2>
-        <p class="highlight-guide-description">{{ guide.description | escape }}</p>
-        <div class="highlight-guide-links">
-          <a href="{{ guide.url | relative_url }}">Read research guide <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
-        </div>
-      </li>
-      {% endfor %}
-    </ul>
-  </section>
+  <nav id="research-guides" class="highlight-guides" aria-label="Research guides">
+    {% for guide in site.data.research_guides %}
+    <a href="{{ guide.url | relative_url }}" title="{{ guide.description | escape }}">
+      <i class="fas {% cycle 'fa-layer-group', 'fa-code', 'fa-lightbulb' %}" aria-hidden="true"></i>
+      <span>{{ guide.short_title | escape }}</span>
+      <i class="fas fa-arrow-right" aria-hidden="true"></i>
+    </a>
+    {% endfor %}
+  </nav>
 
   <div id="research-results">
     {% assign groups = site.data.research_highlights | group_by: 'topic' %}
@@ -40,42 +31,28 @@ author_profile: true
         <span class="highlights-topic-number" aria-hidden="true">0{{ forloop.index }}</span>
         <h2 id="research-topic-{{ forloop.index }}">{{ group.name | escape }}</h2>
       </div>
-      <div class="highlights-paper-grid">
-        {% for paper in group.items %}
-        <article class="research-card">
-          <p class="research-label">{{ paper.journal | escape }} <span aria-hidden="true">·</span> <span class="highlights-paper-year">{{ paper.year }}</span></p>
+      {% for paper in group.items %}
+      {% assign figure = site.data.research_figures[paper.slug] %}
+      {% if figure.panels %}
+        {% assign figure = figure.panels | where: 'label', paper.preview_panel | first %}
+      {% endif %}
+      <article class="highlight-row">
+        <figure class="highlight-visual">
+          <a href="{{ figure.full | relative_url }}" target="_blank" rel="noopener" data-no-lightbox title="{{ figure.title | default: figure.caption | escape }}">
+            <img src="{{ figure.src | relative_url }}" width="{{ figure.width }}" height="{{ figure.height }}" alt="{{ figure.alt | escape }}" loading="lazy" decoding="async">
+          </a>
+          <figcaption>{{ figure.title | default: figure.caption | escape }}{% if figure.note %} {{ figure.note | escape }}{% endif %}</figcaption>
+        </figure>
+        <div class="highlight-body">
           <h3><a href="{{ paper.url | relative_url }}">{{ paper.title | escape }}</a></h3>
-          {% assign figure = site.data.research_figures[paper.slug] %}
-          {% if figure %}
-          <figure class="highlights-paper-figure">
-            {% if figure.panels %}
-            <div class="highlights-figure-composite{% if figure.layout %} highlights-layout-{{ figure.layout }}{% endif %}" role="group" aria-label="{{ figure.caption | escape }}">
-              {% for panel in figure.panels %}
-              <div class="highlights-figure-panel">
-                <a class="highlights-panel-image" href="{{ panel.full | relative_url }}" target="_blank" rel="noopener" title="{{ panel.reference | escape }}. {{ panel.title | escape }}" aria-label="Enlarge {{ panel.reference | escape }} from {{ paper.title | escape }}">
-                  <img src="{{ panel.src | relative_url }}" width="{{ panel.width }}" height="{{ panel.height }}" alt="{{ panel.alt | escape }}" loading="lazy" decoding="async">
-                </a>
-                <p class="highlights-panel-caption">{% unless figure.layout %}<span>{{ panel.label }}</span> {% endunless %}{{ panel.title | escape }}</p>
-              </div>
-              {% endfor %}
-            </div>
-            {% else %}
-            <a class="highlights-figure-image" href="{{ figure.full | relative_url }}" target="_blank" rel="noopener" title="Figure {{ figure.number }}. {{ figure.caption | escape }}{% if figure.note %} {{ figure.note | escape }}{% endif %}" aria-label="Enlarge Figure {{ figure.number }} from {{ paper.title | escape }}">
-              <img src="{{ figure.src | relative_url }}" width="{{ figure.width }}" height="{{ figure.height }}" alt="{{ figure.alt | escape }}" loading="lazy" decoding="async">
-            </a>
-            {% endif %}
-            <figcaption>
-              <span class="highlights-figure-caption"><strong>{% if figure.label %}{{ figure.label | escape }}{% else %}Figure {{ figure.number }}{% endif %}.</strong> {{ figure.caption | escape }}{% if figure.note %}<span class="highlights-figure-note">{{ figure.note | escape }}</span>{% endif %}</span>
-              <a class="highlights-figure-expand" href="{{ figure.full | relative_url }}?view=original" target="_blank" rel="noopener" title="{% if figure.panels %}Open complete composition in a new tab{% else %}Open original image in a new tab{% endif %}" aria-label="{% if figure.panels %}View complete composition{% else %}View original Figure {{ figure.number }}{% endif %} from {{ paper.title | escape }} (opens in a new tab)"><i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
-            </figcaption>
-          </figure>
-          {% endif %}
-          <p class="highlights-paper-summary"{% if paper.summary_zh %} data-zh="{{ paper.summary_zh | escape }}"{% endif %}>{{ paper.summary | escape }}</p>
-          <p class="highlights-paper-method"><strong>Study design.</strong> {{ paper.method | escape }}</p>
-          <p class="highlights-paper-link"><a href="{{ paper.url | relative_url }}">Read summary, abstract and citation <i class="fas fa-arrow-right" aria-hidden="true"></i></a></p>
-        </article>
-        {% endfor %}
-      </div>
+          <p class="highlight-authors">{% for author in paper.authors %}{% if author == 'Chengliang Wang' %}<strong>{{ author | escape }}</strong>{% else %}{{ author | escape }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+          {% assign year_text = paper.year | append: '' %}
+          <p class="highlight-venue"><em>{{ paper.journal | escape_once }}</em>{% unless paper.journal contains year_text %} · {{ paper.year }}{% endunless %}</p>
+          <p class="highlight-summary" data-zh="{{ paper.list_summary_zh | default: paper.summary_zh | escape }}">{{ paper.list_summary | default: paper.summary | escape }}</p>
+          <a class="highlight-read" href="{{ paper.source_url | escape }}" target="_blank" rel="noopener noreferrer"><span data-zh="阅读原文">Read paper</span> <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+        </div>
+      </article>
+      {% endfor %}
     </section>
     {% endfor %}
   </div>
