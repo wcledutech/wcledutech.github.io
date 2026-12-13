@@ -16,9 +16,11 @@
   <div class="author__urls-wrapper">
     <!-- <button class="btn btn--inverse">More Info & Contact</button> -->
     <ul class="author__urls social-icons">
-      {% if site.description %}
-        <li><div style="white-space: normal; margin-bottom: 1em;">{% if page.research_sidebar_nav %}<strong data-zh="王成梁（Chengliang Wang）">{{ author.name }}</strong><span data-zh="，主要研究方向为教育人工智能、编程教育、数字化学习环境与学习者行为建模。">{{ site.description | remove_first: author.name }}</span>{% else %}{{ site.description }}{% endif %}</div></li>
-      {% endif %}
+      <li>
+        <div style="white-space: normal; margin-bottom: 1em;">
+          {% if page.research_sidebar_nav %}<strong data-zh="王成梁（Chengliang Wang）">{{ author.name }}</strong>{% else %}<span data-zh="王成梁（Chengliang Wang）">{{ author.name }}</span>{% endif %}<span data-zh="，主要研究方向为教育人工智能、高阶思维培养、学习动机培养、编程教育、数字化学习环境与学习者行为建模。"> studies artificial intelligence in education, ways to foster higher-order thinking and motivation to learn, programming education, digital learning environments, and learner behavior modeling.</span>
+        </div>
+      </li>
       {% if author.location %}
         <li><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> {{ author.location }}</li>
       {% endif %}
