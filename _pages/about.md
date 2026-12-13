@@ -663,6 +663,7 @@ redirect_from:
       Positive Psychology and Education, Australian Catholic University. His research starts with
       developing intelligent learning environments and designing generative AI (GenAI) tools,
       with three core focuses: learner experience, learner behavior modeling, and cognitive development.
+      He examines how these environments and tools can foster higher-order thinking and strengthen students’ motivation to learn.
       He explores how emerging intelligent technologies can enhance teaching, learning,
       educational management, and assessment.
     </p>

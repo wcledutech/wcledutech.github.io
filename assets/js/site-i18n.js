@@ -1,6 +1,6 @@
 (function () {
   var STORAGE_KEY = 'site_lang';
-  var DICT_URL = '/assets/data/site-i18n-zh.json?v=20261213-hots';
+  var DICT_URL = '/assets/data/site-i18n-zh.json?v=20261213-profile';
   var dictPromise = null;
   var currentLang = 'en';
 
