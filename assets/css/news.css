@@ -84,6 +84,7 @@
 }
 
 .news-gallery figure {
+  display: block;
   margin: 0;
   border: 1px solid #dce2e0;
   border-radius: 7px;
@@ -97,6 +98,7 @@
   display: block;
   margin: 0;
   padding: 10px 6px;
+  font-family: inherit;
   text-align: center;
   color: #425369;
   font-size: 15px;
