@@ -50,7 +50,10 @@ class ResearchFiguresTest(unittest.TestCase):
     def test_previews_are_webp_and_within_page_payload_budget(self):
         size = 0
         for figure in self.figures.values():
-            for image in figure.get("panels", [figure]):
+            images = figure.get("panels", [figure])
+            if "companion" in figure:
+                images = [*images, figure["companion"]]
+            for image in images:
                 self.assertTrue(image["src"].startswith("/images/research-figures/"))
                 data = (ROOT / image["src"].lstrip("/")).read_bytes()
                 self.assertEqual(data[:4], b"RIFF")
@@ -58,6 +61,30 @@ class ResearchFiguresTest(unittest.TestCase):
                 self.assertLessEqual(max(image["width"], image["height"]), 1200)
                 size += len(data)
         self.assertLess(size, 3 * 1024 * 1024)
+
+    def test_highlight_pairs_are_distinct_and_from_the_same_paper(self):
+        paired = set()
+        for paper in self.papers:
+            figure = self.figures[paper["slug"]]
+            if "companion_panel" in paper:
+                panels = {panel["label"]: panel for panel in figure["panels"]}
+                first, second = (panels[paper[k]] for k in ("preview_panel", "companion_panel"))
+            elif "companion" in figure:
+                first, second = figure, figure["companion"]
+            else:
+                continue
+            paired.add(paper["slug"])
+            self.assertNotEqual(first["full"], second["full"])
+            self.assertEqual(first["source"]["pdf_sha256"], second["source"]["pdf_sha256"])
+            self.assertEqual(second["source"]["doi"], paper["doi"])
+            data = (ROOT / second["full"].lstrip("/")).read_bytes()
+            self.assertEqual(struct.unpack(">II", data[16:24]),
+                             (second["original_width"], second["original_height"]))
+        self.assertEqual(paired, {
+            "genai-hots-evidence-framework", "generative-ai-education-policy-framework",
+            "aigc-adoption-ai-literacy-fsqca", "ai-self-regulated-learning-meta-analysis",
+            "classroom-emotion-image-dataset", "qca-educational-research",
+        })
 
     def test_only_the_six_requested_papers_have_compositions(self):
         expected = {

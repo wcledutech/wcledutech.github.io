@@ -236,6 +236,31 @@
         395.1745
       ],
       "method": "Original embedded PDF figure; no content cropping or redrawing"
+    },
+    "companion": {
+      "src": "/images/research-figures/aigc-adoption-ai-literacy-fsqca-fig-2.webp",
+      "full": "/images/research-figures/aigc-adoption-ai-literacy-fsqca-fig-2.png",
+      "width": 1200,
+      "height": 567,
+      "original_width": 1477,
+      "original_height": 698,
+      "number": 2,
+      "caption": "Action decision framework of learners’ adoption intention towards AIGC technology.",
+      "alt": "Learners’ adoption decisions connect individual literacy and perceived value with social influences, attitudes and perceived control.",
+      "source": {
+        "doi": "10.1111/jcal.13117",
+        "pdf_page": 8,
+        "pdf_sha256": "c79387f2a8f2143e5d7c2af632dfc9c4ec5f44d98677770144c593390af47dc8",
+        "image_index": 1,
+        "image_xref": 225,
+        "bbox": [
+          120.4725,
+          34.0158,
+          474.803,
+          201.4748
+        ],
+        "method": "Original embedded PDF figure; no content cropping or redrawing"
+      }
     }
   },
   "ai-self-regulated-learning-meta-analysis": {
@@ -815,6 +840,31 @@
         640.7822
       ],
       "method": "Original embedded PDF figure; no content cropping or redrawing"
+    },
+    "companion": {
+      "src": "/images/research-figures/qca-educational-research-fig-9.webp",
+      "full": "/images/research-figures/qca-educational-research-fig-9.png",
+      "width": 1200,
+      "height": 701,
+      "original_width": 1583,
+      "original_height": 925,
+      "number": 9,
+      "caption": "Reporting of measurement and analytical procedures in questionnaire-based fsQCA studies.",
+      "alt": "Of 64 questionnaire-based fsQCA studies, 55 reported data calibration, 53 tested necessity and 20 tested robustness.",
+      "source": {
+        "doi": "10.1002/rev3.70265",
+        "pdf_page": 17,
+        "pdf_sha256": "52dc6c9cadf76b07ae8212ea4ea92cc2f05884828bd284c54637092eb1fdbfa3",
+        "image_index": 1,
+        "image_xref": 420,
+        "bbox": [
+          52.4139,
+          49.6065,
+          432.3105,
+          271.5157
+        ],
+        "method": "Original embedded PDF figure; no content cropping or redrawing"
+      }
     }
   },
   "bibliometric-mapping-educational-technology": {
@@ -865,6 +915,31 @@
         717.449
       ],
       "method": "Original embedded PDF figure; no content cropping or redrawing"
+    },
+    "companion": {
+      "src": "/images/research-figures/genai-hots-evidence-framework-fig-10.webp",
+      "full": "/images/research-figures/genai-hots-evidence-framework-fig-10.png",
+      "width": 1200,
+      "height": 563,
+      "original_width": 1850,
+      "original_height": 868,
+      "number": 10,
+      "caption": "Evidence-informed conceptual framework of GenAI-supported higher-order thinking development.",
+      "alt": "Task challenges, feedback and reflection help learners develop higher-order thinking and apply it to new problems.",
+      "source": {
+        "doi": "10.1080/10494820.2026.2774928",
+        "pdf_page": 21,
+        "pdf_sha256": "934fd856baeb008bc0c116ec37cbed3d948226d2791de4b3e42557ce6f53dc7b",
+        "image_index": 0,
+        "image_xref": 664,
+        "bbox": [
+          75.5717,
+          508.9896,
+          519.7037,
+          717.3356
+        ],
+        "method": "Original embedded PDF figure; no content cropping or redrawing"
+      }
     }
   }
 }

@@ -31,17 +31,28 @@ author_profile: true
         <h2 id="research-topic-{{ forloop.index }}">{{ group.name | escape }}</h2>
       </div>
       {% for paper in group.items %}
-      {% assign figure = site.data.research_figures[paper.slug] %}
-      {% if figure.panels %}
-        {% assign figure = figure.panels | where: 'label', paper.preview_panel | first %}
+      {% assign artwork = site.data.research_figures[paper.slug] %}
+      {% assign primary = artwork %}
+      {% assign companion = artwork.companion %}
+      {% if artwork.panels %}
+        {% assign primary = artwork.panels | where: 'label', paper.preview_panel | first %}
+        {% if paper.companion_panel %}
+          {% assign companion = artwork.panels | where: 'label', paper.companion_panel | first %}
+        {% endif %}
       {% endif %}
+      {% assign previews = "" | split: "," | push: primary %}
+      {% if companion %}{% assign previews = previews | push: companion %}{% endif %}
       <article class="highlight-row">
-        <figure class="highlight-visual">
-          <a href="{{ figure.full | relative_url }}" target="_blank" rel="noopener" data-no-lightbox title="{{ figure.title | default: figure.caption | escape }}">
-            <img src="{{ figure.src | relative_url }}" width="{{ figure.width }}" height="{{ figure.height }}" alt="{{ figure.alt | escape }}" loading="lazy" decoding="async">
-          </a>
-          <figcaption>{{ figure.title | default: figure.caption | escape }}{% if figure.note %} {{ figure.note | escape }}{% endif %}</figcaption>
-        </figure>
+        <div class="highlight-visual">
+          {% for figure in previews %}
+          <figure>
+            <a href="{{ figure.full | relative_url }}" target="_blank" rel="noopener" data-no-lightbox title="{{ figure.title | default: figure.caption | escape }}">
+              <img src="{{ figure.src | relative_url }}" width="{{ figure.width }}" height="{{ figure.height }}" alt="{{ figure.alt | escape }}" loading="lazy" decoding="async">
+            </a>
+            <figcaption>{{ figure.title | default: figure.caption | escape }}{% if figure.note %} {{ figure.note | escape }}{% endif %}</figcaption>
+          </figure>
+          {% endfor %}
+        </div>
         <div class="highlight-body">
           <h3><a href="{{ paper.url | relative_url }}">{{ paper.title | escape }}</a></h3>
           <p class="highlight-authors">{% for author in paper.authors %}{% if author == 'Chengliang Wang' %}<span class="highlight-owner"><strong>{{ author | escape }}</strong>{% if paper.corresponding_authors contains author %}<sup title="Corresponding author" aria-label="Corresponding author">*</sup>{% endif %}</span>{% else %}{{ author | escape }}{% endif %}{% if paper.co_first_authors contains author %}<sup title="Co-first author" aria-label="Co-first author">#</sup>{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
