@@ -841,5 +841,30 @@
       ],
       "method": "Original embedded PDF figure; no content cropping or redrawing"
     }
+  },
+  "genai-hots-evidence-framework": {
+    "src": "/images/research-figures/genai-hots-evidence-framework-fig-11.webp",
+    "full": "/images/research-figures/genai-hots-evidence-framework-fig-11.png",
+    "width": 1200,
+    "height": 584,
+    "original_width": 1600,
+    "original_height": 779,
+    "number": 11,
+    "caption": "Future agenda roadmap for GenAI-HOTS research.",
+    "alt": "A roadmap groups short-, medium- and long-term priorities for research on generative AI and higher-order thinking into theory, technology, pedagogy and assessment.",
+    "source": {
+      "doi": "10.1080/10494820.2026.2774928",
+      "pdf_page": 22,
+      "pdf_sha256": "934fd856baeb008bc0c116ec37cbed3d948226d2791de4b3e42557ce6f53dc7b",
+      "image_index": 0,
+      "image_xref": 691,
+      "bbox": [
+        106.016,
+        530.362,
+        489.997,
+        717.449
+      ],
+      "method": "Original embedded PDF figure; no content cropping or redrawing"
+    }
   }
 }

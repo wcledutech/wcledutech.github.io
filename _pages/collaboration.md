@@ -522,6 +522,9 @@ Additionally, <a href="https://scholar.google.com/citations?user=Ra8fbcYAAAAJ&hl
     <h3>Learning Motivation and Higher-Order Thinking Cultivation in the GenAI Era</h3>
   </div>
   <p class="ongoing-desc">My doctoral research project, integrating educational psychology, positive psychology, and educational technology to investigate how generative AI shapes learners' academic motivation, engagement, and higher-order thinking development.</p>
+  <ol class="ongoing-refs">
+    <li><strong>Wang, C. L.</strong><sup>#</sup>, Chen, X. J.<sup>#</sup>, Feng, Y. H., Du, R. Q., Zhang, W. X., &amp; Lin, Y. P.<sup>*</sup> (2026). Generative AI and higher-order thinking skills in education (GenAI-HOTS): an evidence framework from a systematic literature synthesis. <em>Interactive Learning Environments</em>. Advance online publication. <a href="https://doi.org/10.1080/10494820.2026.2774928" target="_blank" rel="noopener noreferrer">https://doi.org/10.1080/10494820.2026.2774928</a></li>
+  </ol>
 </article>
 
 <article class="ongoing-card">
@@ -539,6 +542,7 @@ Additionally, <a href="https://scholar.google.com/citations?user=Ra8fbcYAAAAJ&hl
   </div>
   <p class="ongoing-desc">Applying computational text-mining and topic-modeling techniques—such as <strong>BERTopic</strong> and <strong>LDA</strong>—to uncover latent thematic structures, discourse patterns, and research trends from educational and academic text corpora.</p>
   <ol class="ongoing-refs">
+    <li><strong>Wang, C. L.</strong><sup>#</sup>, Chen, X. J.<sup>#</sup>, Feng, Y. H., Du, R. Q., Zhang, W. X., &amp; Lin, Y. P.<sup>*</sup> (2026). Generative AI and higher-order thinking skills in education (GenAI-HOTS): an evidence framework from a systematic literature synthesis. <em>Interactive Learning Environments</em>. Advance online publication. <a href="https://doi.org/10.1080/10494820.2026.2774928" target="_blank" rel="noopener noreferrer">https://doi.org/10.1080/10494820.2026.2774928</a></li>
     <li>Wang, C. L., Fang, X. J., Mao, W. Y., Wang, H. M., Chen, X. J., &amp; Lin, Y. P. (2026). Qualitative comparative analysis in educational research: A systematic mapping and methodological appraisal of QCA studies. <em>Review of Education, 14</em>(3), e70265. <a href="https://doi.org/10.1002/rev3.70265" target="_blank" rel="noopener noreferrer">https://doi.org/10.1002/rev3.70265</a></li>
   </ol>
 </article>

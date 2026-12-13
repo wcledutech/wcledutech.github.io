@@ -12,14 +12,21 @@ AUDIT = json.loads((ROOT / "docs/publication-index-annotation-sources.json").rea
 
 class PublicationIndexAnnotationsTest(unittest.TestCase):
     def test_records_and_plain_metadata(self):
-        self.assertEqual(len(PAPERS), 87)
-        self.assertEqual(len(INDEX), 87)
+        self.assertEqual(len(PAPERS), 88)
+        self.assertEqual(len(INDEX), 88)
         for paper in PAPERS:
             with self.subTest(doi=paper["doi"]):
                 for text in paper["authors"] + [paper["title"], paper["citation_text"]]:
                     self.assertNotRegex(text, r"[#*\U0001f3c6\U0001f525]")
         for doi in ("10.3389/fpsyg.2022.947209", "10.1057/s41599-025-04885-x"):
             self.assertNotIn(doi, INDEX)
+
+    def test_genai_hots_publication_metadata(self):
+        paper = INDEX["10.1080/10494820.2026.2774928"]
+        self.assertEqual(paper["co_first_authors"], ["Chengliang Wang", "Xiaojiao Chen"])
+        self.assertEqual(paper["corresponding_authors"], ["Yupeng Lin"])
+        self.assertEqual(paper["published_online"], "2026-12-12")
+        self.assertEqual(paper["citation_index"], "SSCI")
 
     def test_role_names_and_detail_page_consistency(self):
         for paper in PAPERS:
@@ -69,7 +76,7 @@ class PublicationIndexAnnotationsTest(unittest.TestCase):
         self.assertEqual({doi: p["hot_paper_years"] for doi, p in INDEX.items() if p.get("hot_paper_years")}, fire)
 
     def test_audit_matches_display_data(self):
-        self.assertEqual(len(AUDIT), 87)
+        self.assertEqual(len(AUDIT), 88)
         for record in AUDIT:
             paper = INDEX[record["doi"]]
             for field in ("co_first_authors", "corresponding_authors", "hot_paper_years"):

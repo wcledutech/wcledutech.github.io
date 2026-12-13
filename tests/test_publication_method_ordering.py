@@ -5,7 +5,7 @@ from pathlib import Path
 import unittest
 
 from _scripts.sort_publication_index import (
-    author_position, corresponding_rank, is_co_first_author, is_last_author,
+    author_position, corresponding_rank, is_later_co_first, is_last_author,
     sole_last_author_criteria,
 )
 from _scripts.sort_publications_by_method import (
@@ -32,12 +32,12 @@ class PublicationMethodOrderingTest(unittest.TestCase):
         self.assertEqual(reorder_methods(SOURCE, PAPERS, POLICY), SOURCE)
         self.assertEqual(len(method_groups(SOURCE)), 12)
         self.assertEqual([len(lines) for lines in group_citations(SOURCE).values()],
-                         [9, 1, 12, 23, 8, 1, 5, 3, 2, 5, 5, 8])
+                         [9, 1, 12, 23, 9, 2, 5, 3, 2, 5, 5, 8])
 
     def test_first_then_co_first_then_other_positions_then_last(self):
         for title, lines in group_citations(SOURCE).items():
             papers = [INDEXED[citation_doi(line)] for line in lines]
-            tiers = [int(is_co_first_author(p, POLICY)) if author_position(p, POLICY) == 1
+            tiers = [int(is_later_co_first(p, POLICY)) if author_position(p, POLICY) == 1
                      else 3 if is_last_author(p, POLICY) else 2 for p in papers]
             self.assertEqual(tiers, sorted(tiers), title)
             last = [p for p in papers if is_last_author(p, POLICY)]
@@ -102,7 +102,9 @@ class PublicationMethodOrderingTest(unittest.TestCase):
         preprint = next(p for p in PAPERS if p["category"] == "preprint")
         ordinary = dict(preprint, co_first_authors=[])
         last = INDEXED["10.1016/j.ijme.2026.101430"]
-        self.assertLess(method_order_key(ordinary, POLICY), method_order_key(preprint, POLICY))
+        self.assertEqual(method_order_key(ordinary, POLICY), method_order_key(preprint, POLICY))
+        later = dict(preprint, authors=list(reversed(preprint["authors"])))
+        self.assertLess(method_order_key(preprint, POLICY), method_order_key(later, POLICY))
         self.assertLess(method_order_key(preprint, POLICY), method_order_key(last, POLICY))
 
 

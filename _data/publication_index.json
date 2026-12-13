@@ -1,5 +1,31 @@
 [
   {
+    "doi": "10.1080/10494820.2026.2774928",
+    "title": "Generative AI and higher-order thinking skills in education (GenAI-HOTS): an evidence framework from a systematic literature synthesis",
+    "authors": [
+      "Chengliang Wang",
+      "Xiaojiao Chen",
+      "Yuhao Feng",
+      "Ruiqing Du",
+      "Wenxin Zhang",
+      "Yupeng Lin"
+    ],
+    "year": 2026,
+    "journal": "Interactive Learning Environments",
+    "published_online": "2026-12-12",
+    "co_first_authors": [
+      "Chengliang Wang",
+      "Xiaojiao Chen"
+    ],
+    "corresponding_authors": [
+      "Yupeng Lin"
+    ],
+    "citation_text": "Wang, C. L., Chen, X. J., Feng, Y. H., Du, R. Q., Zhang, W. X., & Lin, Y. P. (2026). Generative AI and higher-order thinking skills in education (GenAI-HOTS): an evidence framework from a systematic literature synthesis. Interactive Learning Environments. Advance online publication. https://doi.org/10.1080/10494820.2026.2774928",
+    "category": "journal-article",
+    "url": "https://doi.org/10.1080/10494820.2026.2774928",
+    "citation_index": "SSCI"
+  },
+  {
     "doi": "10.1108/itse-06-2026-0243",
     "title": "Designing and iteratively improving programming learning platforms from Meta classroom to I-learning ecosystem: symphony of design-based and action research",
     "authors": [
@@ -41,29 +67,6 @@
     "citation_index": "ESCI"
   },
   {
-    "doi": "10.1007/s00371-025-04265-1",
-    "title": "Enhancing real-time facial emotion recognition in classrooms via Attention-ResNet optimization",
-    "authors": [
-      "Haoming Wang",
-      "Chenliang Wang",
-      "Haoxin Xu",
-      "Chunjia Bao",
-      "Xianlong Xu"
-    ],
-    "year": 2026,
-    "journal": "The Visual Computer",
-    "category": "journal-article",
-    "citation_text": "Wang, H., Wang, C., Xu, H., Bao, C., & Xu, X. (2026). Enhancing real-time facial emotion recognition in classrooms via Attention-ResNet optimization. The Visual Computer, 42(1), 46. https://doi.org/10.1007/s00371-025-04265-1",
-    "url": "https://doi.org/10.1007/s00371-025-04265-1",
-    "co_first_authors": [
-      "Haoming Wang",
-      "Chenliang Wang"
-    ],
-    "corresponding_authors": [
-      "Xianlong Xu"
-    ]
-  },
-  {
     "doi": "10.2139/ssrn.6968861",
     "title": "Sociotechnical Turn in Interactive Learning Environments Research: Knowledge Structures from Multi-Database Topic Modeling (2000-2026)",
     "authors": [
@@ -86,6 +89,29 @@
     "corresponding_authors": [
       "Chengliang Wang",
       "Yupeng Lin"
+    ]
+  },
+  {
+    "doi": "10.1007/s00371-025-04265-1",
+    "title": "Enhancing real-time facial emotion recognition in classrooms via Attention-ResNet optimization",
+    "authors": [
+      "Haoming Wang",
+      "Chenliang Wang",
+      "Haoxin Xu",
+      "Chunjia Bao",
+      "Xianlong Xu"
+    ],
+    "year": 2026,
+    "journal": "The Visual Computer",
+    "category": "journal-article",
+    "citation_text": "Wang, H., Wang, C., Xu, H., Bao, C., & Xu, X. (2026). Enhancing real-time facial emotion recognition in classrooms via Attention-ResNet optimization. The Visual Computer, 42(1), 46. https://doi.org/10.1007/s00371-025-04265-1",
+    "url": "https://doi.org/10.1007/s00371-025-04265-1",
+    "co_first_authors": [
+      "Haoming Wang",
+      "Chenliang Wang"
+    ],
+    "corresponding_authors": [
+      "Xianlong Xu"
     ]
   },
   {

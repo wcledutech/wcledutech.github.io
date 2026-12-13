@@ -30,6 +30,11 @@ def is_co_first_author(paper, policy):
     return bool(set(policy["owner_names"]).intersection(paper.get("co_first_authors", [])))
 
 
+def is_later_co_first(paper, policy):
+    """Shared first authorship affects order only when the owner is listed later."""
+    return paper["authors"][0] not in policy["owner_names"] and is_co_first_author(paper, policy)
+
+
 def author_position(paper, policy):
     owners = set(policy["owner_names"])
     positions = [i + 1 for i, name in enumerate(paper["authors"]) if name in owners]
@@ -89,7 +94,7 @@ def ordered_publications(papers, policy):
         if group == 0 and position == 1:
             impact_factor = verified_jif(paper, policy)
         return (-int(paper["year"]), ordering_group(paper, policy), position,
-                is_co_first_author(paper, policy), paper["category"] == "preprint", -impact_factor,
+                is_later_co_first(paper, policy), paper["category"] == "preprint", -impact_factor,
                 normalized(paper["title"]), paper["doi"].lower())
 
     def last_author_key(paper):

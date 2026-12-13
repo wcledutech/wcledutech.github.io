@@ -11,14 +11,15 @@ Within each year:
    they join the first-author sequence in the journal-led group for that year.
    They keep the `preprint` category and receive no journal impact factor.
 2. The baseline within each group is Chengliang Wang's first-author sequence,
-   second-author papers, third-author papers, and so on. Ordinary first-author
-   papers precede all co-first papers within that sequence, including when Wang
-   is the first listed co-first author. A co-first paper remains ahead of
+   second-author papers, third-author papers, and so on. All first-listed
+   papers share one tier, including papers where Wang shares first authorship.
+   Co-first papers listing Wang later follow that tier.
+   A co-first paper remains ahead of
    second-author papers. Co-first credit applies only when Wang himself has it.
    First/co-first papers keep their priority even if Wang is also the last
    listed author. A sole-author paper remains first-author rather than entering
    the last-author ordering.
-3. Within each ordinary-first or co-first tier, journals precede preprints.
+3. Within each first-listed or later co-first tier, journals precede preprints.
    Journal papers in each tier use descending 2025 Journal Impact Factor.
    These are current JIFs checked on 27 September 2026, not five-year IFs or
    CiteScores. Values and publisher sources are in
@@ -69,7 +70,7 @@ The method lists in `_pages/publications.md` use the same verified author roles,
 JIF snapshot and education-relevance decisions. They are not grouped by year.
 Within each existing method category, use:
 
-1. Ordinary first-author papers, then co-first papers. Within either tier,
+1. First-listed papers, then co-first papers listing Wang later. Within either tier,
    journals precede preprints and conference papers; journals use descending JIF.
 2. Other non-last authors in author-position order, with journals before
    conference papers at the same position.

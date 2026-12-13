@@ -477,7 +477,7 @@ author_profile: true
     <a class="publication-hero-action publication-hero-action--secondary" href="{{ '/software-copyrights-patents/' | relative_url }}" title="Patents, software copyright registrations and certificates"><i class="fas fa-certificate" aria-hidden="true"></i><span>Patents &amp; software copyrights</span><i class="fas fa-arrow-right publication-action-arrow" aria-hidden="true"></i></a>
   </nav>
   <p class="publication-hero-copy"><strong>Chengliang Wang</strong>’s recent research takes the development of intelligent learning environments and the vertical design of AI Agents as its starting point, anchored by three core foci: learner experience, behavioral modeling, and cognitive development. Through this framework, he explores the empowering potential of cutting-edge intelligent technologies across teaching, learning, administration, and educational assessment. Furthermore, he has actively advanced the cultivation of AI literacy among students and teachers, alongside the development of related curricula.</p>
-  <p class="publication-hero-copy">As a first or corresponding author, <strong>Wang</strong> has published 31 SSCI-indexed papers, 18 of which are ranked in Q1 and Q2 according to the 2025 Chinese Academy of Sciences (CAS) journal ranking system. Proficient in over twenty research methods commonly utilized in the social sciences, his work has been accepted by prominent journals including the Journal of Educational Computing Research, Journal of Computer Assisted Learning, Educational Technology Research and Development, British Journal of Educational Technology, and Education and Information Technologies. Notably, 18 of his publications have been recognized as ESI Top 1% Highly Cited Papers, with 5 previously designated as ESI Top 0.1% Hot Papers.</p>
+  <p class="publication-hero-copy">As a first or corresponding author, <strong>Wang</strong> has published 32 SSCI-indexed papers, 18 of which are ranked in Q1 and Q2 according to the 2025 Chinese Academy of Sciences (CAS) journal ranking system. Proficient in over twenty research methods commonly utilized in the social sciences, his work has been accepted by prominent journals including the Journal of Educational Computing Research, Journal of Computer Assisted Learning, Educational Technology Research and Development, British Journal of Educational Technology, and Education and Information Technologies. Notably, 18 of his publications have been recognized as ESI Top 1% Highly Cited Papers, with 5 previously designated as ESI Top 0.1% Hot Papers.</p>
   <div class="publication-metrics" aria-label="Publication overview">
     {% include publication-impact-metrics.html metric_class="publication-metric" %}
     <div class="publication-metric"><strong>{{ site.data.intellectual_property.software.size }}</strong><span>Software copyrights</span></div>
@@ -487,6 +487,7 @@ author_profile: true
 
 ## Authored Journal Paper - First Author
 
+- **Wang, C. L.**#, Chen, X. J.#, Feng, Y. H., Du, R. Q., Zhang, W. X., & Lin, Y. P.\* (2026). Generative AI and higher-order thinking skills in education (GenAI-HOTS): an evidence framework from a systematic literature synthesis. *Interactive Learning Environments*. Advance online publication. [https://doi.org/10.1080/10494820.2026.2774928](https://doi.org/10.1080/10494820.2026.2774928) (SSCI Q1)
 - **Wang, C. L.**, Chen, Y. F., Hu, Z. B., Li, Y. Y., & Gu, X. Q.* (2025). The journey of challenges and victories: Exploring the transformation action framework in the GenAI era from multifaceted policies. *Educational Technology Research and Development*, 1-43. [https://doi.org/10.1007/s11423-025-10535-5](https://doi.org/10.1007/s11423-025-10535-5) (SSCI Q1)
 - **Wang, C. L.**, Chen, X. J.\*, Hu Z. B., Jin, S. & Gu, X. Q. (2025). Deconstructing University Learners’ Adoption Intention towards AIGC Technology: A Mixed-Methods Study Using ChatGPT as an Example. *Journal of Computer Assisted Learning*, 41, e13117. [https://doi.org/10.1111/jcal.13117](https://doi.org/10.1111/jcal.13117) (SSCI Q1; ESI 0.1 % hot paper🔥 in 2025; ESI 1% highly cited paper🏆)
 - **Wang, C. L.**, Chen, X. J., Li Y. F., Wang, P. J., Wang, H. M. & Li, Y. Y.* (2025). MetaClassroom: A New Paradigm and Experience for Programming Education. *Journal of Educational Computing Research*, 63(4), 864-901. [https://doi.org/10.1177/07356331251322470](https://doi.org/10.1177/07356331251322470) (SSCI Q1)
@@ -671,8 +672,9 @@ author_profile: true
 </details>
 
 <details class="method-group" markdown="1">
-<summary>Systematic Literature Review <span class="method-count">8 studies</span></summary>
+<summary>Systematic Literature Review <span class="method-count">9 studies</span></summary>
 
+- **Wang, C. L.**#, Chen, X. J.#, Feng, Y. H., Du, R. Q., Zhang, W. X., & Lin, Y. P.\* (2026). Generative AI and higher-order thinking skills in education (GenAI-HOTS): an evidence framework from a systematic literature synthesis. *Interactive Learning Environments*. Advance online publication. [https://doi.org/10.1080/10494820.2026.2774928](https://doi.org/10.1080/10494820.2026.2774928)
 - **Wang, C. L.**, Fang, X. J., Mao, W. Y., Wang, H. M., Chen, X. J., & Lin, Y. P.\* (2026). Qualitative comparative analysis in educational research: A systematic mapping and methodological appraisal of QCA studies. *Review of Education, 14*(3), e70265. [https://doi.org/10.1002/rev3.70265](https://doi.org/10.1002/rev3.70265)
 - Yu, T., **Wang, C. L.**, Bian, Q., & Teoh, A. P. (2024). Acceptance of or resistance to facial recognition payment: A systematic review. *Journal of Consumer Behaviour*, 23(6), 2933-2951. [https://doi.org/10.1002/cb.2385](https://doi.org/10.1002/cb.2385)
 
@@ -685,8 +687,9 @@ author_profile: true
 </details>
 
 <details class="method-group" markdown="1">
-<summary>Topic Modeling (BERTopic) <span class="method-count">1 study</span></summary>
+<summary>Topic Modeling (BERTopic) <span class="method-count">2 studies</span></summary>
 
+- **Wang, C. L.**#, Chen, X. J.#, Feng, Y. H., Du, R. Q., Zhang, W. X., & Lin, Y. P.\* (2026). Generative AI and higher-order thinking skills in education (GenAI-HOTS): an evidence framework from a systematic literature synthesis. *Interactive Learning Environments*. Advance online publication. [https://doi.org/10.1080/10494820.2026.2774928](https://doi.org/10.1080/10494820.2026.2774928)
 - **Wang, C. L.**, Fang, X. J., Mao, W. Y., Wang, H. M., Chen, X. J., & Lin, Y. P.\* (2026). Qualitative comparative analysis in educational research: A systematic mapping and methodological appraisal of QCA studies. *Review of Education, 14*(3), e70265. [https://doi.org/10.1002/rev3.70265](https://doi.org/10.1002/rev3.70265)
 </details>
 

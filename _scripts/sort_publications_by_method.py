@@ -10,7 +10,7 @@ from urllib.parse import unquote, urlsplit
 
 from _scripts.sort_publication_index import (
     INDEX_PATH, POLICY_PATH, author_position, corresponding_rank,
-    is_co_first_author, is_last_author, normalized, ordering_group,
+    is_later_co_first, is_last_author, normalized, ordering_group,
     publication_group, sole_last_author_criteria, verified_jif,
 )
 
@@ -94,7 +94,7 @@ def method_order_key(paper, policy):
     tie = (-int(paper["year"]), normalized(paper["title"]), paper["doi"].lower())
     if position == 1:
         jif = verified_jif(paper, policy) if group == 0 else 0
-        return (int(is_co_first_author(paper, policy)), ordering_group(paper, policy),
+        return (int(is_later_co_first(paper, policy)), ordering_group(paper, policy),
                 paper["category"] == "preprint", -jif, *tie)
     if is_last_author(paper, policy):
         role = corresponding_rank(paper, policy)

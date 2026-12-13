@@ -44,6 +44,15 @@ layout: default
       <section class="paper-section" id="research-summary" aria-labelledby="research-summary-title">
         <h2 id="research-summary-title">Research summary</h2>
         <p class="paper-summary">{{ paper.summary | escape }}</p>
+        {% if page.show_research_figure %}
+        {% assign figure = site.data.research_figures[paper.slug] %}
+        <figure class="paper-study-figure">
+          <a href="{{ figure.full | relative_url }}" target="_blank" rel="noopener" data-no-lightbox>
+            <img src="{{ figure.src | relative_url }}" width="{{ figure.width }}" height="{{ figure.height }}" alt="{{ figure.alt | escape }}">
+          </a>
+          <figcaption>Figure {{ figure.number }}. {{ figure.caption | escape }}</figcaption>
+        </figure>
+        {% endif %}
         <div class="paper-method"><h3>Study design.</h3><p>{{ paper.method | escape }}</p></div>
       </section>
 
