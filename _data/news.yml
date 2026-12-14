@@ -12,11 +12,14 @@
     为了帮助初次投稿的作者和青年学者选刊，我用 OpenAlex 数据分析了 27 本 SSCI 教育技术学期刊，涵盖 2023 至 2025 年发表的 8,106 篇论文、38,428 条历史发表记录和 17,593 位作者。你可以通过四象限图比较各刊作者团队的最高 h 指数和重复发表作者占比，查看单刊详情，按 13 项指标排序，还可以调整权重，看看排名会如何变化。
   images:
     - src: /images/projects/edtech-ranking-overview.png
+      full: /images/projects/edtech-ranking-overview-hd.png
       caption: "Overview & Key Metrics"
       caption_zh: "平台概览与核心指标"
     - src: /images/projects/edtech-ranking-quadrant.png
+      full: /images/projects/edtech-ranking-quadrant-hd.png
       caption: "Four-Quadrant Plot & Journal Profiles"
       caption_zh: "四象限散点图与期刊档案"
     - src: /images/projects/edtech-ranking-table.png
+      full: /images/projects/edtech-ranking-table-hd.png
       caption: "Rankings for All 27 Journals"
       caption_zh: "27 本期刊排名总表"
