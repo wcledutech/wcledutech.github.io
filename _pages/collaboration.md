@@ -489,28 +489,6 @@ Additionally, <a href="https://scholar.google.com/citations?user=Ra8fbcYAAAAJ&hl
     </figure>
   </div>
 </article>
-
-<article class="project-card">
-  <div class="project-header">
-    <h3>Novice-Friendliness Empirical Ranking of 27 SSCI Educational Technology Journals</h3>
-    <a class="project-link" href="https://wcledutech.github.io/edtech-ssci-novice-ranking/" target="_blank" rel="noopener noreferrer">Visit Project ↗</a>
-  </div>
-  <p class="project-desc">An interactive empirical analysis platform designed to help early-career researchers and novice authors evaluate journal ecosystems and select publication venues in educational technology. Built on OpenAlex data covering <strong>8,106</strong> empirical and review articles (2023–2025), <strong>38,428</strong> historical publication records, and <strong>17,593</strong> unique authors across 27 Web of Science SSCI educational technology journals, the tool quantifies novice friendliness through author-team maximum <em>h</em>-index and repeat-author rates. It features an interactive <strong>four-quadrant ecosystem scatter plot</strong> with detailed journal profiles, a <strong>full 27-journal sortable evidence table</strong> across 13 indicators, and a <strong>custom weight simulator</strong> for real-time sensitivity checks.</p>
-  <div class="project-gallery">
-    <figure>
-      <a href="/images/projects/edtech-ranking-overview.png" target="_blank" rel="noopener noreferrer"><img src="/images/projects/edtech-ranking-overview.png" alt="EdTech SSCI Journal Novice-Friendliness Overview and KPIs" loading="lazy"></a>
-      <figcaption>Overview &amp; Key Metrics</figcaption>
-    </figure>
-    <figure>
-      <a href="/images/projects/edtech-ranking-quadrant.png" target="_blank" rel="noopener noreferrer"><img src="/images/projects/edtech-ranking-quadrant.png" alt="Four-Quadrant Journal Ecosystem Scatter Plot and Journal Profile" loading="lazy"></a>
-      <figcaption>Four-Quadrant Ecosystem &amp; Profile</figcaption>
-    </figure>
-    <figure>
-      <a href="/images/projects/edtech-ranking-table.png" target="_blank" rel="noopener noreferrer"><img src="/images/projects/edtech-ranking-table.png" alt="Full 27-Journal Empirical Evidence Ranking Table" loading="lazy"></a>
-      <figcaption>27-Journal Evidence Ranking Table</figcaption>
-    </figure>
-  </div>
-</article>
 </div>
 
 ## Ongoing Research Projects
