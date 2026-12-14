@@ -1,3 +1,34 @@
+- id: education-ssci-journals
+  posted: "2026-12-14"
+  title: "Metrics and Journal Selection for 268 SSCI Education Journals"
+  title_zh: "教育学 268 本 SSCI 期刊多维指标与智能选刊系统"
+  url: "https://wcledutech.github.io/education-ssci-journals/"
+  summary: >-
+    I built this bilingual tool to help researchers find journals that fit their manuscript.
+    Compare 268 SSCI journals across 14 education subfields by impact factor, publication volume, time to first decision and acceptance rate where available.
+    Filter by subject, quartile, word count and review timeline, then adjust the weights of five criteria to see how your shortlist changes.
+  summary_zh: >-
+    为了帮研究者找到适合自己稿件的期刊，我开发了这套中英文选刊工具，涵盖教育学 14 个子领域的 268 本 SSCI 期刊。你可以比较各刊的影响因子、发文量、初审用时和已公开的录用率，也可以按研究方向、期刊分区、稿件字数和初审时限筛选，再调整五项指标的权重，查看推荐顺序如何变化。
+  images:
+    - src: /images/projects/education-ssci-dashboard-en.png
+      full: /images/projects/education-ssci-dashboard-en-hd.png
+      src_zh: /images/projects/education-ssci-dashboard-zh.png
+      full_zh: /images/projects/education-ssci-dashboard-zh-hd.png
+      caption: "Journal Metrics & Scatter Plot"
+      caption_zh: "期刊指标与四象限散点图"
+    - src: /images/projects/education-ssci-selector-en.png
+      full: /images/projects/education-ssci-selector-en-hd.png
+      src_zh: /images/projects/education-ssci-selector-zh.png
+      full_zh: /images/projects/education-ssci-selector-zh-hd.png
+      caption: "Journal Finder & Custom Weights"
+      caption_zh: "智能选刊与权重模拟器"
+    - src: /images/projects/education-ssci-fields-en.png
+      full: /images/projects/education-ssci-fields-en-hd.png
+      src_zh: /images/projects/education-ssci-fields-zh.png
+      full_zh: /images/projects/education-ssci-fields-zh-hd.png
+      caption: "Compare 14 Education Subfields"
+      caption_zh: "14 个教育学子领域对比"
+
 - id: edtech-ssci-novice-ranking
   posted: "2026-12-13"
   title: "Novice-Friendliness Empirical Ranking of 27 SSCI Educational Technology Journals"

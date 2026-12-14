@@ -20,9 +20,14 @@ author_profile: true
     <div class="news-gallery">
       {% for image in item.images %}
       <figure>
-        <a href="{{ image.full | default: image.src | relative_url }}" target="_blank" rel="noopener noreferrer" data-no-lightbox aria-labelledby="{{ item.id }}-image-{{ forloop.index }}">
-          <img src="{{ image.src | relative_url }}" alt="{{ image.caption | escape }}" decoding="async">
+        <a{% if image.src_zh %} lang="en"{% endif %} href="{{ image.full | default: image.src | relative_url }}" target="_blank" rel="noopener noreferrer" data-no-lightbox aria-labelledby="{{ item.id }}-image-{{ forloop.index }}">
+          <img src="{{ image.src | relative_url }}" alt="{{ image.caption | escape }}" decoding="async" loading="lazy">
         </a>
+        {% if image.src_zh %}
+        <a lang="zh-Hans" href="{{ image.full_zh | default: image.src_zh | relative_url }}" target="_blank" rel="noopener noreferrer" data-no-lightbox aria-labelledby="{{ item.id }}-image-{{ forloop.index }}">
+          <img src="{{ image.src_zh | relative_url }}" alt="{{ image.caption_zh | escape }}" decoding="async" loading="lazy">
+        </a>
+        {% endif %}
         <figcaption id="{{ item.id }}-image-{{ forloop.index }}" data-zh="{{ image.caption_zh | escape }}">{{ image.caption | escape }}</figcaption>
       </figure>
       {% endfor %}

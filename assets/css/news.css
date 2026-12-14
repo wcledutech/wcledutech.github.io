@@ -112,12 +112,24 @@
   .news-header { gap: 12px; }
 }
 
-/* Keep the ranking title intact. Give it the full row when space is tight. */
-#edtech-ssci-novice-ranking {
+/* Show the matching interface and full-size link for the selected language. */
+html:not([data-site-lang="zh"]) .news-gallery a[lang="zh-Hans"],
+html[data-site-lang="zh"] .news-gallery a[lang="en"] {
+  display: none;
+}
+
+.news-gallery a[lang] img {
+  aspect-ratio: 1.09;
+  object-fit: contain;
+  background: #0b0e14;
+}
+
+/* Let long project titles use the full row when space is tight. */
+.news-entry {
   container-type: inline-size;
 }
 
-#edtech-ssci-novice-ranking-title {
+.news-entry .news-header h2 {
   min-width: 0;
   white-space: nowrap;
   overflow-x: auto;
@@ -127,31 +139,31 @@
 }
 
 @container (max-width: 960px) {
-  #edtech-ssci-novice-ranking .news-header {
+  .news-entry .news-header {
     grid-template-columns: minmax(0, 1fr) auto;
     column-gap: 8px;
   }
 
-  #edtech-ssci-novice-ranking .news-header time {
+  .news-entry .news-header time {
     grid-column: 1;
   }
 
-  #edtech-ssci-novice-ranking .news-visit {
+  .news-entry .news-visit {
     grid-area: 1 / 2;
   }
 
-  #edtech-ssci-novice-ranking-title {
+  .news-entry .news-header h2 {
     grid-column: 1 / -1;
     font-size: clamp(15px, 2.72cqi, 24px);
   }
 
-  :lang(zh) #edtech-ssci-novice-ranking-title {
+  :lang(zh) .news-entry .news-header h2 {
     font-size: clamp(15px, 4cqi, 24px);
   }
 }
 
 @container (min-width: 490px) and (max-width: 550px) {
-  #edtech-ssci-novice-ranking-title {
+  .news-entry .news-header h2 {
     font-size: 14px;
     letter-spacing: -0.02em;
   }
