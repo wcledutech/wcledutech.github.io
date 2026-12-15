@@ -355,6 +355,11 @@ redirect_from:
   padding-left: 1.1rem;
 }
 
+.session-chair strong,
+.session-chair a {
+  white-space: nowrap;
+}
+
 .tag-row {
   display: flex;
   flex-wrap: wrap;
@@ -877,7 +882,7 @@ redirect_from:
         <h3>Program Committee</h3>
         <ul>
           <li>The 27th International Conference on Artificial Intelligence in Education (AIED 2026), Seoul, South Korea.</li>
-          <li>The 33rd International Conference on Computers in Education (ICCE 2026), New Zealand.</li>
+          <li>The 34th International Conference on Computers in Education (ICCE 2026), New Zealand.</li>
         </ul>
       </article>
       <article class="about-card" style="--accent: var(--coral);">
@@ -896,6 +901,7 @@ redirect_from:
       <article class="about-card" style="--accent: var(--coral);">
         <h3>Service Profile</h3>
         <p>Academic service is concentrated in educational technology, AI in education, learning environments, HCI, and education research methods.</p>
+        <p class="session-chair">At the 34th International Conference on Computers in Education (ICCE 2026), Chengliang Wang served as <strong>Session Chair</strong> for <a href="https://icce2026.csse.canterbury.ac.nz/wp-content/uploads/2026/12/ICCE2026-Full-Program-v2026-12-01.pdf#page=16" target="_blank" rel="noopener noreferrer">ALT-A and ALT-B</a>, two sessions of the C3 subconference.</p>
         <div class="tag-row"><span>Editorial work</span><span>Program committees</span><span>Journal reviewing</span></div>
       </article>
     </div>
