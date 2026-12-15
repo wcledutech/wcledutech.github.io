@@ -1,0 +1,19 @@
+{%- assign research_doi = include.doi | downcase -%}
+{%- assign indexed_paper = site.data.publication_index | where: 'doi', research_doi | first -%}
+{%- unless include.detail_url -%}
+  <a class="paper-card-link" href="https://doi.org/{{ include.doi | escape }}" target="_blank" rel="noopener" aria-label="Open paper: {{ include.title | escape }}"></a>
+{%- endunless -%}
+<h3>
+  {%- if indexed_paper.highly_cited -%}
+    <span class="research-award-icon research-highly-cited" role="img" aria-label="ESI Top 1% Highly Cited Paper" title="ESI Top 1% Highly Cited Paper">&#127942;</span>&nbsp;
+  {%- endif -%}
+  {%- if include.detail_url -%}
+    <a href="{{ include.detail_url | relative_url }}">{{ include.title | escape }}</a>
+  {%- else -%}
+    {{ include.title | escape }}
+  {%- endif -%}
+  {%- if indexed_paper.hot_paper_years.size > 0 -%}
+    {%- assign hot_years = indexed_paper.hot_paper_years | join: '/' -%}
+    <span class="research-hot-paper" title="ESI Top 0.1% Hot Paper in {{ hot_years }}">[<span class="research-award-icon" role="img" aria-label="ESI Top 0.1% Hot Paper">&#128293;</span>in {{ hot_years }}]</span>
+  {%- endif -%}
+</h3>

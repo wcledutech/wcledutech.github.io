@@ -1,0 +1,17 @@
+.research-award-icon {
+  font-family: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.research-highly-cited {
+  font-size: 0.9em;
+}
+
+.research-hot-paper {
+  display: inline-block;
+  margin-inline-start: 0.3em;
+  white-space: nowrap;
+  color: #414d56;
+  font: 400 15px/1.35 "Times New Roman", Times, serif;
+}
