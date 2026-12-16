@@ -3,6 +3,28 @@
   "scholar_url": "https://scholar.google.com/citations?user=C_PHTMsAAAAJ&hl=en&pagesize=100",
   "records": [
     {
+      "doi": "10.1177/07356331261511182",
+      "title": "Bridging and Reconstructing: Designing a Programming AI Agent to Optimize Learners’ Experience and Develop Programming Self-Concept",
+      "scholar_url": null,
+      "scholar_byline": null,
+      "role_source": "SAGE version of record, PDF page 1, equal-contribution footnote and corresponding author block",
+      "co_first_authors": [
+        "Chengliang Wang",
+        "Haoming Wang"
+      ],
+      "corresponding_authors": [
+        "Yupeng Lin"
+      ],
+      "highly_cited": false,
+      "hot_paper_years": [],
+      "award_source": null,
+      "checked_on": "2026-12-16",
+      "bibliographic_sources": [
+        "https://doi.org/10.1177/07356331261511182",
+        "https://api.crossref.org/works/10.1177/07356331261511182"
+      ]
+    },
+    {
       "doi": "10.1007/978-3-032-29791-4_24",
       "title": "\"My culture is as good as yours\": Designing an AI agent to support intercultural understanding in rural EFL classrooms",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=C_PHTMsAAAAJ&pagesize=100&citation_for_view=C_PHTMsAAAAJ:u_35RYKgDlwC",

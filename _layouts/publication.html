@@ -45,13 +45,19 @@ layout: default
         <h2 id="research-summary-title">Research summary</h2>
         <p class="paper-summary">{{ paper.summary | escape }}</p>
         {% if page.show_research_figure %}
-        {% assign figure = site.data.research_figures[paper.slug] %}
-        <figure class="paper-study-figure">
-          <a href="{{ figure.full | relative_url }}" target="_blank" rel="noopener" data-no-lightbox>
-            <img src="{{ figure.src | relative_url }}" width="{{ figure.width }}" height="{{ figure.height }}" alt="{{ figure.alt | escape }}">
-          </a>
-          <figcaption>Figure {{ figure.number }}. {{ figure.caption | escape }}</figcaption>
-        </figure>
+        {% assign artwork = site.data.research_figures[paper.slug] %}
+        {% assign study_figures = "" | split: "," | push: artwork %}
+        {% if page.show_companion_figure and artwork.companion %}
+          {% assign study_figures = study_figures | push: artwork.companion %}
+        {% endif %}
+        {% for figure in study_figures %}
+          <figure class="paper-study-figure">
+            <a href="{{ figure.full | relative_url }}" target="_blank" rel="noopener" data-no-lightbox>
+              <img src="{{ figure.src | relative_url }}" width="{{ figure.width }}" height="{{ figure.height }}" alt="{{ figure.alt | escape }}">
+            </a>
+            <figcaption>Figure {{ figure.number }}. {{ figure.caption | escape }}</figcaption>
+          </figure>
+        {% endfor %}
         {% endif %}
         <div class="paper-method"><h3>Study design.</h3><p>{{ paper.method | escape }}</p></div>
       </section>
@@ -77,7 +83,13 @@ layout: default
 
       <section class="paper-section" id="read-and-cite" aria-labelledby="read-and-cite-title">
         <h2 id="read-and-cite-title">Read and cite</h2>
-        <p class="paper-citation">{{ paper.citation_text | escape }}</p>
+        {% if page.format_apa_citation %}
+          {% capture journal_name %}<em>{{ paper.journal | escape }}</em>{% endcapture %}
+          {% capture doi_link %}<a href="{{ paper.source_url | escape }}" target="_blank" rel="noopener noreferrer">{{ paper.source_url | escape }}</a>{% endcapture %}
+          <p class="paper-citation">{{ paper.citation_text | escape | replace: paper.journal, journal_name | replace: paper.source_url, doi_link }}</p>
+        {% else %}
+          <p class="paper-citation">{{ paper.citation_text | escape }}</p>
+        {% endif %}
         <div class="paper-downloads">
           <a class="paper-button" download href="{{ '/assets/citations/' | append: paper.slug | append: '.bib' | relative_url }}"><i class="fas fa-download" aria-hidden="true"></i> Download BibTeX</a>
           <a class="paper-button" download href="{{ '/assets/citations/' | append: paper.slug | append: '.ris' | relative_url }}"><i class="fas fa-download" aria-hidden="true"></i> Download RIS</a>
@@ -91,7 +103,7 @@ layout: default
       <section class="paper-section" id="related-research" aria-labelledby="related-research-title">
         <h2 id="related-research-title">Related research</h2>
         <ul class="paper-related">
-          {% for related in site.data.research_highlights %}{% if paper.related_slugs contains related.slug or related.topic == paper.topic and related.slug != paper.slug %}
+          {% for related in site.data.research_highlights %}{% if related.show_in_related == false %}{% continue %}{% endif %}{% if paper.related_slugs contains related.slug or related.topic == paper.topic and related.slug != paper.slug %}
           <li><p>{{ related.journal | escape }} <span aria-hidden="true">·</span> {{ related.year }}</p><h3><a href="{{ related.url | relative_url }}">{{ related.title | escape }} <i class="fas fa-arrow-right" aria-hidden="true"></i></a></h3></li>
           {% endif %}{% endfor %}
         </ul>

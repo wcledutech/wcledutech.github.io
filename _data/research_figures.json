@@ -1,4 +1,54 @@
 {
+  "programming-ai-agent-self-concept": {
+    "src": "/images/research-figures/programming-ai-agent-self-concept-fig-1.webp",
+    "full": "/images/research-figures/programming-ai-agent-self-concept-fig-1.png",
+    "width": 890,
+    "height": 534,
+    "original_width": 890,
+    "original_height": 534,
+    "number": 1,
+    "caption": "Proposed structural model.",
+    "alt": "The model links privacy perceptions and system attributes to trust and perceived value, and shows how GenAI literacy relates to programming motivation and self-concept.",
+    "source": {
+      "doi": "10.1177/07356331261511182",
+      "pdf_page": 16,
+      "pdf_sha256": "7a2a734f5eeb6ffaea782f836519cbc6c553cffe779d40881964ef6da07b68fb",
+      "image_index": 0,
+      "image_xref": 63,
+      "bbox": [
+        52.9512,
+        352.706,
+        373.3512,
+        544.706
+      ],
+      "method": "Original embedded PDF figure; no content cropping or redrawing"
+    },
+    "companion": {
+      "src": "/images/research-figures/programming-ai-agent-self-concept-fig-3.webp",
+      "full": "/images/research-figures/programming-ai-agent-self-concept-fig-3.png",
+      "width": 893,
+      "height": 436,
+      "original_width": 893,
+      "original_height": 436,
+      "number": 3,
+      "caption": "Workflow of the programming AI agent.",
+      "alt": "The agent classifies a question and routes it to modules for encouragement, difficulty adjustment, prompt diagnosis, image analysis or programming instruction.",
+      "source": {
+        "doi": "10.1177/07356331261511182",
+        "pdf_page": 20,
+        "pdf_sha256": "7a2a734f5eeb6ffaea782f836519cbc6c553cffe779d40881964ef6da07b68fb",
+        "image_index": 0,
+        "image_xref": 90,
+        "bbox": [
+          52.4409,
+          403.5128,
+          373.9209,
+          560.3528
+        ],
+        "method": "Original embedded PDF figure; no content cropping or redrawing"
+      }
+    }
+  },
   "metaclassroom-programming-education": {
     "src": "/images/research-figures/metaclassroom-programming-education-environment-scenes-composite.webp",
     "full": "/images/research-figures/metaclassroom-programming-education-environment-scenes-composite.png",

@@ -1,5 +1,58 @@
 [
   {
+    "doi": "10.1177/07356331261511182",
+    "title": "Bridging and Reconstructing: Designing a Programming AI Agent to Optimize Learners’ Experience and Develop Programming Self-Concept",
+    "authors": [
+      "Chengliang Wang",
+      "Haoming Wang",
+      "Jinhua Shao",
+      "Xianru Shang",
+      "Teng Yu",
+      "Yupeng Lin"
+    ],
+    "year": 2026,
+    "journal": "Journal of Educational Computing Research",
+    "published_online": "2026-12-15",
+    "co_first_authors": [
+      "Chengliang Wang",
+      "Haoming Wang"
+    ],
+    "corresponding_authors": [
+      "Yupeng Lin"
+    ],
+    "citation_text": "Wang, C., Wang, H., Shao, J., Shang, X., Yu, T., & Lin, Y. (2026). Bridging and reconstructing: Designing a programming AI agent to optimize learners’ experience and develop programming self-concept. Journal of Educational Computing Research. Advance online publication. https://doi.org/10.1177/07356331261511182",
+    "published_print": null,
+    "volume": null,
+    "issue": null,
+    "page": null,
+    "article_number": null,
+    "abstract": "The increasing adoption of generative artificial intelligence (GenAI) in education like AI-agent-supported programming learning raises questions about how psychological, technological, and literacy-related factors are theoretically associated with programming learning motivation and programming self-concept. Integrating the Privacy Calculus Theory, human-computer trust, Information Systems Success Model, and the Computers Are Social Actors Paradigm, this study examined the theoretically-structured psychological and experiential mechanisms underlying programming learning through a learning platform named “Programming AI Agent.” Using a situational experience and user feedback approach, data were collected from 463 university students learning with the agent. Structural equation modeling approaches conformatorily established a model where human-computer trust, perceived value, and GenAI literacy were assigned as statistical predictors of learning motivation and programming self-concept. The results showed that perceived personal privacy risk was negatively related to human-computer trust, while perceived benefit was positively related to it. Anthropomorphism and information system quality were positively related to perceived value. Human-computer trust and perceived value were significantly and positively related to both learning motivation and programming self-concept. Additionally, GenAI literacy was directly related to these outcomes and significantly moderated the paths from trust and perceived value. These findings elucidate the structural mechanisms confirming the theoretical antecedents of learners’ motivation and programming self-concept in AI-agent-supported programming learning and provide implications for the design and deployment of educational AI agents.",
+    "source_url": "https://doi.org/10.1177/07356331261511182",
+    "slug": "programming-ai-agent-self-concept",
+    "show_in_related": false,
+    "show_all_author_roles": true,
+    "topic": "Programming education and learning environments",
+    "short_title": "Programming AI agents and self-concept",
+    "list_summary": "What makes students trust an AI agent when they are learning to program? After trying our agent, 463 university students rated their experience. Students who trusted the agent more and saw more value in its help reported stronger motivation to learn programming and a more positive view of their own programming ability. These associations were stronger among students with higher generative AI literacy.",
+    "list_summary_zh": "我们开发了一款编程学习智能体，邀请 463 名大学生体验并填写问卷。学生越信任智能体、越认可它提供的帮助，学习编程的动机就越强，对自身编程能力的评价也越积极。在生成式 AI 素养较高的学生中，这些关联更强。",
+    "summary": "What shapes students’ confidence in their own programming ability when they work with an AI agent? We designed an agent that can interpret a question, draw on C++ examples and Arduino images, and adjust its explanations to the learner. Among 463 university students who tried the agent, those who trusted it more and found its help more valuable reported stronger motivation to learn programming and a more positive programming self-concept. These relationships were stronger among students with higher generative AI literacy.",
+    "summary_zh": "学生使用 AI 智能体学习编程时，如何看待自己的编程能力？我们开发了一款编程学习智能体。它能识别学生的问题，调用 C++ 知识库和 Arduino 图像库，并根据学习者的水平调整讲解难度。463 名大学生体验后填写了问卷。结构方程模型分析发现，越信任智能体、越认可其帮助价值的学生，编程学习动机越强，编程自我概念也越积极。生成式 AI 素养越高，这些关联越强。",
+    "method": "After a brief interaction with the Programming AI Agent, 463 university students completed a questionnaire. We used structural equation modeling to examine relationships among their responses and hierarchical regression to test whether those relationships varied with generative AI literacy.",
+    "context": "Students who perceived greater privacy risks reported less trust in the agent. Those who saw more personal benefits reported greater trust. Students also placed more value on the agent’s support when they rated the system’s quality more highly or perceived its interactions as more humanlike.",
+    "question": "What shapes trust in a programming agent, and what makes its support feel valuable?",
+    "keywords": [
+      "AI-agent-supported programming learning",
+      "Structural equation modeling",
+      "Human-computer trust",
+      "GenAI literacy",
+      "Programming learning motivation",
+      "Programming self-concept"
+    ],
+    "source": "https://journals.sagepub.com/doi/10.1177/07356331261511182",
+    "resources": [],
+    "url": "/papers/programming-ai-agent-self-concept/"
+  },
+  {
     "doi": "10.1177/07356331251322470",
     "title": "MetaClassroom: A New Paradigm and Experience for Programming Education",
     "journal": "Journal of Educational Computing Research",

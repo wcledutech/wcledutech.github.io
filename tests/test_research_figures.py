@@ -81,10 +81,18 @@ class ResearchFiguresTest(unittest.TestCase):
             self.assertEqual(struct.unpack(">II", data[16:24]),
                              (second["original_width"], second["original_height"]))
         self.assertEqual(paired, {
+            "programming-ai-agent-self-concept",
             "genai-hots-evidence-framework", "generative-ai-education-policy-framework",
             "aigc-adoption-ai-literacy-fsqca", "ai-self-regulated-learning-meta-analysis",
             "classroom-emotion-image-dataset", "qca-educational-research",
         })
+
+    def test_programming_agent_figures(self):
+        first = self.figures["programming-ai-agent-self-concept"]
+        second = first["companion"]
+        self.assertEqual([(f["number"], f["source"]["pdf_page"]) for f in (first, second)],
+                         [(1, 16), (3, 20)])
+        self.assertEqual(first["source"]["doi"], "10.1177/07356331261511182")
 
     def test_only_the_six_requested_papers_have_compositions(self):
         expected = {

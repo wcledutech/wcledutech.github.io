@@ -12,14 +12,26 @@ AUDIT = json.loads((ROOT / "docs/publication-index-annotation-sources.json").rea
 
 class PublicationIndexAnnotationsTest(unittest.TestCase):
     def test_records_and_plain_metadata(self):
-        self.assertEqual(len(PAPERS), 88)
-        self.assertEqual(len(INDEX), 88)
+        self.assertEqual(len(PAPERS), 89)
+        self.assertEqual(len(INDEX), 89)
         for paper in PAPERS:
             with self.subTest(doi=paper["doi"]):
                 for text in paper["authors"] + [paper["title"], paper["citation_text"]]:
                     self.assertNotRegex(text, r"[#*\U0001f3c6\U0001f525]")
         for doi in ("10.3389/fpsyg.2022.947209", "10.1057/s41599-025-04885-x"):
             self.assertNotIn(doi, INDEX)
+
+    def test_programming_agent_advance_publication(self):
+        paper = INDEX["10.1177/07356331261511182"]
+        self.assertEqual(paper["co_first_authors"], ["Chengliang Wang", "Haoming Wang"])
+        self.assertEqual(paper["corresponding_authors"], ["Yupeng Lin"])
+        self.assertEqual(paper["published_online"], "2026-12-15")
+        self.assertEqual(paper["citation_index"], "SSCI")
+        self.assertEqual(paper["authors"][:2], paper["co_first_authors"])
+        detail = next(p for p in DETAILS if p["doi"] == paper["doi"])
+        self.assertEqual(detail["citation_text"], paper["citation_text"])
+        self.assertIn("Advance online publication. " + paper["url"], paper["citation_text"])
+        self.assertEqual(sum(p["year"] == 2026 for p in PAPERS), 29)
 
     def test_genai_hots_publication_metadata(self):
         paper = INDEX["10.1080/10494820.2026.2774928"]
@@ -76,7 +88,7 @@ class PublicationIndexAnnotationsTest(unittest.TestCase):
         self.assertEqual({doi: p["hot_paper_years"] for doi, p in INDEX.items() if p.get("hot_paper_years")}, fire)
 
     def test_audit_matches_display_data(self):
-        self.assertEqual(len(AUDIT), 88)
+        self.assertEqual(len(AUDIT), 89)
         for record in AUDIT:
             paper = INDEX[record["doi"]]
             for field in ("co_first_authors", "corresponding_authors", "hot_paper_years"):

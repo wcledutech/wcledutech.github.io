@@ -32,7 +32,7 @@ class PublicationMethodOrderingTest(unittest.TestCase):
         self.assertEqual(reorder_methods(SOURCE, PAPERS, POLICY), SOURCE)
         self.assertEqual(len(method_groups(SOURCE)), 12)
         self.assertEqual([len(lines) for lines in group_citations(SOURCE).values()],
-                         [9, 1, 12, 23, 9, 2, 5, 3, 2, 5, 5, 8])
+                         [9, 1, 12, 24, 9, 2, 5, 3, 2, 5, 5, 9])
 
     def test_first_then_co_first_then_other_positions_then_last(self):
         for title, lines in group_citations(SOURCE).items():
@@ -45,6 +45,13 @@ class PublicationMethodOrderingTest(unittest.TestCase):
             self.assertEqual(roles, sorted(roles), title)
             sole = [sole_last_author_criteria(p, POLICY) for p in last if corresponding_rank(p, POLICY) == 0]
             self.assertEqual(sole, sorted(sole), title)
+
+    def test_programming_agent_methods(self):
+        groups = group_citations(SOURCE)
+        matching = {name for name, lines in groups.items()
+                    if any(citation_doi(line) == "10.1177/07356331261511182" for line in lines)}
+        self.assertEqual(matching, {"Structural Equation Modeling",
+                                    "Artificial Intelligence, Human-Computer Interaction, and Algorithms"})
 
     def test_experimental_list_uses_verified_roles_across_years(self):
         lines = group_citations(SOURCE)["Quasi-Experimental and Experimental Studies"]
