@@ -1,3 +1,37 @@
+- id: learning-theory-map
+  posted: "2026-12-18"
+  title: "Learning Theory Map: 133 Theories and Concepts Linked to 98 Proposers"
+  title_zh: "学习理论地图：133 个理论与概念及其 98 位提出者"
+  url: "https://wcledutech.github.io/learning-theory-map/"
+  summary: >-
+    I built this bilingual map to help students and researchers see how learning theories connect.
+    It links 133 learning and instructional theories, concepts and pedagogies in eight schools of thought
+    to the 98 people who proposed them through 693 typed links, such as builds on, critiques and informs.
+    Every link points back to its source: a sentence in English Wikipedia, a Wikidata statement or a peer-reviewed journal article.
+    Explore it as a network, a timeline or a list, and open any card to read the definition, proposers and evidence.
+    The code and data are open source on GitHub.
+  summary_zh: >-
+    为了帮助学生和研究者理清学习理论之间的脉络，我做了这张中英双语的学习理论地图。它把 8 个流派的 133 个学习与教学理论、概念和教学法，与提出它们的 98 位人物连在一起，形成 693 条带类型的关系，如“源于/发展”“批判/对立”“指导”。每条关系都能追溯到出处：英文维基百科里的一句话、一条 Wikidata 陈述或一篇同行评议期刊论文。你可以用关系网络、发展时间线或条目列表来浏览，点开任一卡片查看定义、提出者和原文证据。代码和数据已在 GitHub 开源。
+  images:
+    - src: /images/projects/learning-theory-map-network-en.png
+      full: /images/projects/learning-theory-map-network-en-hd.png
+      src_zh: /images/projects/learning-theory-map-network-zh.png
+      full_zh: /images/projects/learning-theory-map-network-zh-hd.png
+      caption: "Theory Network & Eight Schools"
+      caption_zh: "理论关系网络与八大流派"
+    - src: /images/projects/learning-theory-map-timeline-en.png
+      full: /images/projects/learning-theory-map-timeline-en-hd.png
+      src_zh: /images/projects/learning-theory-map-timeline-zh.png
+      full_zh: /images/projects/learning-theory-map-timeline-zh-hd.png
+      caption: "Timeline by School of Thought"
+      caption_zh: "按流派排列的发展时间线"
+    - src: /images/projects/learning-theory-map-card-en.png
+      full: /images/projects/learning-theory-map-card-en-hd.png
+      src_zh: /images/projects/learning-theory-map-card-zh.png
+      full_zh: /images/projects/learning-theory-map-card-zh-hd.png
+      caption: "Theory Cards & Source Sentences"
+      caption_zh: "理论卡片与原文出处"
+
 - id: education-ssci-journals
   posted: "2026-12-14"
   title: "Metrics and Journal Selection for 268 SSCI Education Journals"
