@@ -901,7 +901,6 @@ redirect_from:
       <article class="about-card" style="--accent: var(--coral);">
         <h3>Session Chairing and Invited Talks</h3>
         <p class="session-chair">At the 34th International Conference on Computers in Education (ICCE 2026), Chengliang Wang served as <strong>Session Chair</strong> for <a href="https://icce2026.csse.canterbury.ac.nz/wp-content/uploads/2026/12/ICCE2026-Full-Program-v2026-12-01.pdf#page=16" target="_blank" rel="noopener noreferrer">ALT-A and ALT-B</a>, two sessions of the C3 subconference.</p>
-        <div class="tag-row"><span>Editorial work</span><span>Program committees</span><span>Journal reviewing</span></div>
       </article>
     </div>
   </section>
