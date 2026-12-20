@@ -1,6 +1,6 @@
 (function () {
   var STORAGE_KEY = 'site_lang';
-  var DICT_URL = '/assets/data/site-i18n-zh.json?v=20261220-ijme';
+  var DICT_URL = '/assets/data/site-i18n-zh.json?v=20261221-chairing';
   var dictPromise = null;
   var currentLang = 'en';
 
