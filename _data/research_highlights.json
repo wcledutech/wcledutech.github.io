@@ -97,6 +97,52 @@
     "url": "/papers/metaclassroom-programming-education/"
   },
   {
+    "doi": "10.1016/j.ijme.2026.101620",
+    "title": "Borrowed confidence? Managerial seniority, GenAI exposure, and two routes of AI advice reliance among business students",
+    "authors": [
+      "Teng Yu",
+      "Jian Dai",
+      "Xiaojiao Chen",
+      "Chengliang Wang"
+    ],
+    "year": 2027,
+    "journal": "The International Journal of Management Education",
+    "published_online": "2026-12-18",
+    "corresponding_authors": [
+      "Chengliang Wang"
+    ],
+    "citation_text": "Yu, T., Dai, J., Chen, X. J., & Wang, C. L. (2027). Borrowed confidence? Managerial seniority, GenAI exposure, and two routes of AI advice reliance among business students. The International Journal of Management Education, 25(2), Article 101620. https://doi.org/10.1016/j.ijme.2026.101620",
+    "published_print": "2027-07",
+    "volume": "25",
+    "issue": "2",
+    "page": null,
+    "article_number": "101620",
+    "abstract": "Business students differ in managerial seniority and generative artificial intelligence (GenAI) exposure, yet these resources may be associated with different routes of AI advice reliance. Drawing on the Elaboration Likelihood Model and automation-complacency research, we examine verification effort, heuristic trust, and decision outcomes. A survey-embedded 2 × 2 experiment with undergraduates and MBA/EMBA students at three Chinese business schools (N = 661) randomized benchmark-aligned versus deliberately error-containing recommendations and a case contrast intended to vary task complexity. Survey responses were combined with interface logs, a condition-relative measure of reliance relative to the assigned benchmark, and blind-rated decision-rationale quality. Managerial seniority was positively associated with verification effort, whereas cumulative GenAI exposure was positively associated with heuristic trust. Verification was associated with benchmark-aligned reliance, which in turn was associated with higher rated rationale quality. Heuristic trust was associated with decision confidence but not with reliance appropriateness or rated quality. Exploratory analyses associated heuristic trust with similarly increased advice-taking across recommendation conditions and verification with greater differentiation. This confidence–quality divergence is consistent with borrowed confidence. Stratum- and case-specific re-estimation reproduced these patterns in both programme strata and both cases. Because the pricing benchmark rests partly on an unquantified competitive-response assumption, conclusions about reliance appropriateness rest primarily on the market-entry case. Only recommendation condition and case assignment were randomized; other reported paths are conditional associations.",
+    "source_url": "https://doi.org/10.1016/j.ijme.2026.101620",
+    "slug": "borrowed-confidence-ai-advice",
+    "show_in_related": false,
+    "topic": "Generative AI policy and teaching",
+    "short_title": "Borrowed confidence and reliance on AI advice",
+    "list_summary": "When should students follow AI advice? In an experiment with 661 business students, those who trusted the AI intuitively felt more confident in their decisions, but independent reviewers rated their reasoning no higher. Students who checked the advice more carefully were better at distinguishing sound recommendations from flawed ones.",
+    "list_summary_zh": "商科学生能判断什么时候该采纳 AI 的建议吗？在一项有 661 名学生参加的实验中，凭直觉信任 AI 的学生对自己的决策更有信心，但他们写出的决策理由并未获得更高评分。更仔细核查建议的学生更能区分可靠建议和含有错误的建议。",
+    "summary": "Students first made a pricing or market entry decision on their own. They then saw an AI recommendation and could revise their judgment. Some recommendations contained a deliberate error. Students with more managerial experience spent more effort checking the advice. Greater exposure to generative AI was associated with more intuitive trust. That trust went hand in hand with greater confidence in a decision, even when independent reviewers gave its rationale no higher marks. We call this gap ‘borrowed confidence’.",
+    "summary_zh": "我们邀请中国三所商学院的 661 名本科生和 MBA、EMBA 学员先独立完成定价或市场进入决策，再阅读 AI 建议并决定是否修改判断。部分建议中预先设置了错误。管理资历较深的学生更认真地核查建议，接触生成式 AI 较多的学生则更倾向于凭直觉信任它。直觉信任越强，学生对决策越有信心，但独立评审对其决策理由的评分并未相应提高。我们将这种差距称为“借来的信心”。",
+    "method": "In a 2 × 2 experiment embedded in a survey, 661 undergraduate, MBA and EMBA students at three business schools in China were randomly assigned to a case and a recommendation condition. We combined survey responses, interaction logs and blind ratings of written rationales. We used ordinary least squares regression and bootstrap estimates to examine how trust and verification related to the decisions.",
+    "context": "We compared how far students moved from their initial judgments toward recommendations that matched an expert benchmark or contained an error. Students who checked more carefully adjusted their reliance more closely to the quality of the advice. This pattern was clearest in the market entry case. The pricing benchmark depended on an assumption about how competitors would respond.",
+    "question": "How can we tell whether students know when to accept an AI recommendation?",
+    "keywords": [
+      "Generative AI",
+      "Dual-process theory",
+      "Automation complacency",
+      "Appropriate reliance",
+      "Managerial decision-making",
+      "Management education"
+    ],
+    "source": "https://www.sciencedirect.com/science/article/pii/S1472811726002648",
+    "resources": [],
+    "url": "/papers/borrowed-confidence-ai-advice/"
+  },
+  {
     "doi": "10.1080/10494820.2026.2774928",
     "title": "Generative AI and higher-order thinking skills in education (GenAI-HOTS): an evidence framework from a systematic literature synthesis",
     "authors": [

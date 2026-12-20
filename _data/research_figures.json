@@ -1,4 +1,54 @@
 {
+  "borrowed-confidence-ai-advice": {
+    "src": "/images/research-figures/borrowed-confidence-ai-advice-fig-1.webp",
+    "full": "/images/research-figures/borrowed-confidence-ai-advice-fig-1.png",
+    "width": 1200,
+    "height": 662,
+    "original_width": 1777,
+    "original_height": 980,
+    "number": 1,
+    "caption": "Dual-route model of AI advice reliance.",
+    "alt": "The proposed model links intuitive trust and verification effort to reliance on AI advice, decision confidence and the quality of decision rationales.",
+    "source": {
+      "doi": "10.1016/j.ijme.2026.101620",
+      "pdf_page": 3,
+      "pdf_sha256": "c66e49ffe546beb2b1bb9b3c7a81be3778dbe57f815aa50be9d061c53980d2f4",
+      "image_index": 0,
+      "image_xref": 44,
+      "bbox": [
+        58.8472,
+        397.938,
+        485.3752,
+        633.09
+      ],
+      "method": "Original embedded PDF figure; no content cropping or redrawing"
+    },
+    "companion": {
+      "src": "/images/research-figures/borrowed-confidence-ai-advice-fig-2.webp",
+      "full": "/images/research-figures/borrowed-confidence-ai-advice-fig-2.png",
+      "width": 1200,
+      "height": 458,
+      "original_width": 1777,
+      "original_height": 678,
+      "number": 2,
+      "caption": "Experimental design and the construction of reliance appropriateness.",
+      "alt": "The four experimental groups compare pricing and market entry cases with accurate or flawed advice. The scoring diagram shows how movements toward the advice were evaluated.",
+      "source": {
+        "doi": "10.1016/j.ijme.2026.101620",
+        "pdf_page": 6,
+        "pdf_sha256": "c66e49ffe546beb2b1bb9b3c7a81be3778dbe57f815aa50be9d061c53980d2f4",
+        "image_index": 0,
+        "image_xref": 106,
+        "bbox": [
+          58.8472,
+          451.264,
+          485.3752,
+          613.984
+        ],
+        "method": "Original embedded PDF figure; no content cropping or redrawing"
+      }
+    }
+  },
   "programming-ai-agent-self-concept": {
     "src": "/images/research-figures/programming-ai-agent-self-concept-fig-1.webp",
     "full": "/images/research-figures/programming-ai-agent-self-concept-fig-1.png",

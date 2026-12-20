@@ -49,17 +49,24 @@ class ResearchFiguresTest(unittest.TestCase):
 
     def test_previews_are_webp_and_within_page_payload_budget(self):
         size = 0
-        for figure in self.figures.values():
+        for paper in self.papers:
+            figure = self.figures[paper["slug"]]
             images = figure.get("panels", [figure])
             if "companion" in figure:
                 images = [*images, figure["companion"]]
+            sizes = []
             for image in images:
                 self.assertTrue(image["src"].startswith("/images/research-figures/"))
                 data = (ROOT / image["src"].lstrip("/")).read_bytes()
                 self.assertEqual(data[:4], b"RIFF")
                 self.assertEqual(data[8:12], b"WEBP")
                 self.assertLessEqual(max(image["width"], image["height"]), 1200)
-                size += len(data)
+                sizes.append(len(data))
+            # The page loads one preview per slot, never all alternative panels.
+            # Budget for the largest possible selection, even for unfeatured papers.
+            slots = 1 + int(bool(figure.get("companion") or paper.get("companion_panel")))
+            self.assertGreaterEqual(len(sizes), slots)
+            size += sum(sorted(sizes, reverse=True)[:slots])
         self.assertLess(size, 3 * 1024 * 1024)
 
     def test_highlight_pairs_are_distinct_and_from_the_same_paper(self):
@@ -81,11 +88,21 @@ class ResearchFiguresTest(unittest.TestCase):
             self.assertEqual(struct.unpack(">II", data[16:24]),
                              (second["original_width"], second["original_height"]))
         self.assertEqual(paired, {
+            "borrowed-confidence-ai-advice",
             "programming-ai-agent-self-concept",
             "genai-hots-evidence-framework", "generative-ai-education-policy-framework",
             "aigc-adoption-ai-literacy-fsqca", "ai-self-regulated-learning-meta-analysis",
             "classroom-emotion-image-dataset", "qca-educational-research",
         })
+
+    def test_borrowed_confidence_figures_and_guide_links(self):
+        model = self.figures["borrowed-confidence-ai-advice"]
+        self.assertEqual([(f["number"], f["source"]["pdf_page"]) for f in (model, model["companion"])],
+                         [(1, 3), (2, 6)])
+        guides = json.loads((ROOT / "_data/research_guides.json").read_text(encoding="utf-8"))
+        links = {g["slug"]: g["paper_slugs"] for g in guides}
+        self.assertEqual(links["genai-literacy-adoption"].count("borrowed-confidence-ai-advice"), 1)
+        self.assertEqual(links["agents-programming-education"].count("programming-ai-agent-self-concept"), 1)
 
     def test_programming_agent_figures(self):
         first = self.figures["programming-ai-agent-self-concept"]

@@ -12,8 +12,8 @@ AUDIT = json.loads((ROOT / "docs/publication-index-annotation-sources.json").rea
 
 class PublicationIndexAnnotationsTest(unittest.TestCase):
     def test_records_and_plain_metadata(self):
-        self.assertEqual(len(PAPERS), 89)
-        self.assertEqual(len(INDEX), 89)
+        self.assertEqual(len(PAPERS), 90)
+        self.assertEqual(len(INDEX), 90)
         for paper in PAPERS:
             with self.subTest(doi=paper["doi"]):
                 for text in paper["authors"] + [paper["title"], paper["citation_text"]]:
@@ -31,7 +31,7 @@ class PublicationIndexAnnotationsTest(unittest.TestCase):
         detail = next(p for p in DETAILS if p["doi"] == paper["doi"])
         self.assertEqual(detail["citation_text"], paper["citation_text"])
         self.assertIn("Advance online publication. " + paper["url"], paper["citation_text"])
-        self.assertEqual(sum(p["year"] == 2026 for p in PAPERS), 29)
+        self.assertEqual(sum(p["year"] == 2026 for p in PAPERS), 30)
 
     def test_genai_hots_publication_metadata(self):
         paper = INDEX["10.1080/10494820.2026.2774928"]
@@ -39,6 +39,22 @@ class PublicationIndexAnnotationsTest(unittest.TestCase):
         self.assertEqual(paper["corresponding_authors"], ["Yupeng Lin"])
         self.assertEqual(paper["published_online"], "2026-12-12")
         self.assertEqual(paper["citation_index"], "SSCI")
+
+    def test_borrowed_confidence_dates_roles_and_citation(self):
+        paper = INDEX["10.1016/j.ijme.2026.101620"]
+        detail = next(p for p in DETAILS if p["doi"] == paper["doi"])
+        self.assertEqual(paper["authors"], ["Teng Yu", "Jian Dai", "Xiaojiao Chen", "Chengliang Wang"])
+        self.assertEqual(paper["corresponding_authors"], ["Chengliang Wang"])
+        self.assertFalse(paper.get("co_first_authors"))
+        self.assertEqual(paper["year"], 2026)
+        self.assertEqual(paper["published_online"], "2026-12-18")
+        self.assertEqual(paper["issue_year"], 2027)
+        self.assertEqual(detail["year"], paper["issue_year"])
+        self.assertEqual(detail["published_print"], "2027-07")
+        self.assertEqual(detail["citation_text"], paper["citation_text"])
+        self.assertIn("Chen, X. J., & Wang, C. L. (2027).", paper["citation_text"])
+        self.assertIn("25(2), Article 101620.", paper["citation_text"])
+        self.assertTrue(detail.get("featured", True))
 
     def test_role_names_and_detail_page_consistency(self):
         for paper in PAPERS:
@@ -88,7 +104,7 @@ class PublicationIndexAnnotationsTest(unittest.TestCase):
         self.assertEqual({doi: p["hot_paper_years"] for doi, p in INDEX.items() if p.get("hot_paper_years")}, fire)
 
     def test_audit_matches_display_data(self):
-        self.assertEqual(len(AUDIT), 89)
+        self.assertEqual(len(AUDIT), 90)
         for record in AUDIT:
             paper = INDEX[record["doi"]]
             for field in ("co_first_authors", "corresponding_authors", "hot_paper_years"):

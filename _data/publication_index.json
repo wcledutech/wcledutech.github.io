@@ -159,8 +159,8 @@
     ]
   },
   {
-    "doi": "10.1016/j.ijme.2026.101430",
-    "title": "From information evaluation to technology use: Generative AI adoption in Chinese business schools",
+    "doi": "10.1016/j.ijme.2026.101620",
+    "title": "Borrowed confidence? Managerial seniority, GenAI exposure, and two routes of AI advice reliance among business students",
     "authors": [
       "Teng Yu",
       "Jian Dai",
@@ -170,11 +170,14 @@
     "year": 2026,
     "journal": "The International Journal of Management Education",
     "category": "journal-article",
-    "citation_text": "Yu, T., Dai, J., Chen, X., & Wang, C. (2026). From information evaluation to technology use: Generative AI adoption in Chinese business schools. The International Journal of Management Education, 24(3), 101430. https://doi.org/10.1016/j.ijme.2026.101430",
-    "url": "https://doi.org/10.1016/j.ijme.2026.101430",
+    "citation_text": "Yu, T., Dai, J., Chen, X. J., & Wang, C. L. (2027). Borrowed confidence? Managerial seniority, GenAI exposure, and two routes of AI advice reliance among business students. The International Journal of Management Education, 25(2), Article 101620. https://doi.org/10.1016/j.ijme.2026.101620",
+    "url": "https://doi.org/10.1016/j.ijme.2026.101620",
+    "published_online": "2026-12-18",
     "corresponding_authors": [
       "Chengliang Wang"
-    ]
+    ],
+    "citation_index": "SSCI",
+    "issue_year": 2027
   },
   {
     "doi": "10.1016/j.iheduc.2026.101125",
@@ -200,6 +203,24 @@
     "issue_year": 2027
   },
   {
+    "doi": "10.1016/j.ijme.2026.101430",
+    "title": "From information evaluation to technology use: Generative AI adoption in Chinese business schools",
+    "authors": [
+      "Teng Yu",
+      "Jian Dai",
+      "Xiaojiao Chen",
+      "Chengliang Wang"
+    ],
+    "year": 2026,
+    "journal": "The International Journal of Management Education",
+    "category": "journal-article",
+    "citation_text": "Yu, T., Dai, J., Chen, X., & Wang, C. (2026). From information evaluation to technology use: Generative AI adoption in Chinese business schools. The International Journal of Management Education, 24(3), 101430. https://doi.org/10.1016/j.ijme.2026.101430",
+    "url": "https://doi.org/10.1016/j.ijme.2026.101430",
+    "corresponding_authors": [
+      "Chengliang Wang"
+    ]
+  },
+  {
     "doi": "10.1016/j.ijme.2025.101323",
     "title": "To use or not to use? Generative AI adoption in Chinese business schools",
     "authors": [
@@ -219,25 +240,6 @@
     "highly_cited": true,
     "hot_paper_years": [
       2026
-    ]
-  },
-  {
-    "doi": "10.1080/10494820.2026.2672562",
-    "title": "GenAI-agents in education: a systematic review of macro-level trends, educational roles, theoretical foundations and future agendas",
-    "authors": [
-      "Xingchang Liu",
-      "Qianwen Tang",
-      "Wanting Wu",
-      "Xiaojiao Chen",
-      "Chengliang Wang"
-    ],
-    "year": 2026,
-    "journal": "Interactive Learning Environments",
-    "category": "journal-article",
-    "citation_text": "Liu, X., Tang, Q., Wu, W., Chen, X., & Wang, C. (2026). GenAI-agents in education: a systematic review of macro-level trends, educational roles, theoretical foundations and future agendas. Interactive Learning Environments, 1-23. https://doi.org/10.1080/10494820.2026.2672562",
-    "url": "https://doi.org/10.1080/10494820.2026.2672562",
-    "corresponding_authors": [
-      "Chengliang Wang"
     ]
   },
   {
@@ -265,17 +267,20 @@
     "highly_cited": true
   },
   {
-    "doi": "10.1002/jcal.70277",
-    "title": "Reshaping the Language Learning Landscape: Factors Influencing Learners' Use of Open-Source Text-to-Video AI (Open-Sora) in Second Language Acquisition",
+    "doi": "10.1080/10494820.2026.2672562",
+    "title": "GenAI-agents in education: a systematic review of macro-level trends, educational roles, theoretical foundations and future agendas",
     "authors": [
-      "Yang Jiang",
+      "Xingchang Liu",
+      "Qianwen Tang",
+      "Wanting Wu",
+      "Xiaojiao Chen",
       "Chengliang Wang"
     ],
     "year": 2026,
-    "journal": "Journal of Computer Assisted Learning",
+    "journal": "Interactive Learning Environments",
     "category": "journal-article",
-    "citation_text": "Jiang, Y., & Wang, C. (2026). Reshaping the Language Learning Landscape: Factors Influencing Learners' Use of Open-Source Text-to-Video AI (Open-Sora) in Second Language Acquisition. Journal of Computer Assisted Learning, 42(4), e70277. https://doi.org/10.1002/jcal.70277",
-    "url": "https://doi.org/10.1002/jcal.70277",
+    "citation_text": "Liu, X., Tang, Q., Wu, W., Chen, X., & Wang, C. (2026). GenAI-agents in education: a systematic review of macro-level trends, educational roles, theoretical foundations and future agendas. Interactive Learning Environments, 1-23. https://doi.org/10.1080/10494820.2026.2672562",
+    "url": "https://doi.org/10.1080/10494820.2026.2672562",
     "corresponding_authors": [
       "Chengliang Wang"
     ]
@@ -296,6 +301,22 @@
     "url": "https://doi.org/10.1108/ajim-01-2026-0111",
     "corresponding_authors": [
       "Yuying Luo"
+    ]
+  },
+  {
+    "doi": "10.1002/jcal.70277",
+    "title": "Reshaping the Language Learning Landscape: Factors Influencing Learners' Use of Open-Source Text-to-Video AI (Open-Sora) in Second Language Acquisition",
+    "authors": [
+      "Yang Jiang",
+      "Chengliang Wang"
+    ],
+    "year": 2026,
+    "journal": "Journal of Computer Assisted Learning",
+    "category": "journal-article",
+    "citation_text": "Jiang, Y., & Wang, C. (2026). Reshaping the Language Learning Landscape: Factors Influencing Learners' Use of Open-Source Text-to-Video AI (Open-Sora) in Second Language Acquisition. Journal of Computer Assisted Learning, 42(4), e70277. https://doi.org/10.1002/jcal.70277",
+    "url": "https://doi.org/10.1002/jcal.70277",
+    "corresponding_authors": [
+      "Chengliang Wang"
     ]
   },
   {

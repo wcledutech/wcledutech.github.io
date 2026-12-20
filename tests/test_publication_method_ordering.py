@@ -32,7 +32,7 @@ class PublicationMethodOrderingTest(unittest.TestCase):
         self.assertEqual(reorder_methods(SOURCE, PAPERS, POLICY), SOURCE)
         self.assertEqual(len(method_groups(SOURCE)), 12)
         self.assertEqual([len(lines) for lines in group_citations(SOURCE).values()],
-                         [9, 1, 12, 24, 9, 2, 5, 3, 2, 5, 5, 9])
+                         [10, 1, 12, 24, 9, 2, 5, 3, 2, 5, 5, 9])
 
     def test_first_then_co_first_then_other_positions_then_last(self):
         for title, lines in group_citations(SOURCE).items():
@@ -61,6 +61,7 @@ class PublicationMethodOrderingTest(unittest.TestCase):
             "10.1016/j.iheduc.2026.101125",
             "10.1177/13621688251391412",
             "10.3389/fpsyg.2022.839982",
+            "10.1016/j.ijme.2026.101620",
             "10.1057/s41599-024-02751-w",
             "10.1108/bfj-11-2024-1178",
             "10.1080/10447318.2026.2692021",

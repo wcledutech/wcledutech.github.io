@@ -3,6 +3,26 @@
   "scholar_url": "https://scholar.google.com/citations?user=C_PHTMsAAAAJ&hl=en&pagesize=100",
   "records": [
     {
+      "doi": "10.1016/j.ijme.2026.101620",
+      "title": "Borrowed confidence? Managerial seniority, GenAI exposure, and two routes of AI advice reliance among business students",
+      "scholar_url": null,
+      "scholar_byline": null,
+      "role_source": "Elsevier version of record, PDF page 1. The asterisk identifies Chengliang Wang as the sole corresponding author.",
+      "co_first_authors": [],
+      "corresponding_authors": [
+        "Chengliang Wang"
+      ],
+      "highly_cited": false,
+      "hot_paper_years": [],
+      "award_source": null,
+      "checked_on": "2026-12-20",
+      "bibliographic_sources": [
+        "https://doi.org/10.1016/j.ijme.2026.101620",
+        "https://www.sciencedirect.com/science/article/pii/S1472811726002648",
+        "https://api.crossref.org/works/10.1016/j.ijme.2026.101620"
+      ]
+    },
+    {
       "doi": "10.1177/07356331261511182",
       "title": "Bridging and Reconstructing: Designing a Programming AI Agent to Optimize Learners’ Experience and Develop Programming Self-Concept",
       "scholar_url": null,

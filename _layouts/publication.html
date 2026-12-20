@@ -84,9 +84,12 @@ layout: default
       <section class="paper-section" id="read-and-cite" aria-labelledby="read-and-cite-title">
         <h2 id="read-and-cite-title">Read and cite</h2>
         {% if page.format_apa_citation %}
-          {% capture journal_name %}<em>{{ paper.journal | escape }}</em>{% endcapture %}
+          {% assign venue = paper.journal -%}
+          {% if paper.volume %}{% assign venue = venue | append: ", " | append: paper.volume %}{% endif -%}
+          {% assign venue = venue | escape -%}
+          {% capture journal_name %}<em>{{ venue }}</em>{% endcapture %}
           {% capture doi_link %}<a href="{{ paper.source_url | escape }}" target="_blank" rel="noopener noreferrer">{{ paper.source_url | escape }}</a>{% endcapture %}
-          <p class="paper-citation">{{ paper.citation_text | escape | replace: paper.journal, journal_name | replace: paper.source_url, doi_link }}</p>
+          <p class="paper-citation">{{ paper.citation_text | escape | replace: venue, journal_name | replace: paper.source_url, doi_link }}</p>
         {% else %}
           <p class="paper-citation">{{ paper.citation_text | escape }}</p>
         {% endif %}
