@@ -11,27 +11,29 @@ author_profile: true
   {% assign posts = site.data.news | sort: "posted" | reverse %}
   {% for item in posts %}
   <article class="news-entry" id="{{ item.id }}" aria-labelledby="{{ item.id }}-title">
-    <header class="news-header">
-      <time datetime="{{ item.posted }}" data-zh="{{ item.posted | date: '%Y年%m月%d日' }}">{{ item.posted | date: "%-d %B %Y" }}</time>
-      <h2 id="{{ item.id }}-title" data-zh="{{ item.title_zh | escape }}">{{ item.title | escape }}</h2>
-      <a class="news-visit" href="{{ item.url | escape }}" target="_blank" rel="noopener noreferrer" data-zh="访问项目 ↗">Visit Project ↗</a>
-    </header>
-    <p data-zh="{{ item.summary_zh | escape }}">{{ item.summary | escape }}</p>
-    <div class="news-gallery">
-      {% for image in item.images %}
-      <figure>
-        <a{% if image.src_zh %} lang="en"{% endif %} href="{{ image.full | default: image.src | relative_url }}" target="_blank" rel="noopener noreferrer" data-no-lightbox aria-labelledby="{{ item.id }}-image-{{ forloop.index }}">
-          <img src="{{ image.src | relative_url }}" alt="{{ image.caption | escape }}" decoding="async" loading="lazy">
-        </a>
-        {% if image.src_zh %}
-        <a lang="zh-Hans" href="{{ image.full_zh | default: image.src_zh | relative_url }}" target="_blank" rel="noopener noreferrer" data-no-lightbox aria-labelledby="{{ item.id }}-image-{{ forloop.index }}">
-          <img src="{{ image.src_zh | relative_url }}" alt="{{ image.caption_zh | escape }}" decoding="async" loading="lazy">
-        </a>
-        {% endif %}
-        <figcaption id="{{ item.id }}-image-{{ forloop.index }}" data-zh="{{ image.caption_zh | escape }}">{{ image.caption | escape }}</figcaption>
-      </figure>
-      {% endfor %}
-    </div>
+    <details>
+      <summary class="news-header" aria-labelledby="{{ item.id }}-title">
+        <time datetime="{{ item.posted }}" data-zh="{{ item.posted | date: '%Y年%m月%d日' }}">{{ item.posted | date: "%-d %B %Y" }}</time>
+        <h2 id="{{ item.id }}-title" data-zh="{{ item.title_zh | escape }}">{{ item.title | escape }}</h2>
+      </summary>
+      <p data-zh="{{ item.summary_zh | escape }}">{{ item.summary | escape }}</p>
+      <div class="news-gallery">
+        {% for image in item.images %}
+        <figure>
+          <a{% if image.src_zh %} lang="en"{% endif %} href="{{ image.full | default: image.src | relative_url }}" target="_blank" rel="noopener noreferrer" data-no-lightbox aria-labelledby="{{ item.id }}-image-{{ forloop.index }}">
+            <img src="{{ image.src | relative_url }}" alt="{{ image.caption | escape }}" decoding="async" loading="lazy">
+          </a>
+          {% if image.src_zh %}
+          <a lang="zh-Hans" href="{{ image.full_zh | default: image.src_zh | relative_url }}" target="_blank" rel="noopener noreferrer" data-no-lightbox aria-labelledby="{{ item.id }}-image-{{ forloop.index }}">
+            <img src="{{ image.src_zh | relative_url }}" alt="{{ image.caption_zh | escape }}" decoding="async" loading="lazy">
+          </a>
+          {% endif %}
+          <figcaption id="{{ item.id }}-image-{{ forloop.index }}" data-zh="{{ image.caption_zh | escape }}">{{ image.caption | escape }}</figcaption>
+        </figure>
+        {% endfor %}
+      </div>
+    </details>
+    <a class="news-visit" aria-describedby="{{ item.id }}-title" href="{{ item.url | escape }}" target="_blank" rel="noopener noreferrer" data-zh="访问项目 ↗">Visit Project ↗</a>
   </article>
   {% endfor %}
 </div>
