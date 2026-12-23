@@ -154,7 +154,8 @@
 }
 
 .news-gallery a, .news-gallery img { display: block; }
-.news-gallery img { width: 100%; height: auto; margin: 0; }
+/* Reserve space for ranking previews while their lazy-loaded pixels arrive. */
+.news-gallery img { width: 100%; height: auto; aspect-ratio: auto 8 / 5; margin: 0; }
 .news-gallery figure:hover { border-color: var(--news-accent); }
 .news-gallery figcaption {
   display: block;
