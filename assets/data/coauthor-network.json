@@ -1,0 +1,5 @@
+---
+layout: null
+sitemap: false
+---
+{% assign papers = site.data.publication_index | where: "category", "journal-article" %}[{% for p in papers %}{"title":{{ p.title | jsonify }},"authors":{{ p.authors | jsonify }},"year":{{ p.year | jsonify }},"journal":{{ p.journal | jsonify }},"url":{{ p.url | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]

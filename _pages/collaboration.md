@@ -465,6 +465,8 @@ Additionally, <a href="https://scholar.google.com/citations?user=Ra8fbcYAAAAJ&hl
 
 - I maintain an open attitude toward collaboration; however, to ensure high-quality outcomes given my current capacity, I apply certain baseline criteria for new partnerships. Nevertheless, I welcome potential collaborators to reach out via email <a class="email-highlight" href="mailto:wcledutech@gmail.com">wcledutech@gmail.com</a>. I aim to make time for a brief discussion with all inquiries to efficiently explore the possibility of working together.
 
+{% include coauthor-network.html %}
+
 ## Projects
 
 <div class="project-list">
