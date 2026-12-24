@@ -47,6 +47,9 @@ body .masthead__menu {
   flex: 1 1 auto;
   min-width: 0;
 }
+/* The theme gives the menu a 250px minimum, which pushed its button over the
+   language button on phones. */
+body .masthead__menu .greedy-nav { min-width: 0; }
 body .site-lang-toggle {
   flex: 0 0 auto;
   display: inline-flex;
@@ -126,6 +129,12 @@ body .greedy-nav .masthead__menu-home-item a {
 body .greedy-nav .masthead__menu-home-item a:hover { background: transparent; }
 body .greedy-nav, body .greedy-nav .hidden-links { background: transparent; }
 body .greedy-nav .hidden-links { background: var(--rf-card); border-color: var(--rf-line); border-radius: 12px; }
+/* Small phones: open the list from the left edge so it stays on screen. */
+@media (max-width: 380px) {
+  body .greedy-nav .hidden-links { left: 0; right: auto; min-width: 100%; box-sizing: border-box; }
+  body .greedy-nav .hidden-links::before,
+  body .greedy-nav .hidden-links::after { display: none; }
+}
 
 /* ---------- Two-column frame ---------- */
 
