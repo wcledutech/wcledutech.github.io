@@ -59,7 +59,6 @@
   var TEXT = {
     en: {
       title: 'Coauthorship network',
-      lead: function (s) { return s.papers + ' English-language journal articles, ' + s.years + '. The figure shows the ' + s.core + ' coauthors with at least ' + MIN_PAPERS + ' joint articles; lines between two coauthors mean they share at least ' + MIN_SHARED + '.'; },
       hint: 'Drag any circle to move it. Click a circle or a line to list the joint articles.',
       reset: 'Reset layout',
       figure: 'Coauthorship network of Chengliang Wang',
@@ -73,7 +72,6 @@
     },
     zh: {
       title: '合著网络',
-      lead: function (s) { return s.years + ' 年共 ' + s.papers + ' 篇英文期刊论文。图中为合著至少 ' + MIN_PAPERS + ' 篇的 ' + s.core + ' 位合作者；合作者之间的连线表示至少共同发表 ' + MIN_SHARED + ' 篇。'; },
       hint: '拖动圆点可移动位置，点击圆点或连线可查看合著论文。',
       reset: '恢复布局',
       figure: '王成梁的合著网络图',
@@ -91,7 +89,7 @@
   var INK = '#1f2523';
   var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  var papers = [], nodes = [], edges = [], byName = {}, stats = {};
+  var papers = [], nodes = [], edges = [], byName = {};
   var W = 0, H = 0, narrow = false;
   var selected = null;      // null | { type: 'node'|'edge'|'group', ref }
   var hovered = null;
@@ -165,10 +163,6 @@
         .map(function (e) { return (e.a === n ? e.b : e.a).group; }).filter(Boolean)[0];
       n.group = best || 'design';
     });
-
-    var years = papers.map(function (p) { return p.year; });
-    var lo = Math.min.apply(null, years), hi = Math.max.apply(null, years);
-    stats = { papers: papers.length, core: nodes.length - 1, years: lo + '–' + hi };
   }
 
   function sharedPapers(names) {
@@ -650,7 +644,6 @@
 
   function words() {
     ui.title.textContent = t().title;
-    ui.lead.textContent = t().lead(stats);
     ui.hint.textContent = t().hint;
     ui.reset.textContent = t().reset;
     ui.svg.setAttribute('aria-label', t().figure);
@@ -662,7 +655,6 @@
     ui.title = root.appendChild(el('h3', 'cn-title'));
     ui.title.id = 'cn-title';
     root.setAttribute('aria-labelledby', 'cn-title');
-    ui.lead = root.appendChild(el('p', 'cn-lead'));
     var body = root.appendChild(el('div', 'cn-body'));
     var fig = body.appendChild(el('div', 'cn-figure'));
     ui.legend = fig.appendChild(el('div', 'cn-legend'));
