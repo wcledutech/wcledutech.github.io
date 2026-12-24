@@ -266,6 +266,7 @@ author_profile: true
 }
 
 .project-gallery figure {
+  display: block;
   margin: 0;
   overflow: hidden;
   border: 1px solid var(--line);
@@ -287,11 +288,20 @@ author_profile: true
 .project-gallery img {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 10;
+  height: auto;
+  margin: 0;
+  aspect-ratio: 1490 / 795;
   object-fit: cover;
 }
 
+/* Show the screenshots that match the selected language. */
+html:not([data-site-lang="zh"]) .project-gallery a[lang="zh-Hans"],
+html[data-site-lang="zh"] .project-gallery a[lang="en"] {
+  display: none;
+}
+
 .project-gallery figcaption {
+  margin: 0;
   padding: .45rem .6rem;
   color: var(--muted);
   font-size: .82rem;
@@ -472,22 +482,40 @@ Additionally, <a href="https://scholar.google.com/citations?user=Ra8fbcYAAAAJ&hl
 <div class="project-list">
 <article class="project-card">
   <div class="project-header">
-    <h3>Hello, AI! Interactive 3D Pop-up Textbook for Contextualized AI Literacy</h3>
-    <a class="project-link" href="https://wcledutech.github.io/AI-Education-Gamified-3D-World/" target="_blank" rel="noopener noreferrer">Visit Project ↗</a>
+    <h3>AI Learning Village: 3D Pop-up Books and Games for AI Literacy</h3>
+    <a class="project-link" href="https://47-238-177-73.sslip.io/" target="_blank" rel="noopener noreferrer">Visit Project ↗</a>
   </div>
-  <p class="project-desc">An interactive 3D pop-up paper-craft textbook designed for secondary school AI literacy education. Learners click to open the hardcover pop-up book and explore three rotatable, zoomable immersive 3D scenes: the <strong>AI Smart City</strong> (distinguishing AI systems from rule-based automation and understanding the input–processing–output workflow), the <strong>AI Training Lab</strong> (labeling image data by hand and training a real convolutional neural network directly in the browser via TensorFlow.js, using controlled comparisons to see how class balance and noisy labels affect model performance), and the <strong>AI Fact-Check Center</strong> (verifying AI-generated claims against evidence and practicing responsible AI use), culminating in an automatically generated personal AI exploration report. Ready to experience directly in the browser with no installation required.</p>
+  <p class="project-desc">A 3D village for learning about AI, in English and Chinese. Learners walk into the <strong>Pop-up Book House</strong> to open interactive 3D books for middle school, high school and college, play the matching games in the <strong>Game House</strong>, and spend the stars they earn on a cottage of their own. It runs in the browser, and the introductory book opens without an account.</p>
   <div class="project-gallery">
     <figure>
-      <a href="/images/projects/hello-ai-smart-city.png" target="_blank" rel="noopener noreferrer"><img src="/images/projects/hello-ai-smart-city.png" alt="Hello, AI! Unit 1: AI Smart City 3D pop-up scene" loading="lazy"></a>
-      <figcaption>Unit 1: AI Smart City</figcaption>
+      <a lang="en" href="/images/projects/ai-learning-village-village-en.jpg" target="_blank" rel="noopener noreferrer" data-no-lightbox><img src="/images/projects/ai-learning-village-village-en.jpg" width="1490" height="795" alt="AI Learning Village: Village entrance with six houses around a stone bridge" loading="lazy"></a>
+      <a lang="zh-Hans" href="/images/projects/ai-learning-village-village-zh.jpg" target="_blank" rel="noopener noreferrer" data-no-lightbox><img src="/images/projects/ai-learning-village-village-zh.jpg" width="1490" height="795" alt="AI 学习小镇：小镇入口" loading="lazy"></a>
+      <figcaption>Village Entrance</figcaption>
     </figure>
     <figure>
-      <a href="/images/projects/hello-ai-training-lab.png" target="_blank" rel="noopener noreferrer"><img src="/images/projects/hello-ai-training-lab.png" alt="Hello, AI! Unit 2: AI Training Lab 3D pop-up scene" loading="lazy"></a>
-      <figcaption>Unit 2: AI Training Lab</figcaption>
+      <a lang="en" href="/images/projects/ai-learning-village-books-en.jpg" target="_blank" rel="noopener noreferrer" data-no-lightbox><img src="/images/projects/ai-learning-village-books-en.jpg" width="1490" height="795" alt="AI Learning Village: Bookcase holding pop-up books for beginners, high school and college" loading="lazy"></a>
+      <a lang="zh-Hans" href="/images/projects/ai-learning-village-books-zh.jpg" target="_blank" rel="noopener noreferrer" data-no-lightbox><img src="/images/projects/ai-learning-village-books-zh.jpg" width="1490" height="795" alt="AI 学习小镇：立体书屋" loading="lazy"></a>
+      <figcaption>Pop-up Book House</figcaption>
     </figure>
     <figure>
-      <a href="/images/projects/hello-ai-fact-check.png" target="_blank" rel="noopener noreferrer"><img src="/images/projects/hello-ai-fact-check.png" alt="Hello, AI! Unit 3: AI Fact-Check Center 3D pop-up scene" loading="lazy"></a>
-      <figcaption>Unit 3: AI Fact-Check Center</figcaption>
+      <a lang="en" href="/images/projects/ai-learning-village-popup-en.jpg" target="_blank" rel="noopener noreferrer" data-no-lightbox><img src="/images/projects/ai-learning-village-popup-en.jpg" width="1490" height="795" alt="AI Learning Village: Open pop-up book showing a 3D data factory between two task pages" loading="lazy"></a>
+      <a lang="zh-Hans" href="/images/projects/ai-learning-village-popup-zh.jpg" target="_blank" rel="noopener noreferrer" data-no-lightbox><img src="/images/projects/ai-learning-village-popup-zh.jpg" width="1490" height="795" alt="AI 学习小镇：立体书：AI 数据工厂" loading="lazy"></a>
+      <figcaption>Pop-up Book: The Data Factory</figcaption>
+    </figure>
+    <figure>
+      <a lang="en" href="/images/projects/ai-learning-village-games-en.jpg" target="_blank" rel="noopener noreferrer" data-no-lightbox><img src="/images/projects/ai-learning-village-games-en.jpg" width="1490" height="795" alt="AI Learning Village: Game shelf with one game box for each book" loading="lazy"></a>
+      <a lang="zh-Hans" href="/images/projects/ai-learning-village-games-zh.jpg" target="_blank" rel="noopener noreferrer" data-no-lightbox><img src="/images/projects/ai-learning-village-games-zh.jpg" width="1490" height="795" alt="AI 学习小镇：游戏屋" loading="lazy"></a>
+      <figcaption>Game House</figcaption>
+    </figure>
+    <figure>
+      <a lang="en" href="/images/projects/ai-learning-village-quiz-en.jpg" target="_blank" rel="noopener noreferrer" data-no-lightbox><img src="/images/projects/ai-learning-village-quiz-en.jpg" width="1490" height="795" alt="AI Learning Village: Robot and notice board in a game about spotting a made-up statement" loading="lazy"></a>
+      <a lang="zh-Hans" href="/images/projects/ai-learning-village-quiz-zh.jpg" target="_blank" rel="noopener noreferrer" data-no-lightbox><img src="/images/projects/ai-learning-village-quiz-zh.jpg" width="1490" height="795" alt="AI 学习小镇：游戏：两真一假" loading="lazy"></a>
+      <figcaption>Game: Two True, One Made Up</figcaption>
+    </figure>
+    <figure>
+      <a lang="en" href="/images/projects/ai-learning-village-cottage-en.jpg" target="_blank" rel="noopener noreferrer" data-no-lightbox><img src="/images/projects/ai-learning-village-cottage-en.jpg" width="1490" height="795" alt="AI Learning Village: Cottage interior that learners decorate with stars" loading="lazy"></a>
+      <a lang="zh-Hans" href="/images/projects/ai-learning-village-cottage-zh.jpg" target="_blank" rel="noopener noreferrer" data-no-lightbox><img src="/images/projects/ai-learning-village-cottage-zh.jpg" width="1490" height="795" alt="AI 学习小镇：我的小屋" loading="lazy"></a>
+      <figcaption>My Cottage</figcaption>
     </figure>
   </div>
 </article>
