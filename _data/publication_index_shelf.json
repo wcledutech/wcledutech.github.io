@@ -1,0 +1,417 @@
+{
+  "abbreviations": {
+    "Journal of Educational Computing Research": "JECR",
+    "Interactive Learning Environments": "ILE",
+    "Interactive Technology and Smart Education": "ITSE",
+    "Review of Education": "RoE",
+    "The Visual Computer": "TVC",
+    "Artificial Intelligence Review": "AIR",
+    "The International Journal of Management Education": "IJME",
+    "The Internet and Higher Education": "IHE",
+    "British Journal of Educational Technology": "BJET",
+    "Aslib Journal of Information Management": "AJIM",
+    "Journal of Computer Assisted Learning": "JCAL",
+    "Discover Computing": "Discover Computing",
+    "International Journal of Hospitality Management": "IJHM",
+    "International Journal of Human–Computer Interaction": "IJHCI",
+    "Humanities and Social Sciences Communications": "HSSC",
+    "International Journal of Logistics Research and Applications": "IJLRA",
+    "Behaviour &amp; Information Technology": "BIT",
+    "International Journal of Contemporary Hospitality Management": "IJCHM",
+    "Journal of Hospitality Marketing &amp; Management": "JHMM",
+    "Artificial Intelligence in Education. Late Breaking Results, WideAIED, Practitioners, Industry and Policies, Blue Sky, Doctoral Consortium, FoL Workshops and Tutorials, FoL Invited Papers": "AIED",
+    "Educational technology research and development": "ETR&D",
+    "Current Psychology": "Current Psychology",
+    "Education and Information Technologies": "EAIT",
+    "Language Teaching Research": "LTR",
+    "Educational Technology & Society": "ET&S",
+    "British Food Journal": "BFJ",
+    "Sage Open": "Sage Open",
+    "Research in Dance Education": "RDE",
+    "Transportation": "Transportation",
+    "Technology in Society": "TIS",
+    "Journal of Travel &amp; Tourism Marketing": "JTTM",
+    "Nature": "Nature",
+    "International Journal of Mentoring and Coaching in Education": "IJMCE",
+    "Communications in Computer and Information Science; Artificial Intelligence in Education. Posters and Late Breaking Results, Workshops and Tutorials, Industry and Innovation Tracks, Practitioners, Doctoral Consortium, Blue Sky, and WideAIED": "AIED",
+    "2025 International Conference on Education Technology and Computers (ICETC)": "ICETC",
+    "Proceedings of the International Conference of the Learning Sciences; Proceedings of the 19th International Conference of the Learning Sciences - ICLS 2025": "ICLS",
+    "Proceedings of the 2025 International Conference on Human-Engaged Computing": "ICHEC",
+    "Findings of the Association for Computational Linguistics: EMNLP 2025": "EMNLP Findings",
+    "Data in Brief": "Data in Brief",
+    "Journal of Consumer Behaviour": "JCB",
+    "Studies in Educational Evaluation": "SEE",
+    "Heliyon": "Heliyon",
+    "Proceedings of the 2024 8th International Conference on Advances in Artificial Intelligence": "ICAAI",
+    "Proceedings of the International Conference of the Learning Sciences; Proceedings of the 18th International Conference of the Learning Sciences - ICLS 2024": "ICLS",
+    "Journal of Physics: Conference Series": "J. Phys.: Conf. Ser.",
+    "Proceedings of the 2024 16th International Conference on Education Technology and Computers": "ICETC",
+    "Sustainability": "Sustainability",
+    "Frontiers in Psychology": "Front. Psychol.",
+    "Proceedings of the 2022 International Conference on Educational Innovation and Multimedia Technology (EIMT 2022)": "EIMT",
+    "The 15th International Conference on Education Technology and Computers": "ICETC",
+    "2022 7th International Conference on Cloud Computing and Big Data Analytics (ICCCBDA)": "ICCCBDA"
+  },
+  "covers": {
+    "10.1177/07356331261511182": {
+      "file": "10-1177-07356331261511182",
+      "height": 1020
+    },
+    "10.1080/10494820.2026.2774928": {
+      "file": "10-1080-10494820-2026-2774928",
+      "height": 907
+    },
+    "10.1108/itse-06-2026-0243": {
+      "file": "10-1108-itse-06-2026-0243",
+      "height": 938
+    },
+    "10.1002/rev3.70265": {
+      "file": "10-1002-rev3-70265",
+      "height": 979
+    },
+    "10.2139/ssrn.6968861": {
+      "file": "10-2139-ssrn-6968861",
+      "height": 962
+    },
+    "10.1007/s00371-025-04265-1": {
+      "file": "10-1007-s00371-025-04265-1",
+      "height": 904
+    },
+    "10.1007/s10462-026-11698-0": {
+      "file": "10-1007-s10462-026-11698-0",
+      "height": 904
+    },
+    "10.1016/j.ijme.2026.101620": {
+      "file": "10-1016-j-ijme-2026-101620",
+      "height": 928
+    },
+    "10.1016/j.iheduc.2026.101125": {
+      "file": "10-1016-j-iheduc-2026-101125",
+      "height": 907
+    },
+    "10.1016/j.ijme.2026.101430": {
+      "file": "10-1016-j-ijme-2026-101430",
+      "height": 928
+    },
+    "10.1016/j.ijme.2025.101323": {
+      "file": "10-1016-j-ijme-2025-101323",
+      "height": 928
+    },
+    "10.1111/bjet.70058": {
+      "file": "10-1111-bjet-70058",
+      "height": 979
+    },
+    "10.1080/10494820.2026.2672562": {
+      "file": "10-1080-10494820-2026-2672562",
+      "height": 907
+    },
+    "10.1108/ajim-01-2026-0111": {
+      "file": "10-1108-ajim-01-2026-0111",
+      "height": 938
+    },
+    "10.1002/jcal.70277": {
+      "file": "10-1002-jcal-70277",
+      "height": 894
+    },
+    "10.1007/s10791-026-10445-x": {
+      "file": "10-1007-s10791-026-10445-x",
+      "height": 907
+    },
+    "10.1007/s10791-026-10349-w": {
+      "file": "10-1007-s10791-026-10349-w",
+      "height": 907
+    },
+    "10.1016/j.ijhm.2026.104703": {
+      "file": "10-1016-j-ijhm-2026-104703",
+      "height": 907
+    },
+    "10.1177/07356331261494349": {
+      "file": "10-1177-07356331261494349",
+      "height": 1020
+    },
+    "10.1080/10447318.2025.2504198": {
+      "file": "10-1080-10447318-2025-2504198",
+      "height": 880
+    },
+    "10.1057/s41599-026-07606-0": {
+      "file": "10-1057-s41599-026-07606-0",
+      "height": 894
+    },
+    "10.1080/10494820.2026.2713873": {
+      "file": "10-1080-10494820-2026-2713873",
+      "height": 907
+    },
+    "10.1080/10447318.2026.2692021": {
+      "file": "10-1080-10447318-2026-2692021",
+      "height": 907
+    },
+    "10.1080/13675567.2025.2520550": {
+      "file": "10-1080-13675567-2025-2520550",
+      "height": 970
+    },
+    "10.1080/0144929x.2025.2551579": {
+      "file": "10-1080-0144929x-2025-2551579",
+      "height": 886
+    },
+    "10.1108/ijchm-08-2025-1167": {
+      "file": "10-1108-ijchm-08-2025-1167",
+      "height": 938
+    },
+    "10.1080/10447318.2025.2526575": {
+      "file": "10-1080-10447318-2025-2526575",
+      "height": 907
+    },
+    "10.1108/ijchm-02-2026-0155": {
+      "file": "10-1108-ijchm-02-2026-0155",
+      "height": 938
+    },
+    "10.1080/19368623.2026.2616771": {
+      "file": "10-1080-19368623-2026-2616771",
+      "height": 972
+    },
+    "10.1007/978-3-032-29791-4_24": {
+      "file": "10-1007-978-3-032-29791-4-24",
+      "height": 1031
+    },
+    "10.1177/07356331251322470": {
+      "file": "10-1177-07356331251322470",
+      "height": 1020
+    },
+    "10.1080/10447318.2024.2383033": {
+      "file": "10-1080-10447318-2024-2383033",
+      "height": 880
+    },
+    "10.1111/jcal.13117": {
+      "file": "10-1111-jcal-13117",
+      "height": 894
+    },
+    "10.1007/s11423-025-10535-5": {
+      "file": "10-1007-s11423-025-10535-5",
+      "height": 1031
+    },
+    "10.1007/s12144-025-07813-z": {
+      "file": "10-1007-s12144-025-07813-z",
+      "height": 904
+    },
+    "10.1007/s10639-025-13487-8": {
+      "file": "10-1007-s10639-025-13487-8",
+      "height": 1031
+    },
+    "10.1080/10494820.2025.2472288": {
+      "file": "10-1080-10494820-2025-2472288",
+      "height": 970
+    },
+    "10.1177/13621688251391412": {
+      "file": "10-1177-13621688251391412",
+      "height": 1020
+    },
+    "10.30191/ets.202501_28(1).sp02": {
+      "file": "10-30191-ets-202501-28-1-sp02",
+      "height": 962
+    },
+    "10.1057/s41599-025-04616-2": {
+      "file": "10-1057-s41599-025-04616-2",
+      "height": 894
+    },
+    "10.1080/10494820.2024.2335481": {
+      "file": "10-1080-10494820-2024-2335481",
+      "height": 970
+    },
+    "10.1108/bfj-11-2024-1178": {
+      "file": "10-1108-bfj-11-2024-1178",
+      "height": 938
+    },
+    "10.1177/21582440251339961": {
+      "file": "10-1177-21582440251339961",
+      "height": 882
+    },
+    "10.1080/14647893.2025.2570912": {
+      "file": "10-1080-14647893-2025-2570912",
+      "height": 970
+    },
+    "10.1007/s11116-025-10667-w": {
+      "file": "10-1007-s11116-025-10667-w",
+      "height": 1031
+    },
+    "10.1007/s12144-025-08052-y": {
+      "file": "10-1007-s12144-025-08052-y",
+      "height": 904
+    },
+    "10.1016/j.techsoc.2025.102949": {
+      "file": "10-1016-j-techsoc-2025-102949",
+      "height": 907
+    },
+    "10.1080/10548408.2025.2455421": {
+      "file": "10-1080-10548408-2025-2455421",
+      "height": 886
+    },
+    "10.1038/d41586-025-03783-1": {
+      "file": "10-1038-d41586-025-03783-1",
+      "height": 904
+    },
+    "10.1108/ijmce-07-2023-0064": {
+      "file": "10-1108-ijmce-07-2023-0064",
+      "height": 938
+    },
+    "10.1108/ijchm-03-2024-0358": {
+      "file": "10-1108-ijchm-03-2024-0358",
+      "height": 938
+    },
+    "10.1080/10494820.2024.2444533": {
+      "file": "10-1080-10494820-2024-2444533",
+      "height": 970
+    },
+    "10.1080/10447318.2025.2487721": {
+      "file": "10-1080-10447318-2025-2487721",
+      "height": 880
+    },
+    "10.1002/rev3.70044": {
+      "file": "10-1002-rev3-70044",
+      "height": 979
+    },
+    "10.1007/978-3-031-99261-2_20": {
+      "file": "10-1007-978-3-031-99261-2-20",
+      "height": 1031
+    },
+    "10.1109/icetc66579.2025.11387501": {
+      "file": "10-1109-icetc66579-2025-11387501",
+      "height": 880
+    },
+    "10.22318/icls2025.986726": {
+      "file": "10-22318-icls2025-986726",
+      "height": 963
+    },
+    "10.22318/icls2025.764364": {
+      "file": "10-22318-icls2025-764364",
+      "height": 963
+    },
+    "10.1145/3786995.3787000": {
+      "file": "10-1145-3786995-3787000",
+      "height": 880
+    },
+    "10.18653/v1/2025.findings-emnlp.312": {
+      "file": "10-18653-v1-2025-findings-emnlp-312",
+      "height": 962
+    },
+    "10.1080/10447318.2023.2291609": {
+      "file": "10-1080-10447318-2023-2291609",
+      "height": 880
+    },
+    "10.1057/s41599-024-02717-y": {
+      "file": "10-1057-s41599-024-02717-y",
+      "height": 894
+    },
+    "10.1016/j.dib.2024.111147": {
+      "file": "10-1016-j-dib-2024-111147",
+      "height": 1028
+    },
+    "10.1111/jcal.12934": {
+      "file": "10-1111-jcal-12934",
+      "height": 894
+    },
+    "10.1002/cb.2385": {
+      "file": "10-1002-cb-2385",
+      "height": 894
+    },
+    "10.1007/s10639-023-12178-6": {
+      "file": "10-1007-s10639-023-12178-6",
+      "height": 1031
+    },
+    "10.1177/21582440241285763": {
+      "file": "10-1177-21582440241285763",
+      "height": 882
+    },
+    "10.1007/s10639-024-12654-7": {
+      "file": "10-1007-s10639-024-12654-7",
+      "height": 1031
+    },
+    "10.1057/s41599-024-03910-9": {
+      "file": "10-1057-s41599-024-03910-9",
+      "height": 894
+    },
+    "10.1007/s10639-024-12549-7": {
+      "file": "10-1007-s10639-024-12549-7",
+      "height": 1031
+    },
+    "10.1080/10494820.2024.2370477": {
+      "file": "10-1080-10494820-2024-2370477",
+      "height": 970
+    },
+    "10.1057/s41599-024-02751-w": {
+      "file": "10-1057-s41599-024-02751-w",
+      "height": 894
+    },
+    "10.1016/j.stueduc.2024.101423": {
+      "file": "10-1016-j-stueduc-2024-101423",
+      "height": 907
+    },
+    "10.1057/s41599-024-02718-x": {
+      "file": "10-1057-s41599-024-02718-x",
+      "height": 894
+    },
+    "10.1057/s41599-024-03658-2": {
+      "file": "10-1057-s41599-024-03658-2",
+      "height": 894
+    },
+    "10.1016/j.heliyon.2024.e29477": {
+      "file": "10-1016-j-heliyon-2024-e29477",
+      "height": 928
+    },
+    "10.1145/3704137.3704189": {
+      "file": "10-1145-3704137-3704189",
+      "height": 880
+    },
+    "10.22318/icls2024.604132": {
+      "file": "10-22318-icls2024-604132",
+      "height": 963
+    },
+    "10.1088/1742-6596/2722/1/012008": {
+      "file": "10-1088-1742-6596-2722-1-012008",
+      "height": 962
+    },
+    "10.1145/3702163.3702174": {
+      "file": "10-1145-3702163-3702174",
+      "height": 880
+    },
+    "10.1057/s41599-023-01904-7": {
+      "file": "10-1057-s41599-023-01904-7",
+      "height": 894
+    },
+    "10.1177/21582440231212160": {
+      "file": "10-1177-21582440231212160",
+      "height": 882
+    },
+    "10.1177/21582440231210551": {
+      "file": "10-1177-21582440231210551",
+      "height": 882
+    },
+    "10.3390/su15043115": {
+      "file": "10-3390-su15043115",
+      "height": 962
+    },
+    "10.3389/fpsyg.2022.1079955": {
+      "file": "10-3389-fpsyg-2022-1079955",
+      "height": 962
+    },
+    "10.2991/978-94-6463-012-1_19": {
+      "file": "10-2991-978-94-6463-012-1-19",
+      "height": 1031
+    },
+    "10.1145/3629296.3629370": {
+      "file": "10-1145-3629296-3629370",
+      "height": 880
+    },
+    "10.3389/fpsyg.2022.883150": {
+      "file": "10-3389-fpsyg-2022-883150",
+      "height": 891
+    },
+    "10.3389/fpsyg.2022.839982": {
+      "file": "10-3389-fpsyg-2022-839982",
+      "height": 891
+    },
+    "10.1109/icccbda55098.2022.9778874": {
+      "file": "10-1109-icccbda55098-2022-9778874",
+      "height": 880
+    }
+  }
+}

@@ -5,10 +5,18 @@ title: "Publication Index: Chengliang Wang"
 excerpt: "A searchable index of Chengliang Wang's publications, with complete author lists, DOI links and explicit publication types."
 author_profile: true
 ---
-<link rel="stylesheet" href="{{ '/assets/css/publication-index.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/publication-index.css' | relative_url }}?v=20261225">
 {% assign publication_years = site.data.publication_index | group_by: 'year' | sort: 'name' | reverse %}
 {% assign publication_types = site.data.publication_index | map: 'category' | uniq | sort %}
+{% assign shelf = site.data.publication_index_shelf %}
 <div class="publication-index" id="publication-index">
+  <script>
+    (function (root) {
+      var view = 'shelf';
+      try { view = localStorage.getItem('publication_view') === 'list' ? 'list' : 'shelf'; } catch (error) {}
+      root.classList.add('is-' + view);
+    })(document.getElementById('publication-index'));
+  </script>
   <nav class="index-navigation" aria-label="Publication navigation">
     <a href="{{ '/publications/' | relative_url }}"><i class="fas fa-arrow-left" aria-hidden="true"></i> Publications by author role</a>
     <a href="{{ '/research-highlights/' | relative_url }}">Research highlights <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
@@ -22,19 +30,17 @@ author_profile: true
   <p class="index-legend"><span><sup>#</sup> Co-first authors</span><span><sup>*</sup> Corresponding authors</span><span><span class="index-award-icon" aria-hidden="true">&#127942;</span> Highly cited paper</span><span><span class="index-award-icon" aria-hidden="true">&#128293;</span> Hot paper</span></p>
 
   <form class="index-controls" id="publication-filters" role="search" hidden>
+    <div class="index-tabs" id="publication-years" role="group" aria-label="Year">
+      <button type="button" data-year="" aria-pressed="true"><span>All</span> <small>{{ site.data.publication_index.size }}</small></button>
+      {% for group in publication_years %}<button type="button" data-year="{{ group.name }}" aria-pressed="false">{{ group.name }} <small>{{ group.items.size }}</small></button>
+      {% endfor %}<button type="button" data-year="saved" aria-pressed="false" id="publication-saved-tab" hidden><svg class="bookmark" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4.4L6 20z"/></svg> <span>Saved</span> <small>0</small></button>
+    </div>
     <div class="index-field index-search-field">
       <label for="publication-search">Search publications</label>
       <div class="index-search-input">
         <i class="fas fa-search" aria-hidden="true"></i>
         <input id="publication-search" name="q" type="search" placeholder="Title, author, journal or DOI" autocomplete="off" aria-controls="publication-results">
       </div>
-    </div>
-    <div class="index-field">
-      <label for="publication-year">Year</label>
-      <select id="publication-year" name="year" aria-controls="publication-results">
-        <option value="">All years</option>
-        {% for group in publication_years %}<option value="{{ group.name }}">{{ group.name }}</option>{% endfor %}
-      </select>
     </div>
     <div class="index-field">
       <label for="publication-type">Publication type</label>
@@ -51,6 +57,10 @@ author_profile: true
   <div class="index-results-bar">
     <p id="publication-count" role="status" aria-live="polite" aria-atomic="true">{{ site.data.publication_index.size }} records</p>
     <button class="index-reset" type="reset" form="publication-filters" id="publication-reset" hidden><i class="fas fa-undo" aria-hidden="true"></i> Reset filters</button>
+    <div class="index-view" id="publication-view" role="group" aria-label="View" hidden>
+      <button type="button" data-view="shelf"><i class="fas fa-book" aria-hidden="true"></i> <span>Shelf</span></button>
+      <button type="button" data-view="list"><i class="fas fa-list" aria-hidden="true"></i> <span>List</span></button>
+    </div>
     <div class="index-order" id="publication-order-control" hidden>
       <label for="publication-order">Order</label>
       <select id="publication-order" name="order" form="publication-filters" aria-controls="publication-results">
@@ -70,7 +80,19 @@ author_profile: true
       <ol class="index-entries">
         {% for paper in group.items %}
         {% capture type_label %}{% case paper.category %}{% when 'journal-article' %}Journal article{% when 'proceedings-article' %}Conference paper{% when 'book-chapter' %}Book chapter{% when 'journal-correspondence' %}Correspondence{% else %}{{ paper.category | replace: '-', ' ' | capitalize }}{% endcase %}{% endcapture %}
-        <li class="index-entry" data-year="{{ paper.year }}" data-type="{{ paper.category | escape }}">
+        <li class="index-entry" data-year="{{ paper.year }}" data-type="{{ paper.category | escape }}" data-doi="{{ paper.doi | escape }}">
+          {% assign cover = shelf.covers[paper.doi] %}
+          {% if paper.category == 'preprint' and paper.journal == '' %}{% assign short_name = 'SSRN' %}{% else %}{% assign short_name = shelf.abbreviations[paper.journal] | default: paper.journal %}{% endif %}
+          <div class="shelf-item">
+            <button class="shelf-book" type="button" aria-haspopup="dialog" aria-label="{{ paper.title | strip_html | escape_once }}">
+              {% if cover %}<img class="shelf-cover" src="{{ '/images/publication-covers/' | append: cover.file | append: '-s.jpg' | relative_url }}" data-large="{{ '/images/publication-covers/' | append: cover.file | append: '.jpg' | relative_url }}" width="680" height="{{ cover.height }}" alt="" loading="lazy" decoding="async">{% else %}<span class="shelf-cover shelf-cover--text" aria-hidden="true"><span>{{ short_name | escape_once }}</span><strong>{{ paper.title | strip_html | escape_once }}</strong><small>{{ paper.authors | join: ', ' | escape }}</small></span>{% endif %}
+            </button>
+            <div class="shelf-caption">
+              <p class="shelf-meta"><span class="shelf-journal" title="{{ paper.journal | strip_html | escape_once }}">{{ short_name | escape_once }}</span><span>{{ paper.year }}</span>{% if paper.highly_cited %}<span class="index-award-icon" role="img" aria-label="ESI Top 1% Highly Cited Paper" title="ESI Top 1% Highly Cited Paper">&#127942;</span>{% endif %}{% if paper.hot_paper_years.size > 0 %}<span class="index-award-icon" role="img" aria-label="Hot paper" title="ESI Top 0.1% Hot Paper in {{ paper.hot_paper_years | join: '/' }}">&#128293;</span>{% endif %}</p>
+              <button class="shelf-save" type="button" aria-pressed="false" aria-label="Save"><svg class="bookmark" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4.4L6 20z"/></svg></button>
+              <p class="shelf-title" title="{{ paper.title | strip_html | escape_once }}">{{ paper.title | strip_html | escape_once }}</p>
+            </div>
+          </div>
           <article>
             <p class="index-entry-type">{{ type_label | strip }}{% if paper.citation_index %} · {{ paper.citation_index }}{% endif %}{% if paper.issue_year %} · <span>Online {{ paper.year }}, issue {{ paper.issue_year }}</span>{% endif %}</p>
             <h3>{% if paper.highly_cited %}<span class="index-award-icon index-highly-cited" role="img" aria-label="ESI Top 1% Highly Cited Paper" title="ESI Top 1% Highly Cited Paper">&#127942;</span> {% endif %}<a href="{{ paper.url | escape }}">{{ paper.title | escape_once }}</a>{% if paper.hot_paper_years.size > 0 %} <span class="index-hot-paper" title="ESI Top 0.1% Hot Paper in {{ paper.hot_paper_years | join: '/' }}">[<span class="index-award-icon" role="img" aria-label="Hot paper">&#128293;</span>in {{ paper.hot_paper_years | join: '/' }}]</span>{% endif %}</h3>
@@ -78,6 +100,7 @@ author_profile: true
             {% assign journal_metric = site.data.publication_index_ordering.journal_impact_factors[paper.journal] %}
             <p class="index-entry-venue"><em>{{ paper.journal | escape_once }}</em>{% if paper.category == 'journal-article' or paper.category == 'journal-correspondence' %}{% unless site.data.publication_index_ordering.conference_dois contains paper.doi %}{% if journal_metric %} <a class="index-entry-jif" href="{{ journal_metric.source | escape }}" title="Journal Impact Factor source">JIF: <strong>{% if journal_metric.value != nil %}{{ journal_metric.value }}{% else %}N/A{% endif %}</strong></a>{% endif %}{% endunless %}{% endif %}</p>
             <p class="index-entry-doi"><a href="{{ paper.url | escape }}" target="_blank" rel="noopener noreferrer"><span class="index-doi-label">DOI</span> <span>{{ paper.doi | escape }}</span><i class="fas fa-external-link-alt" aria-hidden="true"></i></a></p>
+            <p class="index-entry-citation" hidden>{{ paper.citation_text | escape_once }}</p>
           </article>
         </li>
         {% endfor %}
@@ -92,8 +115,29 @@ author_profile: true
     <button type="reset" form="publication-filters"><i class="fas fa-undo" aria-hidden="true"></i> Reset filters</button>
   </div>
 
+  <dialog class="paper-reader" id="paper-reader" aria-labelledby="paper-reader-title">
+    <button class="reader-close" type="button" aria-label="Close"><i class="fas fa-times" aria-hidden="true"></i></button>
+    <div class="reader-body">
+      <div class="reader-cover"></div>
+      <div class="reader-details">
+        <div class="reader-content"></div>
+        <div class="reader-citation"><h4>Citation</h4><p></p></div>
+        <div class="reader-actions">
+          <a class="reader-open" target="_blank" rel="noopener noreferrer"><span>Read at publisher</span> <i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+          <button class="reader-copy" type="button"><i class="fas fa-copy" aria-hidden="true"></i> <span>Copy citation</span></button>
+          <button class="reader-save" type="button" aria-pressed="false"><svg class="bookmark" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4.4L6 20z"/></svg> <span>Save</span></button>
+        </div>
+      </div>
+    </div>
+    <div class="reader-pager">
+      <button type="button" data-step="-1"><i class="fas fa-arrow-left" aria-hidden="true"></i> <span>Previous</span></button>
+      <span class="reader-position" aria-live="polite"></span>
+      <button type="button" data-step="1"><span>Next</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+    </div>
+  </dialog>
+
   <footer class="index-footer">
     <a href="#publication-index">Back to top <i class="fas fa-arrow-up" aria-hidden="true"></i></a>
   </footer>
 </div>
-<script src="{{ '/assets/js/publication-index.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/publication-index.js' | relative_url }}?v=20261225" defer></script>
