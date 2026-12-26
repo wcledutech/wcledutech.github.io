@@ -10,6 +10,13 @@
 
   <div class="author__content">
     <h3 class="author__name">{{ author.name }}</h3>
+    {% assign cv_label_zh = '下载英文简历（PDF）' %}
+    <a class="author__cv" href="{{ '/files/Chengliang_Wang_CV.pdf' | relative_url }}" download="Chengliang_Wang_CV.pdf" target="_blank" rel="noopener noreferrer">
+      <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 002 2h12a2 2 0 002-2v-4"/>
+      </svg>
+      <span data-zh="{{ cv_label_zh }}">{% if page.lang == 'zh-Hans' %}{{ cv_label_zh }}{% else %}Download CV (PDF){% endif %}</span>
+    </a>
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
   </div>
 
