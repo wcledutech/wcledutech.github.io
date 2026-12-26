@@ -537,7 +537,7 @@ Additionally, <a href="https://scholar.google.com/citations?user=Ra8fbcYAAAAJ&hl
     <span class="ongoing-num">02</span>
     <h3>Educational Measurement and International Large-Scale Assessment Data</h3>
   </div>
-  <p class="ongoing-desc">Secondary data analysis of international large-scale educational assessments from the OECD (Organisation for Economic Co-operation and Development) and the IEA (International Association for the Evaluation of Educational Achievement), covering <strong>PISA</strong>, <strong>TIMSS</strong>, <strong>TALIS</strong>, <strong>ICILS</strong>, <strong>ICCS</strong>, <strong>SSES</strong>, <strong>LaNA</strong>, and <strong>PIAAC</strong>. In parallel, this line of work conducts cross-sectional survey studies as well as combined "intervention + survey" investigations.</p>
+  <p class="ongoing-desc">Secondary data analysis of international large-scale educational assessments from the OECD (Organisation for Economic Co-operation and Development) and the IEA (International Association for the Evaluation of Educational Achievement), covering <strong>PISA</strong>, <strong>TIMSS</strong>, <strong>PIRLS</strong>, <strong>TALIS</strong>, <strong>ICILS</strong>, <strong>ICCS</strong>, <strong>SSES</strong>, <strong>LaNA</strong>, and <strong>PIAAC</strong>. In parallel, this line of work conducts cross-sectional survey studies as well as combined "intervention + survey" investigations.</p>
 </article>
 
 <article class="ongoing-card">
