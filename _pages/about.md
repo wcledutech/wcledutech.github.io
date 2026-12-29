@@ -708,6 +708,11 @@ redirect_from:
   font: 700 22px/1.25 "Times New Roman", "Noto Serif SC", "Songti SC", serif;
 }
 
+html:not([data-site-lang="zh"]) .ranking-value [lang="zh-Hans"],
+html[data-site-lang="zh"] .ranking-value [lang="en"] {
+  display: none;
+}
+
 .ranking-copy .honor-links {
   display: flex;
   margin-top: 6px;
@@ -962,7 +967,7 @@ redirect_from:
             </a>
             <div class="ranking-copy">
               <h3 class="ranking-field" id="si-ai-education-title" data-zh="教育人工智能">Artificial Intelligence in Education</h3>
-              <div class="ranking-value" data-zh="全球第 72 名">72nd worldwide</div>
+              <div class="ranking-value"><span lang="en">72<sup>nd</sup> worldwide</span><span lang="zh-Hans">全球第 72 名</span></div>
               <div class="honor-links"><a href="{{ '/images/honors/scholarlyindex-ai-in-education-2026-chengliang-wang.png' | relative_url }}" aria-labelledby="si-ai-education-view si-ai-education-title" target="_blank" rel="noopener" data-no-lightbox><span id="si-ai-education-view">View certificate</span><i class="fas fa-external-link-alt" aria-hidden="true"></i></a></div>
             </div>
           </div>
