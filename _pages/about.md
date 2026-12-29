@@ -708,13 +708,6 @@ redirect_from:
   font: 700 22px/1.25 "Times New Roman", "Noto Serif SC", "Songti SC", serif;
 }
 
-.ranking-scope {
-  margin-top: 3px;
-  color: #5f6a66;
-  font: 400 14px/1.45 var(--rf-sans);
-  text-wrap: pretty;
-}
-
 .ranking-copy .honor-links {
   display: flex;
   margin-top: 6px;
@@ -747,7 +740,6 @@ redirect_from:
   .ranking { gap: 14px; grid-template-columns: min(16%, 58px) minmax(0, 1fr); }
   #honors .ranking-field { font-size: 17px; }
   .ranking-value { font-size: 19px; }
-  .ranking-scope { font-size: 13px; }
   .ranking .honor-image { align-self: start; margin-top: 3px; }
 }
 
@@ -961,7 +953,6 @@ redirect_from:
             <div class="ranking-copy">
               <h3 class="ranking-field" id="si-education-title" data-zh="教育学">Education</h3>
               <div class="ranking-value" data-zh="全球前 1% 学者">Top 1% worldwide</div>
-              <div class="ranking-scope" data-zh="学科排名 · 数据截至 2025 年底">Field ranking · Data through 2025</div>
               <div class="honor-links"><a href="{{ '/images/honors/scholarlyindex-education-2026-chengliang-wang.png' | relative_url }}" aria-labelledby="si-education-view si-education-title" target="_blank" rel="noopener" data-no-lightbox><span id="si-education-view">View certificate</span><i class="fas fa-external-link-alt" aria-hidden="true"></i></a></div>
             </div>
           </div>
@@ -972,7 +963,6 @@ redirect_from:
             <div class="ranking-copy">
               <h3 class="ranking-field" id="si-ai-education-title" data-zh="教育人工智能">Artificial Intelligence in Education</h3>
               <div class="ranking-value" data-zh="全球第 72 名">72nd worldwide</div>
-              <div class="ranking-scope" data-zh="研究方向排名 · 2021–2025 年">Research topic ranking · 2021–2025</div>
               <div class="honor-links"><a href="{{ '/images/honors/scholarlyindex-ai-in-education-2026-chengliang-wang.png' | relative_url }}" aria-labelledby="si-ai-education-view si-ai-education-title" target="_blank" rel="noopener" data-no-lightbox><span id="si-ai-education-view">View certificate</span><i class="fas fa-external-link-alt" aria-hidden="true"></i></a></div>
             </div>
           </div>
