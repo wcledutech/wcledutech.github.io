@@ -195,8 +195,9 @@
     }
     part.cover.replaceChildren(cover);
     var article = element.querySelector('article').cloneNode(true);
-    part.citation.textContent = article.querySelector('.index-entry-citation').textContent;
-    article.querySelector('.index-entry-citation').remove();
+    var citation = article.querySelector('.index-entry-citation');
+    part.citation.replaceChildren(...citation.childNodes);
+    citation.remove();
     article.querySelector('h3').id = 'paper-reader-title';
     part.content.replaceChildren(article);
     part.open.href = element.querySelector('.index-entry-doi a').href;

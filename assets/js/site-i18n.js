@@ -169,8 +169,10 @@
         cur = cur.parentElement;
       }
       if (skipAncestor) continue;
-      // Only direct text-only elements (no child elements) so icons/links inside stay intact
-      if (bEl.children.length > 0) continue;
+      // Ordinal suffixes are part of a text key. Keep other inline markup intact.
+      var hasOrdinal = bEl.children.length === 1 && bEl.firstElementChild.tagName === 'SUP'
+        && /^(st|nd|rd|th)$/.test(bEl.firstElementChild.textContent);
+      if (bEl.children.length > 0 && !hasOrdinal) continue;
 
       var bKey = norm(bEl.textContent);
       if (!bKey) continue;
@@ -179,7 +181,9 @@
         : matchPattern(bKey, patterns);
 
       if (replacement !== null && replacement !== undefined) {
-        if (!origAttrZhMap.has(bEl)) {
+        if (hasOrdinal) {
+          origHtmlMap.set(bEl, bEl.innerHTML);
+        } else if (!origAttrZhMap.has(bEl)) {
           origAttrZhMap.set(bEl, bEl.textContent);
         }
         bEl.textContent = replacement;

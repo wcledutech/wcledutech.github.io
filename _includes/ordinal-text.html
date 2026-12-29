@@ -1,0 +1,16 @@
+{%- comment -%}Format whole numeric ordinals in plain data without changing the source text.{%- endcomment -%}
+{%- assign ordinal_text = include.text | escape_once | prepend: ' ' | append: ' ' -%}
+{%- assign words = ordinal_text | split: ' ' -%}
+{%- for word in words -%}
+  {%- assign suffix = word | slice: -2, 2 -%}
+  {%- if suffix == 'st' or suffix == 'nd' or suffix == 'rd' or suffix == 'th' -%}
+    {%- assign number = word | remove: suffix | plus: 0 -%}
+    {%- assign candidate = number | append: suffix -%}
+    {%- if word == candidate -%}
+      {%- capture original %} {{ word }} {% endcapture -%}
+      {%- capture formatted %} {{ number }}<sup>{{ suffix }}</sup> {% endcapture -%}
+      {%- assign ordinal_text = ordinal_text | replace: original, formatted -%}
+    {%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+{{- ordinal_text | strip -}}

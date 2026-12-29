@@ -367,6 +367,10 @@ redirect_from:
   margin-top: .85rem;
 }
 
+.tag-row span:has(> sup) {
+  display: inline-block;
+}
+
 .tag-row span {
   display: inline-flex;
   align-items: center;
@@ -984,8 +988,8 @@ html[data-site-lang="zh"] .ranking-value [lang="en"] {
       <div class="compact-item honor-secondary"><strong>2023-2024 | China National Scholarship for Postgraduate Students</strong><p>First award; the Department of Education Information Technology’s first National Scholarship recipient in the first year of master’s study.</p><p>20,000 RMB.</p></div>
       <div class="compact-item honor-highlight"><div class="honor-title"><i class="fas fa-award" aria-hidden="true"></i><strong>2023 | Outstanding Graduate of Zhejiang Province</strong></div><p>Awarded only to the top 4% of graduates.</p></div>
       <div class="compact-item"><strong>2023 | Outstanding Graduation Thesis Award</strong><p>Zhejiang University of Technology.</p></div>
-      <div class="compact-item"><strong>2022 | Best Presentation of Session 5</strong><p>The 7th International Conference on Cloud Computing and Big Data Analytics.</p></div>
-      <div class="compact-item"><strong>2021 | First Prize in the 7th Jianxing Undergraduate Forum</strong><p>The only First Prize awarded in the Humanities and Social Sciences track, 1,500 RMB.</p></div>
+      <div class="compact-item"><strong>2022 | Best Presentation of Session 5</strong><p>The 7<sup>th</sup> International Conference on Cloud Computing and Big Data Analytics.</p></div>
+      <div class="compact-item"><strong>2021 | First Prize in the 7<sup>th</sup> Jianxing Undergraduate Forum</strong><p>The only First Prize awarded in the Humanities and Social Sciences track, 1,500 RMB.</p></div>
       <div class="compact-item"><strong>2020-2021 and 2019-2020 | Zhejiang Provincial Government Scholarship</strong><p>6,000 RMB each year.</p></div>
     </div>
   </section>
@@ -1044,7 +1048,7 @@ html[data-site-lang="zh"] .ranking-value [lang="en"] {
           <li>Introduction of Big Data (95), Experiment of Big Data in Education (97), and Educational Data Statistics and Evaluation (97, highest score in the major).</li>
           <li>Oral Presentation Skill of Teacher (99, highest score in the major), Class Work Skill Training (97), Teachers Skills Training (95), Pedagogy of ICT in Primary and Secondary School (95), and Educational Management (94, highest score in the major).</li>
         </ul>
-        <div class="tag-row"><span>Overall Performance: 1st in College</span><span>GPA: 2nd in Major</span></div>
+        <div class="tag-row"><span>Overall Performance: 1<sup>st</sup> in College</span><span>GPA: 2<sup>nd</sup> in Major</span></div>
       </article>
     </div>
   </section>
@@ -1064,8 +1068,8 @@ html[data-site-lang="zh"] .ranking-value [lang="en"] {
       <article class="about-card" style="--accent: var(--coral);">
         <h3>Program Committee</h3>
         <ul>
-          <li>The 27th International Conference on Artificial Intelligence in Education (AIED 2026), Seoul, South Korea.</li>
-          <li>The 34th International Conference on Computers in Education (ICCE 2026), New Zealand.</li>
+          <li>The 27<sup>th</sup> International Conference on Artificial Intelligence in Education (AIED 2026), Seoul, South Korea.</li>
+          <li>The 34<sup>th</sup> International Conference on Computers in Education (ICCE 2026), New Zealand.</li>
         </ul>
       </article>
       <article class="about-card" style="--accent: var(--coral);">
@@ -1083,7 +1087,7 @@ html[data-site-lang="zh"] .ranking-value [lang="en"] {
       </article>
       <article class="about-card" style="--accent: var(--coral);">
         <h3>Session Chairing and Invited Talks</h3>
-        <p class="session-chair">At the 34th International Conference on Computers in Education (ICCE 2026), Chengliang Wang served as <strong>Session Chair</strong> for <a href="https://icce2026.csse.canterbury.ac.nz/wp-content/uploads/2026/12/ICCE2026-Full-Program-v2026-12-01.pdf#page=16" target="_blank" rel="noopener noreferrer">ALT-A and ALT-B</a>, two sessions of the C3 subconference.</p>
+        <p class="session-chair">At the 34<sup>th</sup> International Conference on Computers in Education (ICCE 2026), Chengliang Wang served as <strong>Session Chair</strong> for <a href="https://icce2026.csse.canterbury.ac.nz/wp-content/uploads/2026/12/ICCE2026-Full-Program-v2026-12-01.pdf#page=16" target="_blank" rel="noopener noreferrer">ALT-A and ALT-B</a>, two sessions of the C3 subconference.</p>
       </article>
     </div>
   </section>

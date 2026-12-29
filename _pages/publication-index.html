@@ -83,12 +83,21 @@ author_profile: true
         <li class="index-entry" data-year="{{ paper.year }}" data-type="{{ paper.category | escape }}" data-doi="{{ paper.doi | escape }}">
           {% assign cover = shelf.covers[paper.doi] %}
           {% if paper.category == 'preprint' and paper.journal == '' %}{% assign short_name = 'SSRN' %}{% else %}{% assign short_name = shelf.abbreviations[paper.journal] | default: paper.journal %}{% endif %}
+          {% assign venue = paper.journal | escape_once %}
+          {% assign venue_title = paper.journal | strip_html | escape_once %}
+          {% assign citation = paper.citation_text | escape_once %}
+          {% if paper.category == 'proceedings-article' %}
+            {% capture venue %}{% include ordinal-text.html text=paper.journal %}{% endcapture %}
+            {% capture citation %}{% include ordinal-text.html text=paper.citation_text %}{% endcapture %}
+            {% comment %}Native tooltips accept plain text only.{% endcomment %}
+            {% assign venue_title = venue | replace: '<sup>st</sup>', 'ˢᵗ' | replace: '<sup>nd</sup>', 'ⁿᵈ' | replace: '<sup>rd</sup>', 'ʳᵈ' | replace: '<sup>th</sup>', 'ᵗʰ' %}
+          {% endif %}
           <div class="shelf-item">
             <button class="shelf-book" type="button" aria-haspopup="dialog" aria-label="{{ paper.title | strip_html | escape_once }}">
               {% if cover %}<img class="shelf-cover" src="{{ '/images/publication-covers/' | append: cover.file | append: '-s.jpg' | relative_url }}" data-large="{{ '/images/publication-covers/' | append: cover.file | append: '.jpg' | relative_url }}" width="680" height="{{ cover.height }}" alt="" loading="lazy" decoding="async">{% else %}<span class="shelf-cover shelf-cover--text" aria-hidden="true"><span>{{ short_name | escape_once }}</span><strong>{{ paper.title | strip_html | escape_once }}</strong><small>{{ paper.authors | join: ', ' | escape }}</small></span>{% endif %}
             </button>
             <div class="shelf-caption">
-              <p class="shelf-meta"><span class="shelf-journal" title="{{ paper.journal | strip_html | escape_once }}">{{ short_name | escape_once }}</span><span>{{ paper.year }}</span>{% if paper.highly_cited %}<span class="index-award-icon" role="img" aria-label="ESI Top 1% Highly Cited Paper" title="ESI Top 1% Highly Cited Paper">&#127942;</span>{% endif %}{% if paper.hot_paper_years.size > 0 %}<span class="index-award-icon" role="img" aria-label="Hot paper" title="ESI Top 0.1% Hot Paper in {{ paper.hot_paper_years | join: '/' }}">&#128293;</span>{% endif %}</p>
+              <p class="shelf-meta"><span class="shelf-journal" title="{{ venue_title }}">{{ short_name | escape_once }}</span><span>{{ paper.year }}</span>{% if paper.highly_cited %}<span class="index-award-icon" role="img" aria-label="ESI Top 1% Highly Cited Paper" title="ESI Top 1% Highly Cited Paper">&#127942;</span>{% endif %}{% if paper.hot_paper_years.size > 0 %}<span class="index-award-icon" role="img" aria-label="Hot paper" title="ESI Top 0.1% Hot Paper in {{ paper.hot_paper_years | join: '/' }}">&#128293;</span>{% endif %}</p>
               <button class="shelf-save" type="button" aria-pressed="false" aria-label="Save"><svg class="bookmark" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4.4L6 20z"/></svg></button>
               <p class="shelf-title" title="{{ paper.title | strip_html | escape_once }}">{{ paper.title | strip_html | escape_once }}</p>
             </div>
@@ -98,9 +107,9 @@ author_profile: true
             <h3>{% if paper.highly_cited %}<span class="index-award-icon index-highly-cited" role="img" aria-label="ESI Top 1% Highly Cited Paper" title="ESI Top 1% Highly Cited Paper">&#127942;</span> {% endif %}<a href="{{ paper.url | escape }}">{{ paper.title | escape_once }}</a>{% if paper.hot_paper_years.size > 0 %} <span class="index-hot-paper" title="ESI Top 0.1% Hot Paper in {{ paper.hot_paper_years | join: '/' }}">[<span class="index-award-icon" role="img" aria-label="Hot paper">&#128293;</span>in {{ paper.hot_paper_years | join: '/' }}]</span>{% endif %}</h3>
             <p class="index-entry-authors">{% for author in paper.authors %}<span class="index-author">{% if author == 'Chengliang Wang' or author == 'Chenliang Wang' or author == 'Cheng-liang Wang' %}<strong>{{ author | escape }}</strong>{% else %}{{ author | escape }}{% endif %}{% if paper.co_first_authors contains author %}<sup class="index-author-marker" title="Co-first author" aria-label="Co-first author">#</sup>{% endif %}{% if paper.corresponding_authors contains author %}<sup class="index-author-marker" title="Corresponding author" aria-label="Corresponding author">*</sup>{% endif %}</span>{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
             {% assign journal_metric = site.data.publication_index_ordering.journal_impact_factors[paper.journal] %}
-            <p class="index-entry-venue"><em>{{ paper.journal | escape_once }}</em>{% if paper.category == 'journal-article' or paper.category == 'journal-correspondence' %}{% unless site.data.publication_index_ordering.conference_dois contains paper.doi %}{% if journal_metric %} <a class="index-entry-jif" href="{{ journal_metric.source | escape }}" title="Journal Impact Factor source">JIF: <strong>{% if journal_metric.value != nil %}{{ journal_metric.value }}{% else %}N/A{% endif %}</strong></a>{% endif %}{% endunless %}{% endif %}</p>
+            <p class="index-entry-venue"><em>{{ venue }}</em>{% if paper.category == 'journal-article' or paper.category == 'journal-correspondence' %}{% unless site.data.publication_index_ordering.conference_dois contains paper.doi %}{% if journal_metric %} <a class="index-entry-jif" href="{{ journal_metric.source | escape }}" title="Journal Impact Factor source">JIF: <strong>{% if journal_metric.value != nil %}{{ journal_metric.value }}{% else %}N/A{% endif %}</strong></a>{% endif %}{% endunless %}{% endif %}</p>
             <p class="index-entry-doi"><a href="{{ paper.url | escape }}" target="_blank" rel="noopener noreferrer"><span class="index-doi-label">DOI</span> <span>{{ paper.doi | escape }}</span><i class="fas fa-external-link-alt" aria-hidden="true"></i></a></p>
-            <p class="index-entry-citation" hidden>{{ paper.citation_text | escape_once }}</p>
+            <p class="index-entry-citation" hidden>{{ citation }}</p>
           </article>
         </li>
         {% endfor %}
@@ -140,4 +149,4 @@ author_profile: true
     <a href="#publication-index">Back to top <i class="fas fa-arrow-up" aria-hidden="true"></i></a>
   </footer>
 </div>
-<script src="{{ '/assets/js/publication-index.js' | relative_url }}?v=20261225" defer></script>
+<script src="{{ '/assets/js/publication-index.js' | relative_url }}?v=20261230-ordinals" defer></script>
