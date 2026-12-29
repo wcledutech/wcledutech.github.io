@@ -636,7 +636,7 @@ redirect_from:
 
 #top-2-scientists-2026 {
   display: grid;
-  grid-template-columns: min(26%, 134px) minmax(0, 1fr);
+  grid-template-columns: min(13%, 67px) minmax(0, 1fr);
   gap: 8px 20px;
 }
 
@@ -673,7 +673,7 @@ redirect_from:
 
 .ranking {
   display: grid;
-  grid-template-columns: minmax(128px, 31%) minmax(0, 1fr);
+  grid-template-columns: minmax(64px, 15.5%) minmax(0, 1fr);
   align-items: center;
   gap: 19px;
 }
@@ -721,7 +721,7 @@ redirect_from:
 }
 
 @container (min-width: 736px) and (max-width: 900px) {
-  .ranking { grid-template-columns: minmax(96px, 26%) minmax(0, 1fr); gap: 12px; }
+  .ranking { grid-template-columns: minmax(48px, 13%) minmax(0, 1fr); gap: 12px; }
   .ranking:first-child { padding-right: 14px; }
   .ranking + .ranking { padding-left: 14px; }
   #honors .ranking-field { font-size: 17px; }
@@ -729,7 +729,7 @@ redirect_from:
 
 @container (max-width: 735px) {
   .rankings { grid-template-columns: minmax(0, 1fr); }
-  .ranking { grid-template-columns: min(31%, 154px) minmax(0, 1fr); gap: 20px; }
+  .ranking { grid-template-columns: min(15.5%, 77px) minmax(0, 1fr); gap: 20px; }
   .ranking:first-child { padding: 0 0 16px; }
   .ranking + .ranking { padding: 16px 0 0; border-left: 0; border-top: 1px solid var(--line); }
 }
@@ -744,7 +744,7 @@ redirect_from:
   .recognition-header { flex-wrap: wrap; }
   .recognition-header .honor-links { padding-left: 28px; }
   .rankings { margin-top: 14px; }
-  .ranking { gap: 14px; grid-template-columns: min(32%, 116px) minmax(0, 1fr); }
+  .ranking { gap: 14px; grid-template-columns: min(16%, 58px) minmax(0, 1fr); }
   #honors .ranking-field { font-size: 17px; }
   .ranking-value { font-size: 19px; }
   .ranking-scope { font-size: 13px; }
@@ -753,7 +753,7 @@ redirect_from:
 
 @container (max-width: 262px) {
   .ranking { grid-template-columns: 1fr; gap: 10px; }
-  .ranking .honor-image { width: min(90%, 168px); margin: auto; }
+  .ranking .honor-image { width: min(45%, 84px); margin: auto; }
   .ranking-copy { text-align: center; }
   .ranking-copy .honor-links { justify-content: center; }
 }
