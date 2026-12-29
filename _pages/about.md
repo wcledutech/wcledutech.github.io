@@ -942,14 +942,14 @@ redirect_from:
     <h2>Honors, Awards, and Scholarships</h2>
     <div class="award-list" style="--accent: var(--gold);">
       <div class="compact-item honor-featured" id="top-2-scientists-2026">
-        <a class="honor-image" href="{{ '/images/honors/top-2-scientists-2026-chengliang-wang.png' | relative_url }}" aria-labelledby="top2-view top2-title" target="_blank" rel="noopener" data-no-lightbox>
-          <img src="{{ '/images/honors/top-2-scientists-2026-chengliang-wang.png' | relative_url }}" width="2883" height="2331" loading="lazy" decoding="async" alt="Chengliang Wang — 2026 single-year recognition record">
+        <a class="honor-image" href="{{ '/images/honors/top-2-scientists-2026-chengliang-wang.png' | relative_url }}?v=38039321" aria-labelledby="top2-view top2-title" target="_blank" rel="noopener" data-no-lightbox>
+          <img src="{{ '/images/honors/top-2-scientists-2026-chengliang-wang.png' | relative_url }}?v=38039321" width="2880" height="2574" loading="lazy" decoding="async" alt="Chengliang Wang — 2026 single-year recognition record">
         </a>
         <div class="recognition-header">
           <div class="honor-title"><i class="fas fa-award" aria-hidden="true"></i><strong><span id="top2-title">2026 | World's Top 2% Scientists (2025 Single-Year Impact)</span></strong></div>
           <div class="honor-links"><a href="https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw/9" target="_blank" rel="noopener">Official dataset<i class="fas fa-external-link-alt" aria-hidden="true"></i></a></div>
         </div>
-        <div class="honor-links recognition-link"><a href="{{ '/images/honors/top-2-scientists-2026-chengliang-wang.png' | relative_url }}" aria-labelledby="top2-view top2-title" target="_blank" rel="noopener" data-no-lightbox><span id="top2-view">View recognition record</span><i class="fas fa-external-link-alt" aria-hidden="true"></i></a></div>
+        <div class="honor-links recognition-link"><a href="{{ '/images/honors/top-2-scientists-2026-chengliang-wang.png' | relative_url }}?v=38039321" aria-labelledby="top2-view top2-title" target="_blank" rel="noopener" data-no-lightbox><span id="top2-view">View recognition record</span><i class="fas fa-external-link-alt" aria-hidden="true"></i></a></div>
       </div>
       <div class="compact-item honor-featured" id="scholarlyindex-2026">
         <div class="honor-title"><i class="fas fa-award" aria-hidden="true"></i><strong><span data-zh="2026 | ScholarlyIndex 全球学者排名">2026 | ScholarlyIndex Global Rankings</span></strong></div>
