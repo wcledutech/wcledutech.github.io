@@ -618,6 +618,7 @@ redirect_from:
   display: block;
   line-height: 0;
   border-radius: 2px;
+  cursor: zoom-in;
 }
 
 .honor-image img {
@@ -641,27 +642,18 @@ redirect_from:
 #top-2-scientists-2026 {
   display: grid;
   grid-template-columns: min(13%, 67px) minmax(0, 1fr);
-  gap: 8px 20px;
-}
-
-#top-2-scientists-2026 .honor-image {
-  grid-row: 1 / 3;
-  align-self: center;
+  align-items: center;
+  gap: 20px;
 }
 
 .recognition-header {
   display: flex;
   align-items: center;
-  align-self: end;
   gap: 6px 24px;
 }
 
 .recognition-header .honor-links {
   flex: none;
-}
-
-.recognition-link {
-  padding-left: 28px;
 }
 
 .honor-featured:lang(zh) .honor-title strong {
@@ -717,11 +709,6 @@ html[data-site-lang="zh"] .ranking-value [lang="en"] {
   display: none;
 }
 
-.ranking-copy .honor-links {
-  display: flex;
-  margin-top: 6px;
-}
-
 @container (min-width: 736px) and (max-width: 900px) {
   .ranking { grid-template-columns: minmax(48px, 13%) minmax(0, 1fr); gap: 12px; }
   .ranking:first-child { padding-right: 14px; }
@@ -737,26 +724,21 @@ html[data-site-lang="zh"] .ranking-value [lang="en"] {
 }
 
 @container (max-width: 600px) {
-  .recognition-header { grid-column: 1 / -1; grid-row: 1; }
-  #top-2-scientists-2026 .honor-image { grid-row: 2; }
-  .recognition-link { align-self: center; padding-left: 0; }
+  .recognition-header { flex-wrap: wrap; }
+  .recognition-header .honor-links { padding-left: 28px; }
 }
 
 @container (max-width: 480px) {
-  .recognition-header { flex-wrap: wrap; }
-  .recognition-header .honor-links { padding-left: 28px; }
   .rankings { margin-top: 14px; }
   .ranking { gap: 14px; grid-template-columns: min(16%, 58px) minmax(0, 1fr); }
   #honors .ranking-field { font-size: 17px; }
   .ranking-value { font-size: 19px; }
-  .ranking .honor-image { align-self: start; margin-top: 3px; }
 }
 
 @container (max-width: 262px) {
   .ranking { grid-template-columns: 1fr; gap: 10px; }
   .ranking .honor-image { width: min(45%, 84px); margin: auto; }
   .ranking-copy { text-align: center; }
-  .ranking-copy .honor-links { justify-content: center; }
 }
 
 @media (max-width: 1100px) {
@@ -943,36 +925,33 @@ html[data-site-lang="zh"] .ranking-value [lang="en"] {
     <h2>Honors, Awards, and Scholarships</h2>
     <div class="award-list" style="--accent: var(--gold);">
       <div class="compact-item honor-featured" id="top-2-scientists-2026">
-        <a class="honor-image" href="{{ '/images/honors/top-2-scientists-2026-chengliang-wang.png' | relative_url }}?v=38039321" aria-labelledby="top2-view top2-title" target="_blank" rel="noopener" data-no-lightbox>
+        <a class="honor-image image-popup" href="{{ '/images/honors/top-2-scientists-2026-chengliang-wang.png' | relative_url }}?v=38039321" aria-labelledby="top2-title" aria-haspopup="dialog">
           <img src="{{ '/images/honors/top-2-scientists-2026-chengliang-wang.png' | relative_url }}?v=38039321" width="2880" height="2574" loading="lazy" decoding="async" alt="Chengliang Wang — 2026 single-year recognition record">
         </a>
         <div class="recognition-header">
           <div class="honor-title"><i class="fas fa-award" aria-hidden="true"></i><strong><span id="top2-title">2026 | World's Top 2% Scientists (2025 Single-Year Impact)</span></strong></div>
           <div class="honor-links"><a href="https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw/9" target="_blank" rel="noopener">Official dataset<i class="fas fa-external-link-alt" aria-hidden="true"></i></a></div>
         </div>
-        <div class="honor-links recognition-link"><a href="{{ '/images/honors/top-2-scientists-2026-chengliang-wang.png' | relative_url }}?v=38039321" aria-labelledby="top2-view top2-title" target="_blank" rel="noopener" data-no-lightbox><span id="top2-view">View recognition record</span><i class="fas fa-external-link-alt" aria-hidden="true"></i></a></div>
       </div>
       <div class="compact-item honor-featured" id="scholarlyindex-2026">
         <div class="honor-title"><i class="fas fa-award" aria-hidden="true"></i><strong><span data-zh="2026 | ScholarlyIndex 全球学者排名">2026 | ScholarlyIndex Global Rankings</span></strong></div>
         <div class="rankings">
           <div class="ranking">
-            <a class="honor-image" href="{{ '/images/honors/scholarlyindex-education-2026-chengliang-wang.png' | relative_url }}" aria-labelledby="si-education-view si-education-title" target="_blank" rel="noopener" data-no-lightbox>
+            <a class="honor-image image-popup" href="{{ '/images/honors/scholarlyindex-education-2026-chengliang-wang.png' | relative_url }}" aria-labelledby="si-education-title" aria-haspopup="dialog">
               <img src="{{ '/images/honors/scholarlyindex-education-2026-chengliang-wang.png' | relative_url }}" width="1060" height="750" loading="lazy" decoding="async" alt="Chengliang Wang — ScholarlyIndex, Education">
             </a>
             <div class="ranking-copy">
               <h3 class="ranking-field" id="si-education-title" data-zh="教育学">Education</h3>
               <div class="ranking-value" data-zh="全球前 1% 学者">Top 1% worldwide</div>
-              <div class="honor-links"><a href="{{ '/images/honors/scholarlyindex-education-2026-chengliang-wang.png' | relative_url }}" aria-labelledby="si-education-view si-education-title" target="_blank" rel="noopener" data-no-lightbox><span id="si-education-view">View certificate</span><i class="fas fa-external-link-alt" aria-hidden="true"></i></a></div>
             </div>
           </div>
           <div class="ranking">
-            <a class="honor-image" href="{{ '/images/honors/scholarlyindex-ai-in-education-2026-chengliang-wang.png' | relative_url }}" aria-labelledby="si-ai-education-view si-ai-education-title" target="_blank" rel="noopener" data-no-lightbox>
+            <a class="honor-image image-popup" href="{{ '/images/honors/scholarlyindex-ai-in-education-2026-chengliang-wang.png' | relative_url }}" aria-labelledby="si-ai-education-title" aria-haspopup="dialog">
               <img src="{{ '/images/honors/scholarlyindex-ai-in-education-2026-chengliang-wang.png' | relative_url }}" width="1060" height="750" loading="lazy" decoding="async" alt="Chengliang Wang — ScholarlyIndex, Artificial Intelligence in Education">
             </a>
             <div class="ranking-copy">
               <h3 class="ranking-field" id="si-ai-education-title" data-zh="教育人工智能">Artificial Intelligence in Education</h3>
               <div class="ranking-value"><span lang="en">72<sup>nd</sup> worldwide</span><span lang="zh-Hans">全球第 72 名</span></div>
-              <div class="honor-links"><a href="{{ '/images/honors/scholarlyindex-ai-in-education-2026-chengliang-wang.png' | relative_url }}" aria-labelledby="si-ai-education-view si-ai-education-title" target="_blank" rel="noopener" data-no-lightbox><span id="si-ai-education-view">View certificate</span><i class="fas fa-external-link-alt" aria-hidden="true"></i></a></div>
             </div>
           </div>
         </div>

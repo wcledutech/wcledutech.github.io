@@ -57,12 +57,18 @@ class HomepageHonorsTest(unittest.TestCase):
         self.assertIn("for single-year citation impact in 2025.", self.home)
         self.assertNotIn("Stanford/Elsevier single-year citation impact list, based on citations received in 2025. Field: Education.", self.home)
 
-    def test_recognition_record_and_official_dataset_are_linked(self):
-        self.assertEqual(len(self.parser.links), 8)
-        self.assertIn(RECORD, self.parser.links[0]["href"])
-        self.assertEqual(self.parser.links[1]["href"], "https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw/9")
-        self.assertIn(RECORD, self.parser.links[2]["href"])
-        for link in self.parser.links:
+    def test_only_dataset_and_certificate_without_thumbnail_keep_text_links(self):
+        self.assertEqual(len(self.parser.links), 5)
+        remaining = [link for link in self.parser.links if "honor-image" not in link.get("class", "").split()]
+        self.assertEqual(len(remaining), 2)
+        self.assertEqual(remaining[0]["href"], "https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw/9")
+        self.assertIn("etrd-2025-reviewer-excellence-chengliang-wang.png", remaining[1]["href"])
+        self.assertIn("data-no-lightbox", remaining[1])
+        self.assertIn("Official dataset", self.parser.item_texts[0])
+        self.assertNotIn("View recognition record", self.parser.item_texts[0])
+        self.assertNotIn("View certificate", self.parser.item_texts[1])
+        self.assertIn("View certificate", self.parser.item_texts[3])
+        for link in remaining:
             self.assertEqual(link["rel"], "noopener")
             self.assertEqual(link["target"], "_blank")
 
@@ -82,8 +88,12 @@ class HomepageHonorsTest(unittest.TestCase):
             self.assertIsNotNone(link)
             self.assertEqual(img["src"], link["href"])
             links = [a for a in self.parser.links if a["href"] == img["src"]]
-            self.assertEqual(len(links), 2)
-            self.assertTrue(all("data-no-lightbox" in a for a in links))
+            self.assertEqual(links, [link])
+            self.assertIn("image-popup", link["class"].split())
+            self.assertNotIn("data-no-lightbox", link)
+            self.assertNotIn("target", link)
+            self.assertEqual(link["aria-haspopup"], "dialog")
+            self.assertIn('id="' + link["aria-labelledby"] + '"', self.home)
             with (ROOT / path).open("rb") as stream:
                 self.assertEqual(stream.read(8), b"\x89PNG\r\n\x1a\n")
 
