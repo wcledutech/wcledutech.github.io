@@ -10,6 +10,13 @@
 
   <div class="author__content">
     <h3 class="author__name">{{ author.name }}</h3>
+    {%- if page.about_sidebar_nav %}
+    <div class="home-mobile mobile-identity">
+      <span data-zh="博士研究生 · 教育人工智能">PhD Researcher · AI in Education</span><br>
+      <span data-zh="澳大利亚天主教大学">{{ author.affiliation.name }}</span>
+    </div>
+    <div class="home-actions">
+    {% endif %}
     {% assign cv_label_zh = '下载英文简历（PDF）' %}
     <a class="author__cv" href="{{ '/files/Chengliang_Wang_CV.pdf' | relative_url }}" download="Chengliang_Wang_CV.pdf" target="_blank" rel="noopener noreferrer">
       <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
@@ -17,6 +24,10 @@
       </svg>
       <span data-zh="{{ cv_label_zh }}">{% if page.lang == 'zh-Hans' %}{{ cv_label_zh }}{% else %}Download CV (PDF){% endif %}</span>
     </a>
+    {%- if page.about_sidebar_nav %}
+      <a class="home-mobile home-mail" href="mailto:{{ author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i><span data-zh="发邮件">Email</span></a>
+    </div>
+    {% endif %}
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
   </div>
 
@@ -226,16 +237,28 @@
   </div>
 
   {% if page.about_sidebar_nav %}
-    <nav class="about-sidebar-nav" aria-label="About page sections">
+    <button type="button" class="home-mobile home-menu-toggle" aria-expanded="false" aria-controls="about-sections" hidden>
+      <span data-zh="本页目录">On this page</span><i class="fas fa-chevron-down" aria-hidden="true"></i>
+    </button>
+    <nav class="about-sidebar-nav" id="about-sections" aria-label="About page sections">
       <p class="about-sidebar-nav__title">About Me</p>
-      <a href="#profile">Profile</a>
+      <a href="#profile"><span class="home-wide">Profile</span><span class="home-mobile" data-zh="个人简介">Profile</span></a>
       <a href="#scholar-metrics">Scholar Metrics</a>
-      <a href="#honors">Honors</a>
+      <a href="#honors"><span class="home-wide">Honors</span><span class="home-mobile" data-zh="荣誉与奖励">Honors</span></a>
       <a href="#funding">Funding</a>
       <a href="#education">Education</a>
-      <a href="#service">Academic Service</a>
+      <a href="#service"><span class="home-wide">Academic Service</span><span class="home-mobile" data-zh="学术服务">Academic Service</span></a>
       <a href="#internships">Internships, Visits, and Exchanges</a>
     </nav>
+    <script>
+      (function () {
+        var toggle = document.querySelector('.home-menu-toggle');
+        toggle.hidden = false;
+        toggle.addEventListener('click', function () {
+          toggle.setAttribute('aria-expanded', toggle.getAttribute('aria-expanded') !== 'true');
+        });
+      })();
+    </script>
   {% endif %}
 
   {% if page.research_sidebar_nav %}

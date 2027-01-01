@@ -790,6 +790,147 @@ html[data-site-lang="zh"] .ranking-value [lang="en"] {
   }
 }
 
+/* Keep the compact profile and shortcuts on the phone homepage only. */
+.home-actions { display: contents; }
+
+@media (min-width: 621px), print {
+  .sidebar .home-mobile,
+  #profile .home-mobile { display: none; }
+}
+
+@media screen and (max-width: 620px) {
+  .home-wide,
+  #profile .home-wide,
+  #profile > .section-lead,
+  .about-sidebar-nav__title,
+  .home-menu-toggle:not([hidden])[aria-expanded="false"] + .about-sidebar-nav {
+    display: none;
+  }
+
+  body .sidebar .profile_box {
+    display: grid;
+    grid-template-columns: 70px minmax(0, 1fr);
+    gap: 0 10px;
+    align-items: center;
+    padding: 19px 17px 4px;
+  }
+
+  body .sidebar .author__avatar { grid-row: 1 / 3; width: 70px; }
+  body .sidebar .author__avatar img { min-width: 0; max-width: 70px; padding: 0; }
+  .sidebar .author__content { display: contents; }
+  .sidebar .author__bio:empty { display: none; }
+  body .sidebar .author__name {
+    grid-column: 2;
+    align-self: end;
+    margin: 0 0 6px;
+    font-size: clamp(18px, 6.15vw, 24px);
+    line-height: 1.1;
+  }
+
+  .mobile-identity {
+    grid-column: 2;
+    align-self: start;
+    color: #50635e;
+    font: 14px/1.45 var(--rf-sans);
+  }
+
+  .home-actions {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1.78fr) minmax(0, 1fr);
+    gap: 10px;
+    margin-top: 15px;
+  }
+
+  body .sidebar .home-actions a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    min-height: 44px;
+    margin: 0;
+    padding: 6px 3px;
+    font-size: 15px;
+  }
+
+  .home-mail {
+    color: var(--rf-accent);
+    background: #f5faf8;
+    border: 1px solid #b8d7ce;
+    border-radius: 9px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .sidebar .author__urls-wrapper { grid-column: 1 / -1; display: block; margin: 8px 0; }
+  .sidebar .author__urls_sm {
+    display: flex;
+    justify-content: space-around;
+    padding: 0 8px;
+    font-size: 22px;
+    line-height: 1.15;
+  }
+  .author__urls_sm a { display: grid; place-items: center; min-width: 40px; min-height: 40px; }
+  .author__urls_sm a:has(.fa-link, .fa-envelope) { display: none; }
+
+  .home-menu-toggle:not([hidden]) {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 42px;
+    padding: 4px 6px 0;
+    border: 0;
+    border-top: 1px solid var(--rf-line);
+    background: transparent;
+    color: #566961;
+    font: 600 14px/1.55 var(--rf-sans);
+    cursor: pointer;
+  }
+  .home-menu-toggle i { font-size: 12px; }
+  .home-menu-toggle[aria-expanded="true"] i { transform: rotate(180deg); }
+  body .about-sidebar-nav { grid-column: 1 / -1; margin: 0; padding-top: 8px; border: 0; }
+
+  /* Retain a single, accessible page title without repeating the name on screen. */
+  body .about-page #profile > h1 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  body .about-page #profile { padding: 20px 19px; }
+  body .about-page #profile > h2 { margin-bottom: 12px; }
+  body .about-page #profile .mobile-intro {
+    margin: 0 0 18px;
+    font: 17px/1.5 "Times New Roman", Times, serif;
+    text-wrap: pretty;
+  }
+  body .about-page #profile .profile-destinations { gap: 9px; }
+  body .about-page #profile .profile-destination { padding: 10px 12px; min-height: 61px; }
+  body .about-page #profile .profile-destination strong { font-size: 16px; }
+  body .about-page #profile .profile-destination small { font-size: 13px; }
+  .mobile-recognition {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 13px;
+    color: var(--rf-gold);
+    font: 16px/1.35 "Times New Roman", Times, serif;
+  }
+  .mobile-recognition a { color: #744b18; text-underline-offset: 3px; }
+
+  @media (max-width: 359px) {
+    body .sidebar .profile_box { grid-template-columns: 56px minmax(0, 1fr); padding-inline: 12px; }
+    body .sidebar .author__avatar { width: 56px; }
+    .mobile-identity { font-size: 13px; }
+    .home-actions { grid-template-columns: minmax(0, 1fr) 74px; gap: 8px; }
+    body .sidebar .home-actions a:is(.author__cv, .home-mail) { gap: 5px; font-size: 14px; }
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .about-sidebar-nav a {
     animation: none;
@@ -801,6 +942,8 @@ html[data-site-lang="zh"] .ranking-value [lang="en"] {
 <div class="about-page">
   <section class="about-section" id="profile">
     <h1>Chengliang Wang</h1>
+    <h2 class="home-mobile" data-zh="研究方向">Research focus</h2>
+    <p class="home-mobile mobile-intro" data-zh="我设计用于编程教育的人工智能工具，研究学习者如何利用反馈、保持学习动机并发展高阶思维能力。">I design AI tools for programming education and study how learners use feedback, sustain motivation and develop higher-order thinking skills.</p>
     <p class="section-lead">
       Recognized among the <strong>World's Top 2% Scientists</strong>, Chengliang Wang is a recipient of the
       <strong><a href="https://ed.ecnu.edu.cn/82/3f/c45917a688703/page.htm" target="_blank" rel="noopener noreferrer">East China Normal University President's Scholarship</a></strong>
@@ -814,15 +957,18 @@ html[data-site-lang="zh"] .ranking-value [lang="en"] {
       educational management, and assessment.
     </p>
     <nav class="profile-links" aria-label="Research links">
+      {% assign featured_count = site.data.research_highlights | where_exp: "paper", "paper.featured != false" | size %}
+      {% assign publication_count = site.data.publication_index | size %}
       <div class="profile-destinations">
         <a class="profile-destination" href="{{ '/research-highlights/' | relative_url }}">
           <i class="fas fa-file-alt" aria-hidden="true"></i>
-          <span><strong>Research highlights</strong><small>Paper summaries</small></span>
+          <span><strong>Research highlights</strong><small class="home-wide">Paper summaries</small><small class="home-mobile" data-zh="{{ featured_count }} 篇代表性论文">{{ featured_count }} selected studies</small></span>
           <i class="fas fa-arrow-right" aria-hidden="true"></i>
         </a>
         <a class="profile-destination" href="{{ '/publication-index/' | relative_url }}">
           <i class="fas fa-list-ul" aria-hidden="true"></i>
-          <span><strong>Publications by year</strong><small>Complete publication index</small></span>
+          <span class="home-wide"><strong>Publications by year</strong><small>Complete publication index</small></span>
+          <span class="home-mobile"><strong data-zh="全部论文">All publications</strong><small data-zh="按标题、作者或 DOI 检索 {{ publication_count }} 条记录">Search {{ publication_count }} records by title, author or DOI</small></span>
           <i class="fas fa-arrow-right" aria-hidden="true"></i>
         </a>
         <a class="profile-destination" href="{{ '/software-copyrights-patents/' | relative_url }}">
@@ -830,6 +976,10 @@ html[data-site-lang="zh"] .ranking-value [lang="en"] {
           <span><strong>Patents &amp; software copyrights</strong><small>Registrations &amp; certificates</small></span>
           <i class="fas fa-arrow-right" aria-hidden="true"></i>
         </a>
+      </div>
+      <div class="home-mobile mobile-recognition">
+        <i class="fas fa-award" aria-hidden="true"></i>
+        <a href="#honors" data-ss-opts='{"offset": -80}' data-zh="全球前 2% 顶尖科学家 · 2026">World’s Top 2% Scientists · 2026</a>
       </div>
       <div class="profile-guides">
         <a class="profile-guides-label" href="{{ '/research-highlights/#research-guides' | relative_url }}">Research guides</a>

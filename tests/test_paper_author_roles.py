@@ -8,6 +8,22 @@ PAPERS = json.loads((ROOT / "_data/research_highlights.json").read_text(encoding
 
 
 class PaperAuthorRolesTest(unittest.TestCase):
+    def test_publication_groups_for_volunteer_and_influencer_papers(self):
+        page = (ROOT / "_pages/publications.md").read_text(encoding="utf-8")
+        corresponding = page.split('id="corresponding-author-publications"', 1)[1].split("</details>", 1)[0]
+        other = page.split('id="other-author-publications"', 1)[1].split("</details>", 1)[0]
+        for doi in ("10.3389/fpsyg.2022.883150", "10.1080/10494820.2024.2444533"):
+            with self.subTest(doi=doi):
+                self.assertNotIn(doi, corresponding)
+                self.assertEqual(other.count(f"](https://doi.org/{doi})"), 1)
+
+    def test_corresponding_stars_before_commas_cannot_start_markdown_italics(self):
+        page = (ROOT / "_pages/publications.md").read_text(encoding="utf-8")
+        for number, line in enumerate(page.splitlines(), 1):
+            if line.startswith("- ") and "https://doi.org/" in line:
+                byline = line.split("(", 1)[0]
+                self.assertNotIn(".*,", byline, f"Escape the author marker on line {number}")
+
     def test_roles_are_unique_existing_names_in_byline_order(self):
         for paper in PAPERS:
             for field in ("co_first_authors", "corresponding_authors"):
